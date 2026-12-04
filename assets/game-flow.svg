@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 900" font-family="Noto Sans CJK JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" role="img" aria-label="ゲーム全体フローチャート">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#e8eaee" stroke-width=".6"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#777982"/></marker></defs>
+<rect width="650" height="900" fill="#fff"/><rect width="650" height="900" fill="url(#grid)"/>
+<path d="M75 76V547" fill="none" stroke="#777982" stroke-width="1.2"/>
+<path d="M75 131H155" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M363 131H438" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M75 235H155" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M363 235H438" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M75 339H155" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M363 339H438" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M75 443H155" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M363 443H438" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M75 547H155" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M363 547H438" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M521 256V287H259V313" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="390" y="282" font-size="10" font-weight="400" text-anchor="middle" fill="#74717e">解放</text>
+<path d="M521 360V391H259V417" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="390" y="386" font-size="10" font-weight="400" text-anchor="middle" fill="#74717e">解放</text>
+<path d="M521 464V495H259V521" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="390" y="490" font-size="10" font-weight="400" text-anchor="middle" fill="#74717e">解放</text>
+<rect x="17" y="36" width="116" height="40" rx="3" fill="#fff" stroke="#a0a2ad" stroke-width="1"/>
+<text x="75.0" y="60.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">共通ルート</text>
+<rect x="155" y="105" width="208" height="52" rx="3" fill="#f3f1f5" stroke="#a0a2ad" stroke-width="1"/>
+<text x="259.0" y="128.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">5人の個別恋愛ルート</text>
+<text x="259.0" y="144.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">ルナ・リリス・乃江・弥生・りつ</text>
+<rect x="438" y="110" width="166" height="42" rx="3" fill="#fff" stroke="#a0a2ad" stroke-width="1"/>
+<text x="521.0" y="135.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">GOOD / BAD END</text>
+<rect x="155" y="209" width="208" height="52" rx="3" fill="#f3f1f5" stroke="#a0a2ad" stroke-width="1"/>
+<text x="259.0" y="232.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">しずかルート</text>
+<text x="259.0" y="248.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">個別恋愛</text>
+<rect x="438" y="214" width="166" height="42" rx="3" fill="#fff" stroke="#a0a2ad" stroke-width="1"/>
+<text x="521.0" y="239.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">入れ替わり END</text>
+<rect x="155" y="313" width="208" height="52" rx="3" fill="#eef0f3" stroke="#a0a2ad" stroke-width="1"/>
+<text x="259.0" y="336.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">MAIN 1</text>
+<text x="259.0" y="352.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">観測</text>
+<rect x="438" y="318" width="166" height="42" rx="3" fill="#fff" stroke="#a0a2ad" stroke-width="1"/>
+<text x="521.0" y="343.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">MAIN 1 END</text>
+<rect x="155" y="417" width="208" height="52" rx="3" fill="#eef0f3" stroke="#a0a2ad" stroke-width="1"/>
+<text x="259.0" y="440.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">MAIN 2</text>
+<text x="259.0" y="456.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">反転</text>
+<rect x="438" y="422" width="166" height="42" rx="3" fill="#fff" stroke="#a0a2ad" stroke-width="1"/>
+<text x="521.0" y="447.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">MAIN 2 END</text>
+<rect x="155" y="521" width="208" height="52" rx="3" fill="#eef0f3" stroke="#a0a2ad" stroke-width="1"/>
+<text x="259.0" y="544.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">MAIN 3</text>
+<text x="259.0" y="560.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">帰結</text>
+<rect x="438" y="526" width="166" height="42" rx="3" fill="#e8e8ee" stroke="#a0a2ad" stroke-width="1"/>
+<text x="521.0" y="551.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">TRUE END</text>
+<path d="M604 443H632V585H529M513 585H259V601" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M529 585 Q521 571 513 585" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M521 568V674" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="155" y="601" width="208" height="50" rx="3" fill="#f5f4f7" stroke="#a0a2ad" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="259.0" y="623.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">HIDDEN 恋愛ルート</text>
+<text x="259.0" y="639.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">個別隠しEND・大野美月</text>
+<rect x="438" y="674" width="166" height="50" rx="3" fill="#f5f4f7" stroke="#a0a2ad" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="521.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#34363e">HIDDEN シナリオ</text>
+<text x="521.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#34363e">TRUE END後</text>
+<text x="17" y="22" font-size="10" font-weight="400" text-anchor="start" fill="#747782">GAME DESIGN / ROUTE MAP</text>
+<path d="M24 747H57" fill="none" stroke="#777982" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="65" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#34363e">シナリオ分岐・進行</text>
+<path d="M255 747H288" fill="none" stroke="#777982" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="296" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#34363e">クリア履歴による解放</text>
+<text x="24" y="773" font-size="10" font-weight="400" text-anchor="start" fill="#737780">各ルートの詳細条件は別途管理</text>
+
+<path d="M24 788H626" stroke="#c9cbd0" stroke-width=".8"/>
+<text x="24" y="807" font-size="10" text-anchor="start" fill="#535762">01　MAIN 2クリア後、入れ替わりENDには到達不可（達成履歴は保持）。</text>
+<text x="24" y="826" font-size="10" text-anchor="start" fill="#535762">02　MAIN 3：入れ替わりEND・MAIN 1 END・MAIN 2 ENDの全履歴が必要。</text>
+<text x="24" y="845" font-size="10" text-anchor="start" fill="#535762">03　MAIN 2 END確定後は同一RUNでMAIN 3へ継続。過去RUNの記憶は引き継がない。</text>
+<text x="24" y="864" font-size="10" text-anchor="start" fill="#535762">04　HIDDEN恋愛：MAIN 2クリアが前提。個別ENDの追加条件・実装は再精査中。</text>
+<text x="24" y="883" font-size="10" text-anchor="start" fill="#535762">05　個別恋愛ルートの詳細解放条件は別途管理。</text>
+</svg>

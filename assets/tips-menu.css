@@ -1,0 +1,82 @@
+#glossary .glossary-index {
+  gap: 1.5rem;
+  color: #eeeaf8;
+}
+#glossary .glossary-index > .glossary-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  border: 1px solid #585375;
+  border-radius: .65rem;
+  background: #14172a;
+  padding: clamp(.75rem, 2vw, 1.25rem);
+}
+#glossary .glossary-index .glossary-group-label {
+  grid-column: 1 / -1;
+  margin: 0 0 .25rem;
+  color: #e2d6fb;
+  font-size: 1.125rem;
+  border-color: #50496b;
+}
+#glossary .tips-card {
+  min-width: 0;
+  border: 1px solid #706583;
+  border-radius: .5rem;
+  padding: 1rem;
+  background: #20233a;
+  box-shadow: 0 2px 5px #080a15a0;
+  overflow-wrap: anywhere;
+}
+#glossary .tips-card-no {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .45rem;
+  color: #d4c1f3;
+  font: 500 .75rem/1.35 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+}
+#glossary .tips-card-no::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, #a695ce66, transparent);
+}
+#glossary .tips-card h5 {
+  font-family: var(--serif);
+  margin: 0;
+  color: #f6efff;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+#glossary .tips-card small { color: #cbbce7; }
+#glossary .tips-card p {
+  font-family: var(--sans);
+  margin: .45rem 0 0;
+  color: #e4ddef;
+  font-size: 13px;
+  line-height: 1.65;
+}
+@media (max-width: 950px) {
+  #glossary .glossary-index > .glossary-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  #glossary .glossary-index > .glossary-group { grid-template-columns: minmax(0, 1fr); }
+}
+
+#glossary .tips-tsutomu-note {
+  margin-top: .85rem;
+  padding: .55rem .7rem;
+  border-inline-start: 2px solid #ac9ad1;
+  background: #302940;
+  border-radius: 0 .25rem .25rem 0;
+}
+#glossary .tips-tsutomu-note h6 {
+  margin: 0;
+  color: #e2cffa;
+  font: 600 12px/1.4 ui-monospace, monospace;
+  letter-spacing: .1em;
+}
+
+#glossary .tips-card .tips-tsutomu-note p { color: #f0e6fa; }

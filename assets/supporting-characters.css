@@ -1,0 +1,55 @@
+.supporting-characters {
+  color: #212333;
+}
+
+.supporting-characters > .container {
+  max-width: 68rem;
+}
+
+.supporting-characters h3 {
+  margin: 2.5rem 0 .75rem;
+  color: #4b3c58;
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.supporting-characters .revision-list {
+  margin: .75rem 0 2.25rem;
+  border-color: #cec7d4;
+}
+
+.supporting-characters .revision-list > div {
+  grid-template-columns: minmax(11rem, 1fr) minmax(0, 2.5fr);
+  gap: .5rem clamp(1.25rem, 5vw, 3rem);
+  padding: 1rem 0;
+  border-color: #ded8e3;
+}
+
+.supporting-characters .revision-list dt {
+  font-family: var(--serif);
+  font-size: clamp(1.12rem, 2vw, 1.4rem);
+  line-height: 1.45;
+}
+
+.supporting-characters .revision-list dt small {
+  margin-top: .28rem;
+  color: #51465d;
+  font-family: var(--sans);
+  font-size: .94rem;
+  line-height: 1.55;
+}
+
+.supporting-characters .revision-list dd {
+  max-width: 39rem;
+  color: #282535;
+  font-size: clamp(1rem, 1.6vw, 1.1rem);
+  line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+  .supporting-characters .revision-list > div {
+    grid-template-columns: 1fr;
+    padding-block: 1rem 1.15rem;
+  }
+}
