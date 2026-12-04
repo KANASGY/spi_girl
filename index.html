@@ -465,12 +465,11 @@
 }
 </style>
 <style>
-#world { background: #000; color: #fff; }
-#world .world-theory-header,
+#world { background: #fff; color: #101422; }
 #world .world-theory-header :is(.eyebrow, .section-title, .world-theory-en),
 #world .world-theory-text,
 #world .world-theory-closing,
-#world .world-theory-credit { color: #fff; }
+#world .world-theory-credit { color: #101422; }
 #world::before { content: none; }
 #world .world-lead { max-width: 44rem; }
 #world .world-section-diagram {
@@ -678,6 +677,10 @@
 .world-theory-header{margin-bottom:28px}.world-theory-header .section-title{margin:9px 0 2px;font-size:clamp(30px,4.1vw,49px)}
 .world-theory-en{font-size:11px;letter-spacing:.22em;color:var(--muted);margin:0}
 .world-theory-figure{margin:0 0 38px}
+#world .world-theory-figure{width:min(2048px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
+#world .world-theory-figure figcaption{justify-content:flex-end}
+#world .world-theory-figure figcaption a{color:#101422;font-size:14px}
+@media(max-width:650px){#world .world-theory-figure{width:calc(100vw - 24px)}}
 .world-theory-figure a{display:block}.world-theory-figure img{display:block;width:100%;height:auto;border-radius:2px}
 .world-theory-figure figcaption{font-size:11px;line-height:1.8;color:var(--muted);margin-top:9px;display:flex;gap:12px;justify-content:space-between;align-items:baseline}
 .world-theory-figure figcaption a{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
@@ -723,6 +726,10 @@
       <h2 class="section-title" id="world-title">世界の構造</h2>
       <p class="world-theory-en" lang="en">WORLD STRUCTURE</p>
     </header>
+    <figure class="world-theory-figure">
+      <a href="assets/world-structure-revised.webp" target="_blank" rel="noopener" aria-label="世界構造図を原寸で開く（新しいタブ）"><img src="assets/world-structure-revised.webp" width="2048" height="1152" alt="意識世界に内包される物質世界、自然のフィルター、局所結界を示す世界構造図" loading="lazy"></a>
+      <figcaption><a href="assets/world-structure-revised.webp" target="_blank" rel="noopener">原寸画像を開く ↗</a></figcaption>
+    </figure>
     <div class="world-theory-text">
       <p>我々が認識している世界は、世界のすべてではない。</p>
       <p>身体や物質が存在する「物質世界」は、より広大な「意識世界」に内包されている。</p>
