@@ -468,8 +468,6 @@
 #world { background: #000; color: #fff; }
 #world .world-theory-header,
 #world .world-theory-header :is(.eyebrow, .section-title, .world-theory-en),
-#world .world-theory-figure figcaption,
-#world .world-theory-figure figcaption a,
 #world .world-theory-text,
 #world .world-theory-closing,
 #world .world-theory-credit { color: #fff; }
@@ -680,10 +678,7 @@
 .world-theory-header{margin-bottom:28px}.world-theory-header .section-title{margin:9px 0 2px;font-size:clamp(30px,4.1vw,49px)}
 .world-theory-en{font-size:11px;letter-spacing:.22em;color:var(--muted);margin:0}
 .world-theory-figure{margin:0 0 38px}
-#world .world-theory-figure{width:min(1672px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
-#world .world-theory-figure figcaption{font-size:14px}
-#world .world-theory-figure figcaption a{font-weight:700}
-@media(max-width:650px){#world .world-theory-figure{width:calc(100vw - 24px)}}.world-theory-figure a{display:block}.world-theory-figure img{display:block;width:100%;height:auto;border-radius:2px}
+.world-theory-figure a{display:block}.world-theory-figure img{display:block;width:100%;height:auto;border-radius:2px}
 .world-theory-figure figcaption{font-size:11px;line-height:1.8;color:var(--muted);margin-top:9px;display:flex;gap:12px;justify-content:space-between;align-items:baseline}
 .world-theory-figure figcaption a{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
 .world-theory-text{columns:2;column-gap:clamp(30px,5vw,70px);font-family:var(--serif);font-size:clamp(15px,1.5vw,17px);line-height:2.05}
@@ -712,9 +707,15 @@
     <p>キャットフィッシュを見分ける方法は、いまだに見つかっていない。</p>
     <p class="prologue-ending">あなたの隣にいる人も、<br>ひょっとすると、キャットフィッシュかもしれない。</p>
     <p style="text-align:right;margin:1.5rem 0 0;font-size:.875rem;line-height:1.8">神崎修司</p>
-    <p><a href="#world" style="color:inherit;text-decoration:underline;text-underline-offset:0.25em">世界構造図を見る ↓</a></p>
   </div>
 </section>
+<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">STORY</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
+  <p>入学式の日、オレ、杉村ツトムは自己啓発サークルにつかまった。どう断ろうか考えていると、見知らぬ女子学生が割って入った。</p>
+  <p>「すみません。この人、私と約束があるので」<br>「助かりました。で、約束って？」<br>「運命の人なんです。」<br>「え？俺が？君の？」<br>「いえ、スピ研に入部することが」<br>「部員は女の子ばかりです」</p>
+  <p>助けてくれたのは櫻井ルナさん。スピリチュアル文化研究会、略してスピ研の部員だった。勧誘から逃れたオレは、その足で別のサークルの部室へ連れて行かれた。</p>
+  <p>夢占い、タロット、ダウジング、魔術、龍。オレが「偶然でしょ？」と言うと、誰かが椅子を引いて座り直す。話が長くなる合図だ。半信半疑のくせに、気がつけば授業が終わるたびに部室に入り浸っていた。</p>
+  <p>俺の大学生活は、こんな形で始まった。</p>
+</div></div></section>
 <section class="world-theory" id="world" aria-labelledby="world-title">
   <div class="container">
     <header class="world-theory-header">
@@ -722,16 +723,12 @@
       <h2 class="section-title" id="world-title">世界の構造</h2>
       <p class="world-theory-en" lang="en">WORLD STRUCTURE</p>
     </header>
-    <figure class="world-theory-figure">
-      <a href="assets/world-structure-layers.webp" target="_blank" rel="noopener" aria-label="世界構造図を拡大（新しいタブ）"><img src="assets/world-structure-layers.webp" width="1672" height="941" alt="意識世界に内包される物質世界、自然の認識フィルター、局所的な結界を示す世界構造図" loading="lazy"></a>
-      <figcaption>図版注：結界は意識体の接近そのものを妨げるのではなく、物質世界への直接的な干渉を抑える。<a href="assets/world-structure-layers.webp" target="_blank" rel="noopener">原寸画像を開く ↗</a></figcaption>
-    </figure>
     <div class="world-theory-text">
       <p>我々が認識している世界は、世界のすべてではない。</p>
       <p>身体や物質が存在する「物質世界」は、より広大な「意識世界」に内包されている。</p>
       <p>意識世界には、身体を持たず、記憶や感情、意思を持って活動する存在がいる。我々は彼らを「意識体」と呼んでいる。</p>
       <p>二つの世界の間には、情報の伝達を制限する自然のフィルターが存在する。そのため、我々は通常、意識体の存在を認識することができない。しかし、意識体が物質世界に接近するにつれ、その認識は鮮明になっていく。</p>
-      <p>一方、図に示した「結界」は、自然のフィルターとは異なり、意識体による物質世界への直接的な干渉を抑えるために、特定の地域に設置された人工的な仕組みだ。</p>
+      <p>一方、「結界」は、自然のフィルターとは異なり、意識体による物質世界への直接的な干渉を抑えるために、特定の地域に設置された人工的な仕組みだ。</p>
     </div>
     <p class="world-theory-closing">我々は、もう一つの世界の存在に気づかぬまま、<br class="world-theory-break">その中で暮らしているのかもしれない。</p>
     <p class="world-theory-credit">神崎修司</p>
@@ -761,13 +758,6 @@
     <p class="world-theory-credit">神崎修司</p>
   </div>
 </section>
-<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">STORY</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
-  <p>入学式の日、オレ、杉村ツトムは自己啓発サークルにつかまった。どう断ろうか考えていると、見知らぬ女子学生が割って入った。</p>
-  <p>「すみません。この人、私と約束があるので」<br>「助かりました。で、約束って？」<br>「運命の人なんです。」<br>「え？俺が？君の？」<br>「いえ、スピ研に入部することが」<br>「部員は女の子ばかりです」</p>
-  <p>助けてくれたのは櫻井ルナさん。スピリチュアル文化研究会、略してスピ研の部員だった。勧誘から逃れたオレは、その足で別のサークルの部室へ連れて行かれた。</p>
-  <p>夢占い、タロット、ダウジング、魔術、龍。オレが「偶然でしょ？」と言うと、誰かが椅子を引いて座り直す。話が長くなる合図だ。半信半疑のくせに、気がつけば授業が終わるたびに部室に入り浸っていた。</p>
-  <p>俺の大学生活は、こんな形で始まった。</p>
-</div></div></section>
 <section class="cast" id="characters"><div class="container"><div class="section-head reveal show"><div><div class="eyebrow">THE SIX HEROINES</div><h2 class="section-title">六人のヒロイン。<br/>六つの秘密。</h2></div><p class="note">未来を信じる人も、疑う人も。<br/>彼女たちは、それぞれ違う不思議を抱えている。<br/>カードを選ぶとプロフィールが切り替わります。</p></div><div aria-label="ヒロインを選択" class="cards" role="group"><button aria-pressed="true" class="char luna active" data-char="luna" type="button">
 <span class="item-frame"><img alt="" class="item-art" data-profile-src="assets/luna-moon-dial-white.webp" height="768" src="assets/luna-moon-dial.webp" width="768"></span><span class="id">01 / DREAM</span><span aria-hidden="true" class="char-numeral">01</span>
 <span class="detail"><span class="en">LUNA SAKURAI</span><h3>櫻井ルナ</h3><span class="card-catchcopy">極度の天然。世間知らずのナルコレプシー。</span><span class="motif">月齢回転盤 ｜ 夢・偶然の一致</span></span>
