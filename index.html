@@ -391,7 +391,7 @@
 @media(max-width:650px){#world .history-grid{grid-template-columns:1fr}.true-reveal{padding:88px 0}#game-design .ending-principle{padding:20px 18px}#game-design .arch-all{grid-template-columns:1fr}#game-design .arch-all .arch-hero{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;text-align:left}}
 </style><style>
 .prologue {
-  padding: clamp(4.5rem, 10vw, 8rem) clamp(1.375rem, 6vw, 3rem);
+  padding: clamp(10rem, 23vw, 24rem) clamp(1.375rem, 6vw, 3rem) clamp(4.5rem, 10vw, 8rem);
   background-color: #0b1631;
   background-image:
     linear-gradient(to bottom, transparent 35%, #0b1631 95%),
@@ -404,7 +404,7 @@
   color: #edf0f6;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", "Noto Serif JP", serif;
 }
-.prologue-inner,
+.prologue-inner { max-width: 52rem; margin-inline: auto; }
 #about .intro-story-inner { max-width: 35rem; margin-inline: auto; }
 #about.intro {
   padding-inline: clamp(1.375rem, 6vw, 3rem);
@@ -701,6 +701,9 @@
 #prologue, #prologue h2, #prologue p {
   font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
 }
+</style>
+<style>
+main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
 </style>
 </head>
 <body>
