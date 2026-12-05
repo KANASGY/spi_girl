@@ -808,6 +808,56 @@ main > #about.intro {
   }
 }
 </style>
+<style id="lp-reading-typography">
+main {
+  --reading-size: clamp(1rem, .95rem + .2vw, 1.125rem);
+  --detail-size: clamp(.9375rem, .9rem + .16vw, 1.0625rem);
+}
+#prologue .prologue-inner > p,
+#world .world-theory-text,
+#about .intro-narrative {
+  font-size: var(--reading-size);
+  line-height: 1.85;
+}
+#prologue .prologue-inner > p { max-inline-size: 40em; }
+#world .world-theory-text {
+  max-inline-size: 72rem;
+  margin-inline: auto;
+  column-gap: clamp(2rem, 4vw, 4rem);
+}
+#world .world-theory-text p { margin-bottom: .9em; }
+#about .intro-narrative { max-width: min(100%, 36em); }
+#about .intro-narrative > p { line-height: inherit; margin-bottom: .9em; }
+#about .intro-narrative > p:first-child { font-size: 1.06em; }
+#info .spec-box { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#info .spec-box .spec > span { font-size: clamp(1.125rem, 1rem + .55vw, 1.5rem); line-height: 1.55; }
+#info .spec-box .spec > strong { font-size: .9375rem; }
+#info .spec .spec-subtitle { font-size: var(--detail-size); }
+#characters .char-detail :is(dd, p),
+#heroine-dialogue-lines dd,
+.supporting-characters .revision-list dd,
+#barrier-system :is(p, li, dd),
+#experience :is(.note, p),
+#game-design :is(.game-lead, .game-explain p),
+#true-route p,
+#culture :is(.note, .culture-intro, .culture-item p),
+#dictionary :is(.archive-deck, figcaption p, dd),
+#glossary :is(.archive-heading p, details p),
+#production-schedule .schedule-item small {
+  font-size: var(--detail-size);
+  line-height: 1.75;
+}
+#characters .card-catchcopy { line-height: 1.55; }
+.supporting-characters .revision-list dt small { font-size: .875rem; line-height: 1.5; }
+#story .incident-body .story-copy { font-size: var(--reading-size); line-height: 1.8; }
+@media (max-width: 760px) {
+  #world .world-theory-text { columns: 1; max-inline-size: 40em; }
+  #info .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  #info .spec-box { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
