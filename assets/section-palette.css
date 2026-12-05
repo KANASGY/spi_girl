@@ -116,3 +116,99 @@
     margin: 0 0 .75rem;
   }
 }
+
+main > #about.intro {
+  color: var(--section-ink);
+  background-color: var(--section-paper);
+  background-image: linear-gradient(90deg, #eef3fdf5, #eef3fddd 49%, #eef3fd60),
+    url("story-campus.webp");
+}
+
+#about #intro-story-title,
+#culture :is(.eyebrow, .note, .culture-index, .culture-terms),
+#barrier-system .eyebrow,
+#production-schedule .schedule-item small {
+  color: var(--section-muted);
+}
+
+#culture.culture-section,
+#barrier-system.revision-paper,
+#production-schedule.specs {
+  background: var(--section-paper);
+  color: var(--section-ink);
+}
+
+#culture .culture-item,
+#production-schedule .schedule-item {
+  background: #f8faff;
+  border-color: var(--section-line);
+}
+
+#production-schedule .spec-wide {
+  color: var(--section-ink);
+  border-color: var(--section-line);
+  background: #dce5f7;
+}
+
+main > #info,
+#experience.unified-experience,
+#glossary.glossary-section,
+body > .footer {
+  background-color: var(--opening-navy);
+  color: var(--opening-white);
+}
+
+#story.story {
+  background-color: var(--opening-navy);
+  background-image: linear-gradient(90deg, #0b1328ed, #131f3d96 48%, #0b1328eb),
+    url("incident-wave-banner.webp");
+}
+
+#story :is(.eyebrow, .incident-caption),
+#experience :is(.eyebrow, .unified-lead, .exper-grid > .feature p),
+#info .spec :is(strong, .spec-subtitle),
+#glossary :is(.tips-card small, .tips-card p) {
+  color: var(--opening-muted);
+}
+
+#experience .experience-masthead {
+  border-color: #455982;
+  background-image: linear-gradient(90deg, #0b1328fa, #131f3de8 50%, #131f3d9c),
+    url("prologue-city.webp");
+}
+
+#experience .exper-grid > .feature {
+  border-color: #455982;
+}
+
+#experience .exper-grid > .experience-mystery {
+  border-inline-start-color: var(--opening-violet);
+  background: var(--section-blue);
+}
+
+#glossary :is(.archive-sheet, .tips-topic, .tips-card) {
+  color: var(--opening-white);
+  background-color: var(--section-blue);
+  border-color: #455982;
+}
+
+#glossary .tips-tsutomu-note {
+  border-inline-start-color: var(--opening-violet);
+  background-color: #1c2a4c;
+}
+
+body > .footer :is(.wordmark, .footnav a) {
+  color: var(--opening-white);
+}
+
+@media (max-width: 650px) {
+  #story.story {
+    background-image: linear-gradient(#0b1328d9, #0b1328eb), url("incident-wave-banner.webp");
+  }
+}
+
+@media (max-width: 760px) {
+  main > #about.intro {
+    background-image: linear-gradient(#eef3fdd9, #eef3fde8), url("story-campus.webp");
+  }
+}
