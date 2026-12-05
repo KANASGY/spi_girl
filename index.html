@@ -729,9 +729,43 @@ main h2.section-title, #prologue-title, #about #intro-story-title, #dictionary #
   font-family: "Section Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
 }
 </style>
+<style>
+main > #info {
+  background: #0b1530;
+  color: #f4f6ff;
+  padding: clamp(2.75rem, 5vw, 5rem) 0;
+}
+#info .section-title { color: inherit; margin: 0 0 1.5rem; }
+#info .spec-box {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+#info .spec {
+  padding: .75rem 0 0;
+  border: 0;
+  border-top: 1px solid #45546f;
+}
+#info .spec span { color: #f4f6ff; }
+#info .spec strong, #info .spec-subtitle, #info .schedule-item small { color: #c1cde7; }
+#info .spec-wide { background: #111f3c; border: 1px solid #45546f; padding: 1rem; }
+#info .schedule-item { background: #0b1530; border-color: #45546f; }
+#info .schedule-item b { color: #f4f6ff; }
+@media (max-width: 760px) {
+  #info .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  #info .spec-box { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
 </head>
 <body>
-<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#info">インフォ</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
+<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
 <main>
 <section class="hero" id="top">
   <h1><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></h1>
@@ -790,6 +824,7 @@ main h2.section-title, #prologue-title, #about #intro-story-title, #dictionary #
     <p class="world-theory-closing">我々は、もう一つの世界を知らないまま、<br>その中で暮らしている。</p>
   </div>
 </section>
+<section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>TITLE</strong><span>スピ系彼女<small class="spec-subtitle">見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>GENRE</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>SETTING</strong><span>2026年・大学</span></div><div class="spec"><strong>HEROINES</strong><span>6人</span></div><div class="spec"><strong>SCENARIO</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>ENDINGS</strong><span>GOOD END・BAD END・入れ替わりEND・TRUE END・HIDDEN END</span></div><div class="spec"><strong>STATUS</strong><span>シナリオ執筆中</span></div><div class="spec spec-wide"><strong>SCENARIO PRODUCTION SCHEDULE</strong><span class="schedule-title">シナリオ制作スケジュール</span><div class="schedule-grid"><div class="schedule-item"><b>企画原案</b><small>本ページ</small></div><div class="schedule-item"><b>設定資料</b><small>2027年1月</small></div><div class="schedule-item"><b>ゲームシナリオ</b><small>2027年4月</small></div><div class="schedule-item"><b>フラグ表</b><small>2027年4月</small></div><div class="schedule-item"><b>シナリオテキスト</b><small>2027年7月</small></div><div class="schedule-item"><b>演出スクリプト</b><small>2027年11月</small></div></div></div></div></div></section>
 <section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
   <p>一浪の末、オレ、杉村ツトムは、私立緑山学院大学に通うことになった。</p>
   <p>入学初日。キャンパスでは、あちこちのサークルが新入生に声をかけ、ビラを配っていた。</p>
@@ -944,7 +979,6 @@ main h2.section-title, #prologue-title, #about #intro-story-title, #dictionary #
 </div>
 </div>
 </section>
-<section class="specs" id="info"><div class="container"><div class="eyebrow">PROJECT INFORMATION</div><h2 class="section-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>TITLE</strong><span>スピ系彼女<small class="spec-subtitle">見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>GENRE</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>SETTING</strong><span>2026年・大学</span></div><div class="spec"><strong>HEROINES</strong><span>6人</span></div><div class="spec"><strong>SCENARIO</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>ENDINGS</strong><span>GOOD END・BAD END・入れ替わりEND・TRUE END・HIDDEN END</span></div><div class="spec"><strong>STATUS</strong><span>シナリオ執筆中</span></div><div class="spec spec-wide"><strong>SCENARIO PRODUCTION SCHEDULE</strong><span class="schedule-title">シナリオ制作スケジュール</span><div class="schedule-grid"><div class="schedule-item"><b>企画原案</b><small>本ページ</small></div><div class="schedule-item"><b>設定資料</b><small>2027年1月</small></div><div class="schedule-item"><b>ゲームシナリオ</b><small>2027年4月</small></div><div class="schedule-item"><b>フラグ表</b><small>2027年4月</small></div><div class="schedule-item"><b>シナリオテキスト</b><small>2027年7月</small></div><div class="schedule-item"><b>演出スクリプト</b><small>2027年11月</small></div></div></div></div></div></section>
 <section class="world-archive" id="dictionary" aria-labelledby="dictionary-title">
   <div class="container">
     <header class="archive-header">
