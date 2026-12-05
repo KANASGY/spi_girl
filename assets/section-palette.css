@@ -11,9 +11,32 @@
   color: var(--opening-white);
 }
 
-#world :is(.eyebrow, .world-theory-en, .world-theory-credit),
-#world .world-theory-figure figcaption a {
+#world :is(.eyebrow, .world-theory-en, .world-theory-credit) {
   color: var(--opening-muted);
+}
+
+#world #world-title,
+#world .world-theory-question {
+  color: var(--opening-white);
+}
+
+#world .world-theory-text > p {
+  color: var(--opening-muted);
+}
+
+#world .world-theory-text strong {
+  color: var(--opening-white);
+}
+
+#world .world-theory-figure figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .45rem .85rem;
+  border: 1px solid #667da8;
+  border-radius: .35rem;
+  background: var(--opening-navy);
+  color: var(--opening-white);
 }
 
 #dictionary.world-archive {
