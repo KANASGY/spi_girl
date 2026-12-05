@@ -772,16 +772,17 @@ main > #info .section-title {
 </style>
 <style id="story-reading-layout">
 main > #about.intro {
-  background: #fff;
+  background-color: #fff;
+  background-image:
+    linear-gradient(90deg, rgba(255,255,255,.94) 0%, rgba(255,255,255,.85) 49%, rgba(255,255,255,.23) 100%),
+    linear-gradient(180deg, #fff, rgba(255,255,255,0) 32%),
+    url("assets/story-campus.webp");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
   position: relative;
   text-align: left;
   padding-block: clamp(3rem, 7vw, 7rem);
-}
-#about.intro::before {
-  display: block;
-  width: min(44vw, 46rem);
-  opacity: .28;
-  pointer-events: none;
 }
 #about #intro-story-title { font-size: clamp(1.65rem, 3.2vw, 2.75rem); }
 #about .intro-narrative { max-width: 35em; font-size: clamp(1rem, 1.4vw, 1.125rem); }
@@ -797,24 +798,13 @@ main > #about.intro {
 #about .intro-narrative > p:last-child { margin-bottom: 0; }
 @media (min-width: 761px) and (max-width: 1700px) {
   #about .intro-narrative { max-width: min(35em, 100%); }
-  #about.intro::before { width: min(30vw, 28rem); }
 }
 @media (max-width: 760px) {
-  main > #about.intro { padding-bottom: 0; }
-  #about.intro::before { display: none; }
-  #about.intro::after {
-    content: "";
-    display: block;
-    position: static;
-    width: 100%;
-    aspect-ratio: 2 / 1;
-    margin-top: 1.5rem;
-    border: 0;
-    border-radius: 0;
-    background: url("assets/story-campus.webp") center bottom / cover no-repeat;
-    opacity: .38;
-    mask-image: linear-gradient(transparent, #000 75%);
-    pointer-events: none;
+  main > #about.intro {
+    background-image:
+      linear-gradient(180deg, #fff 0%, rgba(255,255,255,.86) 45%, rgba(255,255,255,.65) 100%),
+      url("assets/story-campus.webp");
+    background-size: auto, auto min(72vh, 36rem);
   }
 }
 </style>
