@@ -347,15 +347,15 @@
 @media(max-width:600px){#game-design .architect-map{padding:24px 12px;border-radius:11px}#game-design .arch-stage{padding:13px 9px 12px}#game-design .arch-branches{gap:8px}#game-design .arch-branches.arch-single{max-width:calc(50% - 4px)}#game-design .arch-hero{padding:12px 5px 8px}#game-design .arch-hero>b{font-size:18px}#game-design .arch-ends{gap:4px}#game-design .arch-ends span{font-size:10px;padding:6px 1px}#game-design .arch-gate span{font-size:12px}#game-design .arch-line{height:23px}#game-design .arch-note{font-size:11px}}
 #info .spec span{font-family:var(--serif);font-weight:600}
 #info .spec-subtitle{display:block;margin-top:5px;font:500 12px/1.7 var(--serif);letter-spacing:.02em;color:#6f6576}
-#info .spec-wide{grid-column:1/-1;background:#f5f1f8;border:1px solid #e2dbe8;border-radius:8px;padding:24px 28px}
-#info .spec-wide,#info .spec-wide span{font-family:var(--serif)}
-#info .spec-wide>strong{font-size:12px}
-#info .schedule-title{font-size:27px;font-weight:700;color:#30283f;margin-top:9px}
-#info .schedule-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
-#info .schedule-item{background:#fff;border:1px solid #e2dbe8;border-radius:6px;padding:15px 16px;font-family:var(--serif)}
-#info .schedule-item b{display:block;font-size:18px;line-height:1.55;color:#30283f}
-#info .schedule-item small{display:block;font-size:14px;line-height:1.6;color:#8d75a4;margin-top:5px}
-@media(max-width:650px){#info .spec-wide{padding:20px 17px}#info .schedule-title{font-size:23px}#info .schedule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#info .schedule-item b{font-size:16px}#info .schedule-item small{font-size:13px}}
+#production-schedule .spec-wide{grid-column:1/-1;background:#f5f1f8;border:1px solid #e2dbe8;border-radius:8px;padding:24px 28px}
+#production-schedule .spec-wide,#production-schedule .spec-wide span{font-family:var(--serif)}
+#production-schedule .spec-wide>strong{font-size:12px}
+#production-schedule .schedule-title{font-size:27px;font-weight:700;color:#30283f;margin-top:9px}
+#production-schedule .schedule-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+#production-schedule .schedule-item{background:#fff;border:1px solid #e2dbe8;border-radius:6px;padding:15px 16px;font-family:var(--serif)}
+#production-schedule .schedule-item b{display:block;font-size:18px;line-height:1.55;color:#30283f}
+#production-schedule .schedule-item small{display:block;font-size:14px;line-height:1.6;color:#8d75a4;margin-top:5px}
+@media(max-width:650px){#production-schedule .spec-wide{padding:20px 17px}#production-schedule .schedule-title{font-size:23px}#production-schedule .schedule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#production-schedule .schedule-item b{font-size:16px}#production-schedule .schedule-item small{font-size:13px}}
 #world .world-intro.show .orbit-a{animation:worldOrbitA 11s ease-in-out infinite}
 #world .world-intro.show .orbit-b{animation:worldOrbitB 11s ease-in-out infinite}
 #world .world-intro.show .boundary-cut{animation:worldBoundaryPulse 5.5s ease-in-out infinite}
@@ -752,10 +752,7 @@ main > #info {
   border-top: 1px solid #45546f;
 }
 #info .spec span { color: #f4f6ff; }
-#info .spec strong, #info .spec-subtitle, #info .schedule-item small { color: #c1cde7; }
-#info .spec-wide { background: #111f3c; border: 1px solid #45546f; padding: 1rem; }
-#info .schedule-item { background: #0b1530; border-color: #45546f; }
-#info .schedule-item b { color: #f4f6ff; }
+#info .spec strong, #info .spec-subtitle { color: #c1cde7; }
 @media (max-width: 760px) {
   #info .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -824,7 +821,7 @@ main > #info {
     <p class="world-theory-closing">我々は、もう一つの世界を知らないまま、<br>その中で暮らしている。</p>
   </div>
 </section>
-<section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>TITLE</strong><span>スピ系彼女<small class="spec-subtitle">見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>GENRE</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>SETTING</strong><span>2026年・大学</span></div><div class="spec"><strong>HEROINES</strong><span>6人</span></div><div class="spec"><strong>SCENARIO</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>ENDINGS</strong><span>GOOD END・BAD END・入れ替わりEND・TRUE END・HIDDEN END</span></div><div class="spec"><strong>STATUS</strong><span>シナリオ執筆中</span></div><div class="spec spec-wide"><strong>SCENARIO PRODUCTION SCHEDULE</strong><span class="schedule-title">シナリオ制作スケジュール</span><div class="schedule-grid"><div class="schedule-item"><b>企画原案</b><small>本ページ</small></div><div class="schedule-item"><b>設定資料</b><small>2027年1月</small></div><div class="schedule-item"><b>ゲームシナリオ</b><small>2027年4月</small></div><div class="schedule-item"><b>フラグ表</b><small>2027年4月</small></div><div class="schedule-item"><b>シナリオテキスト</b><small>2027年7月</small></div><div class="schedule-item"><b>演出スクリプト</b><small>2027年11月</small></div></div></div></div></div></section>
+<section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>TITLE</strong><span>スピ系彼女<small class="spec-subtitle">見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>GENRE</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>SETTING</strong><span>2026年・大学</span></div><div class="spec"><strong>HEROINES</strong><span>6人</span></div><div class="spec"><strong>SCENARIO</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>ENDINGS</strong><span>GOOD END・BAD END・入れ替わりEND・TRUE END・HIDDEN END</span></div><div class="spec"><strong>STATUS</strong><span>シナリオ執筆中</span></div></div></div></section>
 <section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
   <p>一浪の末、オレ、杉村ツトムは、私立緑山学院大学に通うことになった。</p>
   <p>入学初日。キャンパスでは、あちこちのサークルが新入生に声をかけ、ビラを配っていた。</p>
@@ -979,6 +976,9 @@ main > #info {
 </div>
 </div>
 </section>
+<section id="production-schedule" class="specs" aria-labelledby="production-schedule-title"><div class="container">
+<div class="spec spec-wide"><h2 class="schedule-title" id="production-schedule-title">シナリオ制作スケジュール</h2><div class="schedule-grid"><div class="schedule-item"><b>企画原案</b><small>本ページ</small></div><div class="schedule-item"><b>設定資料</b><small>2027年1月</small></div><div class="schedule-item"><b>ゲームシナリオ</b><small>2027年4月</small></div><div class="schedule-item"><b>フラグ表</b><small>2027年4月</small></div><div class="schedule-item"><b>シナリオテキスト</b><small>2027年7月</small></div><div class="schedule-item"><b>演出スクリプト</b><small>2027年11月</small></div></div></div>
+</div></section>
 <section class="world-archive" id="dictionary" aria-labelledby="dictionary-title">
   <div class="container">
     <header class="archive-header">
