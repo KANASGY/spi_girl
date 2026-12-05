@@ -249,4 +249,11 @@ body > .footer :is(.wordmark, .footnav a) {
 
 #characters .book-mystery + .heroine-dialogue {
   margin-block-start: 0;
+  padding-inline: 23px;
+}
+
+@media (max-width: 650px) {
+  #characters .book-mystery + .heroine-dialogue {
+    padding-inline: 16px;
+  }
 }
