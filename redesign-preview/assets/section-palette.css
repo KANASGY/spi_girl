@@ -94,12 +94,6 @@
   background: #f3f6ff;
 }
 
-#game-design .revision-figure {
-  inline-size: min(78rem, calc(100vw - 24px));
-  max-inline-size: none;
-  margin-inline: calc((100% - min(78rem, calc(100vw - 24px))) / 2);
-}
-
 #game-design .revision-figure img {
   border: 1px solid var(--section-line);
 }
