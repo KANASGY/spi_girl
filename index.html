@@ -712,6 +712,23 @@
 <style>
 main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
 </style>
+<style>
+@font-face {
+  font-family: "Section Mincho";
+  src: url("assets/section-mincho.woff") format("woff");
+  font-display: swap;
+}
+main h2.section-title, #prologue-title, #about #intro-story-title, #dictionary #dictionary-title {
+  font-family: "Section Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.9rem, 4vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: .04em;
+}
+#prologue #prologue-title {
+  font-family: "Section Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#info">インフォ</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
@@ -721,7 +738,7 @@ main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
 </section>
 <section id="prologue" class="prologue" aria-labelledby="prologue-title">
   <div class="prologue-inner">
-    <h2 id="prologue-title">PROLOGUE</h2>
+    <h2 id="prologue-title">プロローグ</h2>
     <p class="prologue-opening">人間の意識は、身体と結びついている。</p>
     <p>その結びつきが失われたとき、意識はどうなるのだろうか。</p>
     <p>見た景色の記憶を保ったまま、身体を離れて存在するのだろうか。</p>
@@ -771,7 +788,7 @@ main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
     <p class="world-theory-credit">神崎修司</p>
   </div>
 </section>
-<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">STORY</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
+<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
   <p>入学式の日、オレ、杉村ツトムは自己啓発サークルにつかまった。どう断ろうか考えていると、見知らぬ女子学生が割って入った。</p>
   <p>「すみません。この人、私と約束があるので」</p>
   <p>彼女はオレの袖をつまんで歩き出した。勧誘の声が聞こえなくなったところで、ようやく手を離した。</p>
@@ -909,7 +926,7 @@ main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
   <div class="container">
     <header class="archive-header">
       <p class="archive-kicker">SPIRITUAL RESEARCH CLUB / GLOSSARY</p>
-      <h2 id="dictionary-title">WORLD<br class="archive-title-break"> ARCHIVE</h2>
+      <h2 id="dictionary-title">用語辞典</h2>
       <p class="archive-deck">世界の謎を読み解く。</p>
       <div class="archive-subtitle">スピリチュアル用語辞典<span>スピリチュアル文化研究会 編</span></div>
       <a class="archive-index-link" href="#archive-index">用語を検索</a>
@@ -1107,7 +1124,7 @@ main > #prologue { padding-top: clamp(10rem, 23vw, 24rem) !important; }
   </div>
 </section>
 <section aria-labelledby="glossary-title" class="glossary-section" id="glossary">
-<div class="container"><div class="glossary-heading reveal"><h2 class="section-title" id="glossary-title">TIPS</h2></div>
+<div class="container"><div class="glossary-heading reveal"><h2 class="section-title" id="glossary-title">ティップス</h2></div>
 <div class="archive-sheet"><div class="archive-mast"><span>TSUTOMU&#39;S NOTEBOOK</span><span>2026</span></div><div class="archive-heading"><h3>ツトムの備忘録</h3><p>調べたこと、分からなかったこと、読んだ本。忘れないうちに書いておく。読み返すと、分からなかったことのほうがだいたい面白い。</p><p>この備忘録には、知識・考察のほか、登場人物や書籍のメモを含めて142項目を収録しています。ゲーム内TIPSの100項目は開発時の目標数です。項目を開くと、物語の核心に触れる記述があります。</p></div><div class="glossary-index">
 <nav class="tips-jump" aria-label="TIPS索引"><a href="#tips-world">世界と事件</a><a href="#tips-science">観測・心理・夢</a><a href="#tips-spiritual">占い・信仰・実践</a><a href="#tips-philosophy">哲学と自己</a><a href="#tips-characters">登場人物</a><a href="#tips-books">書籍</a></nav>
 <div id="tips-a" class="tips-topics">
