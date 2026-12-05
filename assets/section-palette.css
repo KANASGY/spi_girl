@@ -1,0 +1,82 @@
+:root {
+  --section-blue: #131f3d;
+  --section-paper: #e9eef9;
+  --section-line: #b8c5df;
+  --section-ink: #182744;
+  --section-muted: #455576;
+}
+
+#world.world-theory {
+  background: linear-gradient(var(--opening-navy), var(--section-blue));
+  color: var(--opening-white);
+}
+
+#world :is(.eyebrow, .world-theory-en, .world-theory-credit),
+#world .world-theory-figure figcaption a {
+  color: var(--opening-muted);
+}
+
+#dictionary.world-archive {
+  --archive-ink: var(--opening-white);
+  --archive-muted: var(--opening-muted);
+  --archive-lilac: var(--opening-violet);
+  --archive-line: #455982;
+  background-color: var(--opening-navy);
+}
+
+#dictionary :is(.archive-header, .archive-plate) {
+  background-color: var(--section-blue);
+}
+
+#characters.cast,
+.supporting-characters.revision-paper,
+#game-design.game-design {
+  --ink: var(--section-ink);
+  --muted: var(--section-muted);
+  background: var(--section-paper);
+  color: var(--ink);
+}
+
+#characters.cast {
+  background: linear-gradient(#dce5f7, var(--section-paper) 34%);
+}
+
+#characters :is(.eyebrow, .section-head .note, .char-detail .tag),
+#game-design :is(.eyebrow, .game-lead, .revision-flow-notes, figcaption) {
+  color: var(--section-muted);
+}
+
+#characters .char {
+  --from: #23365e;
+  --to: #101d37;
+  border-color: #52668e;
+}
+
+#characters .char .detail {
+  background: #f6f8ff;
+  color: var(--section-ink);
+}
+
+#characters .char .en {
+  color: #3e527a;
+}
+
+#characters .char[aria-checked="true"],
+#characters .char.active {
+  border-color: #546eb1;
+  box-shadow: 0 0 0 2px #546eb1;
+}
+
+#characters .char-detail,
+#characters .heroine-dialogue,
+#game-design details {
+  border-color: var(--section-line);
+}
+
+#characters .heroine-dialogue {
+  background: #f3f6ff;
+}
+
+#game-design .revision-figure img {
+  border: 1px solid var(--section-line);
+}
