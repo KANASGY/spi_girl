@@ -858,6 +858,29 @@ main {
   #info .spec-box { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
+<style id="world-light-animation">
+.world-theory-figure .world-illuminated-diagram { position: relative; }
+.world-diagram-light {
+  position: absolute;
+  left: var(--light-x);
+  top: var(--light-y);
+  width: clamp(.65rem, 2.4%, 2.6rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--light-color, #e5e9ff) 0%, transparent 68%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  animation: world-diagram-glimmer 6s ease-in-out var(--light-delay, 0s) infinite;
+}
+@keyframes world-diagram-glimmer {
+  0%, 100% { opacity: .08; }
+  50% { opacity: .72; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-diagram-light { display: none; }
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
@@ -905,7 +928,7 @@ main {
       <p class="world-theory-en" lang="en">WORLD STRUCTURE</p>
     </header>
     <figure class="world-theory-figure">
-      <a href="assets/world-structure-clean-4096.webp" target="_blank" rel="noopener" aria-label="世界構造図を原寸で開く（新しいタブ）"><img src="assets/world-structure-clean-4096.webp" width="2048" height="1152" alt="意識世界に内包される物質世界、自然のフィルター、局所結界を示す世界構造図" loading="lazy"></a>
+      <a class="world-illuminated-diagram" href="assets/world-structure-clean-4096.webp" target="_blank" rel="noopener" aria-label="世界構造図を原寸で開く（新しいタブ）"><img src="assets/world-structure-clean-4096.webp" width="2048" height="1152" alt="意識世界に内包される物質世界、自然のフィルター、局所結界を示す世界構造図" loading="lazy"><span class="world-diagram-light" aria-hidden="true" style="--light-x:58.25%;--light-y:25.95%;--light-delay:0s"></span><span class="world-diagram-light" aria-hidden="true" style="--light-x:56.1%;--light-y:51.55%;--light-delay:-2s"></span><span class="world-diagram-light" aria-hidden="true" style="--light-x:51.2%;--light-y:64.55%;--light-delay:-4s;--light-color:#ffe6ab"></span></a>
       <figcaption><a href="assets/world-structure-clean-4096.webp" target="_blank" rel="noopener">原寸画像を開く ↗</a></figcaption>
     </figure>
     <div class="world-theory-text">
