@@ -246,3 +246,7 @@ body > .footer :is(.wordmark, .footnav a) {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+#characters .book-mystery + .heroine-dialogue {
+  margin-block-start: 0;
+}
