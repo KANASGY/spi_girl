@@ -770,6 +770,53 @@ main > #info .section-title {
   #info .spec-box { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
+<style id="story-reading-layout">
+main > #about.intro {
+  background: #fff;
+  position: relative;
+  text-align: left;
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+#about.intro::before {
+  display: block;
+  width: min(44vw, 46rem);
+  opacity: .28;
+  pointer-events: none;
+}
+#about .intro-narrative { max-width: 35em; font-size: clamp(1.125rem, 1.6vw, 1.375rem); }
+#about .intro-narrative > p {
+  font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", var(--serif);
+  font-size: inherit;
+  line-height: 1.95;
+  color: #272432;
+  margin: 0 0 1em;
+}
+#about .intro-narrative > p:first-child { font-size: 1.18em; }
+#about .intro-narrative > .story-dialogue:has(+ .story-dialogue) { margin-bottom: .2em; }
+#about .intro-narrative > p:last-child { margin: 2.5em 0 0; }
+@media (min-width: 761px) and (max-width: 1700px) {
+  #about .intro-narrative { max-width: min(35em, 100%); }
+  #about.intro::before { width: min(30vw, 28rem); }
+}
+@media (max-width: 760px) {
+  main > #about.intro { padding-bottom: 0; }
+  #about.intro::before { display: none; }
+  #about.intro::after {
+    content: "";
+    display: block;
+    position: static;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    margin-top: 1.5rem;
+    border: 0;
+    border-radius: 0;
+    background: url("assets/story-campus.webp") center bottom / cover no-repeat;
+    opacity: .38;
+    mask-image: linear-gradient(transparent, #000 75%);
+    pointer-events: none;
+  }
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
@@ -832,33 +879,33 @@ main > #info .section-title {
   </div>
 </section>
 <section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>TITLE</strong><span>スピ系彼女<small class="spec-subtitle">見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>GENRE</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>SETTING</strong><span>2026年・大学</span></div><div class="spec"><strong>HEROINES</strong><span>6人</span></div><div class="spec"><strong>SCENARIO</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>ENDINGS</strong><span>GOOD END・BAD END・入れ替わりEND・TRUE END・HIDDEN END</span></div><div class="spec"><strong>STATUS</strong><span>シナリオ執筆中</span></div></div></div></section>
-<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div aria-hidden="true" class="decor">✧　✦　✧</div><div class="intro-narrative">
+<section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div class="intro-narrative">
   <p>一浪の末、オレ、杉村ツトムは、私立緑山学院大学に通うことになった。</p>
   <p>入学初日。キャンパスでは、あちこちのサークルが新入生に声をかけ、ビラを配っていた。</p>
   <p>さっそくだが、オレは自己啓発系のサークルにつかまった。</p>
-  <p>「君の人生は君だけのもの。僕たちと一緒に君の人生に灯りを灯そう」</p>
+  <p class="story-dialogue">「君の人生は君だけのもの。僕たちと一緒に君の人生に灯りを灯そう」</p>
   <p>気が弱そうに見えたんだろうか。</p>
-  <p>「話だけでも」と、拉致されそうになっていた。</p>
-  <p>「いや、オレは……」</p>
+  <p class="story-dialogue">「話だけでも」と、拉致されそうになっていた。</p>
+  <p class="story-dialogue">「いや、オレは……」</p>
   <p>そう言って足を止めたところへ、見知らぬ女子学生が割って入ってきた。</p>
-  <p>「あ、ごめんなさい。待たせちゃいましたー？」</p>
+  <p class="story-dialogue">「あ、ごめんなさい。待たせちゃいましたー？」</p>
   <p>ゆるくてフワっとした彼女はオレにそう言ってから、勧誘していた学生たちに向き直った。</p>
-  <p>「すみません。この人と待ち合わせしてたので」</p>
+  <p class="story-dialogue">「すみません。この人と待ち合わせしてたので」</p>
   <p>そう言うなり、彼女はオレの袖をつまんで歩き出した。何というタイミング。</p>
-  <p>「新入生ですか？」</p>
-  <p>「はい。助かりました」</p>
-  <p>「やっぱり、そうよね」</p>
+  <p class="story-dialogue">「新入生ですか？」</p>
+  <p class="story-dialogue">「はい。助かりました」</p>
+  <p class="story-dialogue">「やっぱり、そうよね」</p>
   <p>彼女はひとりで納得したようにうなずいた。</p>
-  <p>「実は、あなたは、運命の人なんです。今日、ここで会うことになっていたんです」</p>
-  <p>「え、オレが？　あなたの運命の人？」</p>
+  <p class="story-dialogue">「実は、あなたは、運命の人なんです。今日、ここで会うことになっていたんです」</p>
+  <p class="story-dialogue">「え、オレが？　あなたの運命の人？」</p>
   <p>助けてくれたのは、この大学の二年生、櫻井ルナ。</p>
-  <p>「違うんです。あなたはスピ研に入る運命なんです」</p>
-  <p>「スピ研？今のって偶然ですよね？」</p>
-  <p>「偶然なんかじゃないんです。ちゃんと占いましたから」</p>
+  <p class="story-dialogue">「違うんです。あなたはスピ研に入る運命なんです」</p>
+  <p class="story-dialogue">「スピ研？今のって偶然ですよね？」</p>
+  <p class="story-dialogue">「偶然なんかじゃないんです。ちゃんと占いましたから」</p>
   <p>スピリチュアル文化研究会。略してスピ研。</p>
   <p>自己啓発系サークルの勧誘から逃れたオレは、別のサークル、それもよりによってスピ系のサークルに勧誘され、今部室の前に立っている。そんな状況だ。</p>
-  <p>「部員は女の子ばかりなんです。楽しいですよ。きっと」</p>
-  <p>「きっと？」</p>
+  <p class="story-dialogue">「部員は女の子ばかりなんです。楽しいですよ。きっと」</p>
+  <p class="story-dialogue">「きっと？」</p>
   <p>スピリチュアルとは縁がないつもりでいたが、ユニークな女の子たちに囲まれながら、オレの大学生活が始まった。</p>
   <p>そして、その夏、オレはある事件に巻き込まれた。</p>
 </div></div></section>
