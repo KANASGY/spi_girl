@@ -1,0 +1,119 @@
+:root {
+  --opening-navy: #0b1328;
+  --opening-white: #eef2ff;
+  --opening-muted: #b7c4e2;
+  --opening-violet: #c3b1ff;
+}
+
+#top.hero {
+  background-color: var(--opening-navy);
+}
+
+body > .header {
+  background: var(--opening-navy);
+  border-color: #27385d;
+}
+
+body > .header :is(.nav, .nav a, .menu-btn) {
+  color: var(--opening-white);
+}
+
+body > .header .nav {
+  background-color: var(--opening-navy);
+}
+
+#prologue.prologue {
+  background: linear-gradient(180deg, var(--opening-navy), #131f3d 52%, var(--opening-navy));
+  color: var(--opening-white);
+  padding: clamp(4.5rem, 9vw, 8rem) 0;
+}
+
+#prologue > .prologue-inner {
+  width: min(100% - 2.75rem, 38rem);
+}
+
+#prologue #prologue-title,
+#prologue .prologue-credit {
+  color: var(--opening-muted);
+}
+
+#prologue .prologue-opening {
+  font-size: clamp(1.2rem, 2.15vw, 1.65rem);
+}
+
+.catfish-panel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  width: min(100%, 78rem);
+  min-height: clamp(24rem, 52vw, 42rem);
+  margin: clamp(2.5rem, 6vw, 6rem) auto;
+  background: var(--opening-navy);
+}
+
+.catfish-panel img,
+.catfish-panel::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.catfish-panel img {
+  z-index: -2;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.catfish-panel::after {
+  z-index: -1;
+  content: "";
+  background: linear-gradient(90deg, #0b1328 0%, #0b1328bb 37%, transparent 59%),
+    linear-gradient(0deg, #0b1328 0%, transparent 18%, transparent 83%, #0b1328 100%);
+}
+
+.catfish-copy {
+  width: min(40%, 29rem);
+  margin-left: clamp(1.375rem, 6vw, 6rem);
+}
+
+.catfish-copy h3 {
+  margin: 0 0 1rem;
+  color: var(--opening-violet);
+  font-size: clamp(1.25rem, 2.6vw, 2.25rem);
+  letter-spacing: .04em;
+}
+
+#prologue .prologue-ending {
+  margin-top: 2.75rem;
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+}
+
+#prologue .prologue-credit {
+  margin-top: 1rem;
+  text-align: right;
+  font-size: .875rem;
+}
+
+@media (max-width: 760px) {
+  .catfish-panel {
+    min-height: auto;
+    padding-bottom: 1.75rem;
+  }
+
+  .catfish-panel img {
+    position: static;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .catfish-panel::after {
+    content: none;
+  }
+
+  .catfish-copy {
+    width: min(100% - 2.75rem, 38rem);
+    margin: 1.5rem auto 0;
+  }
+}

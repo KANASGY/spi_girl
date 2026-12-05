@@ -1,0 +1,371 @@
+main {
+  --section-width: 70.625rem;
+  --section-gutter: clamp(1.0625rem, 4vw, 1.5rem);
+  --section-space: clamp(3.25rem, 8vw, 6.75rem);
+  --section-title-size: clamp(1.875rem, 4vw, 3.25rem);
+  --prose-size: 1rem;
+  --prose-leading: 1.95;
+}
+
+main > section:not(.hero) {
+  padding-block: var(--section-space);
+}
+
+main > section:not(.hero) > .container {
+  width: min(var(--section-width), calc(100% - 2 * var(--section-gutter)));
+  max-width: none;
+  margin-inline: auto;
+}
+
+main > section .section-title {
+  font-size: var(--section-title-size);
+  line-height: 1.4;
+  margin-block: .6rem 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+#prologue .prologue-inner,
+#about .intro-story-inner {
+  text-align: left;
+}
+
+#prologue p,
+#about .intro-narrative p {
+  font-size: var(--prose-size);
+  line-height: 2.05;
+}
+
+#story .incident-body .story-copy,
+#world .world-lead,
+#experience .unified-lead,
+#game-design .game-lead,
+#true-route .true-body {
+  font-size: var(--prose-size);
+  line-height: var(--prose-leading);
+}
+
+#world .world-lead,
+#experience .unified-lead,
+#game-design .game-lead {
+  margin: 0 0 1.5rem;
+  max-width: 46rem;
+}
+
+#game-design .section-title,
+#game-design > .container > .eyebrow {
+  text-align: left;
+}
+
+#true-route .true-body p:last-child {
+  margin-block-end: 0;
+  font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+}
+
+#characters .section-head > *,
+#culture .section-head > *,
+#story .story-copywrap > * {
+  min-width: 0;
+}
+
+#glossary .tips-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+#glossary .tips-tsutomu-note {
+  margin-top: .85rem;
+}
+
+#info .spec > span,
+#info .schedule-item {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 680px) {
+  main > section .section-title {
+    margin-block-end: 1rem;
+  }
+
+  #characters .section-head,
+  #culture .section-head {
+    align-items: start;
+    gap: .75rem;
+  }
+
+  #story .story-copywrap {
+    gap: 1rem;
+  }
+}
+
+#characters .char {
+  display: grid;
+  grid-template-rows: 45px auto minmax(0, 1fr);
+  padding: 0;
+}
+
+#characters .char .item-frame {
+  grid-row: 2;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--item-photo-background);
+}
+
+#characters .char .item-art {
+  position: static;
+  width: 100%;
+  min-height: 0;
+  height: 100%;
+}
+
+#characters .char .item-art,
+#characters #book-item-image {
+  scale: var(--item-display-scale, 1);
+}
+
+/* Normalize the visible objects while accounting for each image's margins. */
+#characters .item-art[src$="/luna-moon-dial.webp"] { --item-display-scale: .80; }
+#characters .item-art[src$="/nem-lavender.webp"] { --item-display-scale: .86; }
+#characters .item-art[src$="/ritsu-lavender.webp"] { --item-display-scale: 1.06; }
+#characters .item-art[src$="/lilith-lavender.webp"] { --item-display-scale: .92; }
+#characters .item-art[src$="/noe-jade-dragon-bell.webp"] { --item-display-scale: .80; }
+#characters .item-art[src$="/shizuka-wired-earbuds.webp"] { --item-display-scale: .88; }
+
+#characters #book-item-image[src$="/luna-moon-dial-white.webp"] { --item-display-scale: .66; }
+#characters #book-item-image[src$="/nem-lavender.webp"] { --item-display-scale: .85; }
+#characters #book-item-image[src$="/ritsu-lavender.webp"] { --item-display-scale: 1.06; }
+#characters #book-item-image[src$="/lilith-lavender.webp"] { --item-display-scale: .92; }
+#characters #book-item-image[src$="/noe-jade-dragon-bell-white.webp"] { --item-display-scale: .64; }
+#characters #book-item-image[src$="/shizuka-wired-earbuds-white.webp"] { --item-display-scale: .85; }
+
+#characters .char .detail {
+  position: static;
+  grid-row: 3;
+  display: block;
+  padding: .6rem .9375rem 1.125rem;
+}
+
+#characters .char .en {
+  display: block;
+  line-height: 1.4;
+}
+
+#info .spec:not(.spec-wide) > span {
+  font-size: .9375rem;
+  line-height: 1.6;
+  margin-top: .45rem;
+}
+
+#game-design .route-diagram {
+  --route-line: #536c83;
+  --route-grid-fine: #6d8aa416;
+  --route-grid-major: #6d8aa42c;
+  border: 1px solid #a9b9c6;
+  border-radius: .25rem;
+  background-color: #f7f9fa;
+  background-image:
+    linear-gradient(var(--route-grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--route-grid-major) 1px, transparent 1px),
+    linear-gradient(var(--route-grid-fine) 1px, transparent 1px),
+    linear-gradient(90deg, var(--route-grid-fine) 1px, transparent 1px);
+  background-size: 5rem 5rem, 5rem 5rem, 1rem 1rem, 1rem 1rem;
+}
+
+#game-design .route-diagram .route-origin,
+#game-design .route-diagram .route-finale {
+  border: 2px solid #344d63;
+  border-radius: 1.5rem;
+  background: #edf3f7;
+  color: #213b51;
+}
+
+#game-design .route-diagram .route-start {
+  border: 1px solid #344d63;
+  border-radius: .2rem;
+  background: #344d63;
+}
+
+#game-design .route-diagram .route-entry > article,
+#game-design .route-diagram .route-stages > li:not(.route-finale) {
+  border: 1px solid #7f94a7;
+  border-radius: .2rem;
+  background: #fff;
+  box-shadow: none;
+}
+
+#game-design .route-diagram .route-entry .route-outcome,
+#game-design .route-diagram .route-stages .route-condition {
+  border-top: 1px dashed #9aabba;
+  padding-top: .65rem;
+  color: #344d63;
+}
+
+#prologue #prologue-title,
+#prologue .prologue-inner p,
+#about #intro-story-title,
+#about .intro-narrative p {
+  font-family: var(--sans);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #world .world-concept-art {
+    animation: concept-hue 12s ease-in-out infinite alternate;
+  }
+
+  #world .concept-card:nth-child(2) .world-concept-art {
+    animation-delay: -4s;
+  }
+
+  #world .concept-card:nth-child(3) .world-concept-art {
+    animation-delay: -8s;
+  }
+}
+
+@keyframes concept-hue {
+  from { filter: hue-rotate(0deg); }
+  50% { filter: hue-rotate(42deg); }
+  to { filter: hue-rotate(92deg); }
+}
+
+#prologue .prologue-turn,
+#about .intro-narrative .narrative-turn {
+  margin-top: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+#game-design .route-entry > article:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+#game-design .route-unlock-node {
+  margin-top: auto;
+  padding: .55rem .7rem;
+  border: 1px solid #71899c;
+  border-radius: .2rem;
+  background: #edf3f7;
+  color: #213b51;
+  text-align: center;
+  font-weight: 700;
+}
+
+#glossary .tips-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+#glossary .tips-jump a {
+  padding: .45rem .65rem;
+  border: 1px solid #706583;
+  border-radius: .25rem;
+  background: #f3edf9;
+  color: #47355e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#glossary .tips-jump a:is(:hover, :focus-visible) {
+  background: #e7dcf2;
+  outline: 1px solid #ac9ad1;
+}
+
+#tsutomu.protagonist {
+  padding-block: clamp(1.6rem, 3.5vw, 2.85rem);
+  background: #f2edf5;
+}
+
+.protagonist-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(.8rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+#tsutomu .section-title {
+  margin: .15rem 0 0;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+#tsutomu .eyebrow {
+  margin: 0;
+}
+
+.protagonist-affiliation {
+  margin: .3rem 0 0;
+  color: #675674;
+}
+
+.protagonist-copy {
+  border-inline-start: 1px solid #c3b1cd;
+  padding-inline-start: clamp(1rem, 3vw, 2.5rem);
+  color: #463951;
+  font: 1rem/1.7 var(--sans);
+}
+
+.protagonist-copy p {
+  margin: 0 0 .42rem;
+}
+
+.protagonist-copy p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 650px) {
+  .protagonist-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .protagonist-copy {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+  }
+}
+
+#prologue {
+  padding-block-start: clamp(8rem, 15vw, 15rem);
+}
+
+#characters .heroine-dialogue {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d7c8df;
+  color: #36283f;
+}
+
+#characters .heroine-dialogue h4 {
+  margin: 0 0 .65rem;
+  font-size: 1rem;
+}
+
+#characters .heroine-dialogue dl {
+  margin: 0;
+}
+
+#characters .heroine-dialogue dl > div {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: .4rem;
+  margin-block: .38rem;
+  line-height: 1.65;
+}
+
+#characters .heroine-dialogue dt {
+  font-weight: 650;
+}
+
+#characters .heroine-dialogue dd {
+  margin: 0;
+}
+
+/* Center narrow reading columns within their wider illustrated sections. */
+#world > .container > :is(.eyebrow, .section-title, .world-lead),
+#game-design > .container > :is(.eyebrow, .section-title, .game-lead, .revision-flow-notes, .route-duration),
+#true-route > .container > :is(.eyebrow, .section-title, .true-body) {
+  width: min(100%, 46rem);
+  max-width: none;
+  margin-inline: auto;
+  text-align: left;
+}
