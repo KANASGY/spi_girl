@@ -887,6 +887,14 @@ main {
   .world-diagram-light { display: none; }
 }
 </style>
+<style>
+#characters .char .motif-labeled {
+  display: grid;
+  gap: .2em;
+  font-size: clamp(1rem, .9rem + .35vw, 1.1875rem);
+  line-height: 1.55;
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
@@ -999,7 +1007,7 @@ main {
 </button>
 <button aria-pressed="false" class="char hinata" data-char="noe" type="button">
 <span class="item-frame"><img alt="" class="item-art" data-profile-src="assets/noe-jade-dragon-bell-white.webp" height="768" src="assets/noe-jade-dragon-bell.webp" width="768"></span><span class="id">04 / DRAGON</span><span aria-hidden="true" class="char-numeral">04</span>
-<span class="detail"><span class="en">NOE IZUMI</span><h3>和泉乃江</h3><span class="card-catchcopy">神社の娘。祝詞もあげるが、甘えん坊。</span><span class="motif">龍の土鈴 ｜ オーラ・龍視</span></span>
+<span class="detail"><span class="en">NOE IZUMI</span><h3>和泉乃江</h3><span class="card-catchcopy">神社の娘。祝詞もあげるが、甘えん坊。</span><span class="motif motif-labeled"><span>アイテム：竜の土鈴</span><span>特技：オーラ視・龍視</span></span></span>
 </button>
 <button aria-pressed="false" class="char rei" data-char="nem" type="button">
 <span class="item-frame"><img alt="" class="item-art" height="570" src="assets/nem-lavender.webp" width="760"></span><span class="id">05 / ORACLE</span><span aria-hidden="true" class="char-numeral">05</span>
