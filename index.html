@@ -735,7 +735,17 @@ main > #info {
   color: #f4f6ff;
   padding: clamp(2.75rem, 5vw, 5rem) 0;
 }
-#info .section-title { color: inherit; margin: 0 0 1.5rem; }
+main > #info .section-title {
+  color: inherit;
+  font-size: clamp(2.25rem, 4.6vw, 3.8rem);
+  margin: 0 0 1.5rem;
+}
+#info .spec > strong { font-size: clamp(1rem, 1.2vw, 1.125rem); }
+#info .spec > span {
+  font-size: clamp(1.25rem, 1.65vw, 1.65rem);
+  line-height: 1.55;
+}
+#info .spec .spec-subtitle { font-size: clamp(1.0625rem, 1.25vw, 1.25rem); }
 #info .spec-box {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
