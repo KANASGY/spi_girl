@@ -101,7 +101,7 @@
 
 @media (max-width: 650px) {
   #game-design #route-title {
-    max-width: 9.25em;
+    max-width: 100%;
     text-wrap: wrap;
   }
 
