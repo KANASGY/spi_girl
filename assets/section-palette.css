@@ -229,3 +229,7 @@ body > .footer :is(.wordmark, .footnav a) {
     background-image: linear-gradient(#eef3fdd9, #eef3fde8), url("story-campus.webp");
   }
 }
+
+#world .world-theory-text > p + .world-theory-question {
+  margin-block-start: 2.5em;
+}
