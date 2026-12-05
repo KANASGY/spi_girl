@@ -250,6 +250,7 @@ body > .footer :is(.wordmark, .footnav a) {
 #characters .book-mystery + .heroine-dialogue {
   margin-block-start: 0;
   padding-inline: 23px;
+  padding-block-end: clamp(1.25rem, 3vw, 2rem);
 }
 
 @media (max-width: 650px) {
