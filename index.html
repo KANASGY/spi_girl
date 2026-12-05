@@ -775,11 +775,11 @@ main > #about.intro {
   background-color: #fff;
   background-image:
     linear-gradient(90deg, rgba(255,255,255,.94) 0%, rgba(255,255,255,.85) 49%, rgba(255,255,255,.23) 100%),
-    linear-gradient(180deg, #fff, rgba(255,255,255,0) 32%),
+    linear-gradient(180deg, rgba(255,255,255,.4), rgba(255,255,255,0) 22%),
     url("assets/story-campus.webp");
-  background-position: center bottom;
+  background-position: center top;
   background-repeat: no-repeat;
-  background-size: 100% auto;
+  background-size: cover;
   position: relative;
   text-align: left;
   padding-block: clamp(3rem, 7vw, 7rem);
@@ -802,9 +802,9 @@ main > #about.intro {
 @media (max-width: 760px) {
   main > #about.intro {
     background-image:
-      linear-gradient(180deg, #fff 0%, rgba(255,255,255,.86) 45%, rgba(255,255,255,.65) 100%),
+      linear-gradient(180deg, rgba(255,255,255,.83), rgba(255,255,255,.88)),
       url("assets/story-campus.webp");
-    background-size: auto, auto min(72vh, 36rem);
+    background-position: center, 64% center;
   }
 }
 </style>
