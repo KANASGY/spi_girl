@@ -7,19 +7,19 @@
 }
 
 #world.world-theory {
-  background: linear-gradient(var(--opening-navy), var(--section-blue));
-  color: #fff;
+  background: #f1f5fc;
+  color: #14213d;
 }
 
 #world :is(.eyebrow, .world-theory-en, .world-theory-credit) {
-  color: #e4edff;
+  color: #35496d;
 }
 
 #world #world-title,
 #world .world-theory-question,
 #world .world-theory-text > p,
 #world .world-theory-text strong {
-  color: #fff;
+  color: #14213d;
 }
 
 #world .world-theory-figure figcaption a {
@@ -29,8 +29,8 @@
   padding: .45rem .85rem;
   border: 1px solid #667da8;
   border-radius: .35rem;
-  background: var(--opening-navy);
-  color: #fff;
+  background: #fff;
+  color: #14213d;
 }
 
 #dictionary.world-archive {
