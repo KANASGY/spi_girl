@@ -80,3 +80,39 @@
 #game-design .revision-figure img {
   border: 1px solid var(--section-line);
 }
+
+#game-design #route-title {
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+
+#game-design .diagram-open-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .9rem;
+  margin-block: .65rem;
+  border: 1px solid #7486a9;
+  border-radius: .35rem;
+  background: #f8faff;
+  color: var(--section-ink);
+  font-size: .875rem;
+}
+
+@media (max-width: 650px) {
+  #game-design #route-title {
+    max-width: 9.25em;
+    text-wrap: wrap;
+  }
+
+  #game-design .revision-figure {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #game-design .diagram-open-label {
+    order: -1;
+    align-self: flex-start;
+    margin: 0 0 .75rem;
+  }
+}
