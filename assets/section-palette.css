@@ -233,3 +233,16 @@ body > .footer :is(.wordmark, .footnav a) {
 #world .world-theory-text > p + .world-theory-question {
   margin-block-start: 2.5em;
 }
+
+#characters .heroine-dialogue dl > div {
+  display: block;
+}
+
+#characters .heroine-dialogue dt {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
