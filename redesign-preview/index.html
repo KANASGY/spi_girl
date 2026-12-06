@@ -970,9 +970,21 @@ main > #characters.cast { background: #fff; }
 <style id="info-portrait-height">main > #info { background-position: right top !important; padding-block: clamp(4rem, 8vw, 8rem); } @media (min-width: 900px) { main > #info { min-height: clamp(620px, 58vw, 960px); display: flex; align-items: center; box-sizing: border-box; } main > #info > .container { width: min(1130px, calc(100% - 96px)); max-width: 100%; min-width: 0; margin-inline: auto; box-sizing: border-box; } } @media (max-width: 899px) { main > #info { padding-block: clamp(4rem, 9vw, 6rem); } }</style>
 <style id="info-text-safe-area">main > #info { overflow: hidden; } main > #info .game-overview-lead { overflow-wrap: anywhere; min-width: 0; } @media(max-width:899px){main > #info > .container { width: calc(100% - 48px); max-width: 100%; box-sizing: border-box; margin-inline:auto; } main > #info .game-overview-lead { max-width: 100%; }}</style>
 <style id="supporting-white-bg">main > section.supporting-characters, section.revision-paper.supporting-characters { background: #fff !important; }</style>
+<style>
+@media (min-width:651px) {
+  .header .headerin { height:auto; min-height:72px; justify-content:center; }
+  #mainnav { justify-content:center; flex-wrap:wrap; column-gap:clamp(12px, 2.2vw, 30px); row-gap:0; }
+  #mainnav a { display:flex; align-items:center; min-height:36px; white-space:nowrap; letter-spacing:.04em; }
+}
+@media (max-width:650px) {
+  .header .menu-btn { min-height:44px; color:inherit; }
+  #mainnav.open { background:#101528; color:#eef3ff; gap:0; padding:8px 17px 12px; max-height:calc(100dvh - 64px); overflow-y:auto; }
+  #mainnav a { display:flex; align-items:center; width:100%; min-height:44px; color:inherit; }
+}
+</style>
 </head>
 <body>
-<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#world">ワールド</a><a href="#info">ゲーム概要</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture" hidden style="display:none">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
+<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メインメニュー" class="menu-btn">メニュー ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#info">ゲーム概要</a><a href="#world">世界の構造</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
 <main>
 <section class="hero" id="top">
   <h1><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></h1>
@@ -1684,7 +1696,7 @@ function showCharacter(card){document.querySelectorAll('.char').forEach(c=>{c.cl
   else itemImage.removeAttribute('src');}
 for(const card of document.querySelectorAll('.char'))card.addEventListener('click',()=>showCharacter(card));
 showCharacter(document.querySelector('.char.active'));
-const menu=document.querySelector('.menu-btn'),nav=document.querySelector('.nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE −':'MENU ＋'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU ＋'}));
+const menu=document.querySelector('.menu-btn'),nav=document.querySelector('.nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'閉じる −':'メニュー ＋'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='メニュー ＋'}));
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('show'));
 </script>
 <script>
