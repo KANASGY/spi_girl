@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 835" role="img" aria-labelledby="title desc">
   <title id="title">スピ系彼女 人物相関図</title>
-  <desc id="desc">シズと久世は協力。詩織とシズは対立。神崎と白石は詩織の帰還に協力。神崎はスピ研顧問、白石は創設メンバー。一条しずかは非部員・受容体質。御影家、和泉家、森本家は慎重派。御影宗一郎は和泉乃江に結界管理を教え、杉村ツトムに水瀬朔太郎の記録を伝える。</desc>
+  <desc id="desc">シズと久世は協力。詩織とシズは対立。神崎と白石は詩織の帰還に協力。神崎はスピ研顧問、白石は創設メンバー。一条しずかは非部員・受容体質。御影家、桃井家、森本家は慎重派。御影宗一郎は桃井乃江に結界管理を教え、杉村ツトムに水瀬朔太郎の記録を伝える。</desc>
   <rect width="960" height="835" fill="#fff"/>
   <g font-family="sans-serif" fill="#272939">
     <rect x="24" y="26" width="912" height="126" rx="4" fill="#f3f0f8" stroke="#d8d4e1"/>
@@ -33,11 +33,11 @@
       <text x="190" y="110">シズ</text><text x="770" y="110">綾瀬詩織</text>
       <text x="190" y="268">久世智彦</text><text x="481" y="268">神崎修司</text><text x="770" y="268">白石玲奈</text>
       <text x="193" y="423">一条しずか</text><text x="608" y="423">スピリチュアル文化研究会</text>
-      <text x="625" y="524">慎重派</text><text x="489" y="619">御影家</text><text x="625" y="619">和泉家</text><text x="761" y="619">森本家</text>
+      <text x="625" y="524">慎重派</text><text x="489" y="619">御影家</text><text x="625" y="619">桃井家</text><text x="761" y="619">森本家</text>
     </g>
     <g text-anchor="middle" font-size="13" fill="#505567">
       <text x="193" y="444">非部員・受容体質</text>
-      <text x="608" y="447">杉村ツトム、櫻井ルナ、黒木リリス、和泉乃江、森川弥生、霧島りつ</text>
+      <text x="608" y="447">杉村ツトム、櫻井ルナ、黒木リリス、桃井乃江、森川ゆう、霧島りつ</text>
     </g>
     <g stroke="#737786" stroke-width="1.5" fill="none">
       <path d="M240 748H353 M607 748H720"/>
@@ -48,7 +48,7 @@
       <rect x="720" y="723" width="185" height="70" rx="3"/>
     </g>
     <g text-anchor="middle" font-size="17">
-      <text x="147" y="749">和泉乃江</text>
+      <text x="147" y="749">桃井乃江</text>
       <text x="480" y="749">御影宗一郎</text>
       <text x="812" y="749">杉村ツトム</text>
     </g>
