@@ -262,3 +262,8 @@ body > .footer :is(.wordmark, .footnav a) {
 #info .spec .spec-subtitle {
   color: #fff;
 }
+
+#characters .char .motif.motif-labeled {
+  font-size: 11px;
+  line-height: 1.5;
+}
