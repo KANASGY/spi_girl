@@ -742,6 +742,7 @@ main > #info .section-title {
   font-size: clamp(2.125rem, 4.25vw, 3.5rem);
   margin: 0 0 1.5rem;
 }
+#info .game-overview-lead { max-width: 44em; margin: 0 auto 2rem; color: #e0e7f8; line-height: 1.9; }
 #info .spec > strong { font-size: clamp(1rem, 1.2vw, 1.125rem); }
 #info .spec > span {
   font-size: clamp(1.25rem, 1.65vw, 1.65rem);
@@ -903,11 +904,12 @@ main {
 <style>#characters #heroine-dialogue-lines > p { margin-block: .38rem; }</style>
 </head>
 <body>
-<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">作品情報</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
+<header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#prologue">プロローグ</a><a href="#world">ワールド</a><a href="#info">ゲーム概要</a><a href="#about">ストーリー</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
 <main>
 <section class="hero" id="top">
   <h1><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></h1>
 </section>
+<section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">ゲーム概要</h2><p class="game-overview-lead">2026年、私立緑山学院大学。杉村ツトムは、スピ研で出会った彼女たちの不思議な話に、つい「偶然でしょ？」と返す。だが夏合宿の交霊会で一条しずかが倒れた夜から、ツトムは意識世界との境界で何が起きたのかを追い始める。</p><div class="spec-box"><div class="spec"><strong>タイトル</strong><span>スピ系彼女<small class="spec-subtitle">サブタイトル：見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>ジャンル</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>舞台</strong><span>2026年・私立緑山学院大学</span></div><div class="spec"><strong>ヒロイン</strong><span>６人（攻略ルートあり）</span></div><div class="spec"><strong>シナリオ</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>エンディング</strong><span>グッドエンド・バッドエンド・入れ替わりエンド・トゥルーエンド・隠しエンド</span></div></div></div></section>
 <section id="prologue" class="prologue" aria-labelledby="prologue-title">
   <div class="prologue-inner">
     <h2 id="prologue-title">プロローグ</h2>
@@ -972,7 +974,6 @@ main {
     </div>
   </div>
 </section>
-<section class="specs" id="info" aria-labelledby="work-info-title"><div class="container"><h2 class="section-title" id="work-info-title">作品情報</h2><div class="spec-box"><div class="spec"><strong>タイトル</strong><span>スピ系彼女<small class="spec-subtitle">サブタイトル：見えない世界の境界線が揺らぐとき</small><small class="spec-subtitle">略称：スピカノ</small></span></div><div class="spec"><strong>ジャンル</strong><span>ミステリーノベル・アドベンチャー</span></div><div class="spec"><strong>舞台</strong><span>2026年・私立緑山学院大学</span></div><div class="spec"><strong>ヒロイン</strong><span>６人（攻略ルートあり）</span></div><div class="spec"><strong>シナリオ</strong><span>共通ルート・ヒロイン別ルート・メインルート1〜3</span></div><div class="spec"><strong>エンディング</strong><span>グッドエンド・バッドエンド・入れ替わりエンド・トゥルーエンド・隠しエンド</span></div></div></div></section>
 <section class="intro" id="about" aria-labelledby="intro-story-title"><div class="intro-story-inner reveal"><h2 class="eyebrow intro-story-title" id="intro-story-title">ストーリー</h2><div class="intro-narrative">
   <p>一浪の末、オレは、私立緑山学院大学に通うことになった。</p>
   <p>登校初日。キャンパスでは、あちこちのサークルが新入生に声をかけ、ビラを配っていた。</p>
@@ -1470,7 +1471,7 @@ main {
 </div></div><div class="archive-end">記録者　杉村ツトム <span>2026</span></div></div></div>
 </section>
 </main>
-<footer class="footer"><div class="container footerin"><div class="wordmark">スピカノ<small>Mystery Novel Adventure</small></div><div class="footnav"><a href="#top">TOP</a><a href="#characters">CHARACTERS</a><a href="#about">STORY</a><a href="#world">WORLD</a><a href="#info">INFO</a></div></div>
+<footer class="footer"><div class="container footerin"><div class="wordmark">スピカノ<small>Mystery Novel Adventure</small></div><div class="footnav"><a href="#top">TOP</a><a href="#characters">CHARACTERS</a><a href="#about">STORY</a><a href="#world">WORLD</a><a href="#info">ゲーム概要</a></div></div>
 </footer>
 <script>
 const characters={
