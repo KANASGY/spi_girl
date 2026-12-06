@@ -914,7 +914,7 @@ main > #info .game-overview-lead:last-child { margin-bottom: 0; }
 }
 @media (max-width: 899px) {
   main > #info .game-overview-lead { font-size: 14px; }
-  main > #info { background-image: linear-gradient(rgba(8,16,36,.78), rgba(8,16,36,.78)), url("assets/catfish.webp"); }
+
 }
 </style>
 <style>
@@ -985,6 +985,13 @@ main > #characters.cast { background: #fff; }
 }
 </style>
 <style>#game-design .diagram-open {display:block; width:min(100%, 760px); margin-inline:auto;}</style>
+<style>
+main > #info .game-overview-art { display:none; }
+@media (max-width:899px) {
+  main > #info { background:#0b142b; padding-top:0; }
+  main > #info .game-overview-art { display:block; width:100%; height:auto; margin:0 0 1.5rem; }
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メインメニュー" class="menu-btn">メニュー ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#info">ストーリー</a><a href="#world">世界の構造</a><a href="#characters">登場人物</a><a href="#game-design">シナリオ</a><a href="#dictionary">用語辞典</a><a href="#glossary" lang="en">Tips</a></nav></div></header>
@@ -992,7 +999,7 @@ main > #characters.cast { background: #fff; }
 <section class="hero" id="top">
   <h1><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></h1>
 </section>
-<section class="specs" id="info" aria-label="作品紹介"><div class="container"><p class="game-overview-lead">主人公杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
+<section class="specs" id="info" aria-label="作品紹介"><img class="game-overview-art" src="assets/catfish.webp" width="1672" height="941" alt="青と紫の意識が重なる人物の横顔" loading="lazy"><div class="container"><p class="game-overview-lead">主人公杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
 <p class="game-overview-lead">そこで個性豊かなスピ系女子に囲まれ、大学生活をエンジョイする。</p>
 <p class="game-overview-lead">しかし、夏合宿の交霊会を皮切りに、不思議な事件が起こり始める。</p>
 <p class="game-overview-lead">「……私より先に、私が、返事した」</p>
