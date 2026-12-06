@@ -916,6 +916,19 @@ main > #info .game-overview-lead:last-child { margin-bottom: 0; }
 <style>
 main > #characters.cast { background: #fff; }
 </style>
+<style>
+#characters .character-book #char-head{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-weight:800;font-size:clamp(21px,2.6vw,32px);line-height:1.5;color:#332b3c;letter-spacing:.015em}
+#characters .book-grid p,#characters .book-grid li,#characters .book-banter p{font-family:var(--serif);font-size:clamp(15px,1.15vw,17px);line-height:1.95;font-weight:400;color:#514b5c}
+#characters .book-grid ul{padding-left:1.3em;margin:0}
+#characters .book-grid li+li{margin-top:.3em}
+#characters .book-banter{width:min(100%,42rem);margin:28px auto 0;padding:clamp(16px,3vw,28px);background:#f7f4fa;border-left:3px solid #b19bc5}
+#characters .book-banter>span{font-size:11px;letter-spacing:.14em;color:#756182}
+#characters .book-banter h4{font:600 18px/1.6 var(--serif);color:#41354e;margin:8px 0 16px}
+#characters .book-banter p{display:grid;grid-template-columns:5.3em minmax(0,1fr);gap:.4em;margin:0 0 .75em}
+#characters .book-banter p:last-child{margin-bottom:0}
+#characters .banter-speaker{color:#756182}
+@media(max-width:600px){#characters .character-book #char-head{font-size:clamp(18px,4.8vw,23px)}#characters .book-banter p{grid-template-columns:4.5em minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn">MENU ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#world">ワールド</a><a href="#info">ゲーム概要</a><a href="#characters">ヒロイン</a><a href="#game-design">シナリオ</a><a href="#culture">カルチャー</a><a href="#dictionary">用語辞典</a><a href="#glossary">ティップス</a></nav></div></header>
@@ -983,7 +996,7 @@ main > #characters.cast { background: #fff; }
 <span class="item-frame"><img alt="" class="item-art" height="570" src="assets/ritsu-lavender.webp" width="760"></span><span class="id">06 / PENDULUM</span><span aria-hidden="true" class="char-numeral">06</span>
 <span class="detail"><span class="en">RITSU KIRISHIMA</span><h3>霧島りつ</h3><span class="card-catchcopy">科学を信奉する割に迷信深くて、極度の怖がり。</span><span class="motif">ペンデュラム ｜ 科学検証</span></span>
 </button>
-</div><div aria-live="polite" class="char-detail reveal character-book show" id="char-detail"><div class="book-heading"><div><span class="tag" id="char-tag">01 / DREAM</span><h3 class="profile-name" id="char-name">櫻井ルナ</h3><h4 id="char-head">極度の天然。世間知らずのナルコレプシー。</h4><p class="book-affiliation" id="char-affiliation">大学2年・心理学・スピ研</p></div><img alt="月齢回転盤" id="book-item-image" src="assets/luna-moon-dial-white.webp"/></div><div class="book-grid"><article><h4>人物像</h4><p id="char-desc">入学初日のツトムを自己啓発サークルの勧誘から助け、スピ研へ誘う。</p><p id="char-personality">丁寧な物腰のお嬢様。世間知らずで、ふつうの大学生活にも心から感動する。部室ではふと眠ってしまう。</p></article><article><h4>生い立ち・背景</h4><p id="char-background">夢や偶然の一致を大切にし、月齢回転盤をいつもそばに置いている。</p></article><article><h4>スピリチュアルとの関わり</h4><p id="char-culture">夢・予感・偶然の一致</p><small>象徴アイテム</small><p id="char-item">月齢回転盤</p></article><article><h4>主人公との関係</h4><p id="char-relationship">ツトムに大学とスピ研を案内する先輩。最初に日常の外側へ連れ出す存在。</p><p id="char-love">DESTINY｜運命ではなく、あなた。——運命と自由意思。夢では恋愛上手でも、現実の恋はまだ手探り。</p></article></div><div class="book-mystery"><span>05 / POTENTIAL &amp; MYSTERY</span><h4>潜在的な資質・謎</h4><p id="char-mystery">夢で見たことが、現実と重なる。</p></div></div></div>
+</div><div aria-live="polite" class="char-detail reveal character-book show" id="char-detail"><div class="book-heading"><div><span class="tag" id="char-tag">01 / DREAM</span><h3 class="profile-name" id="char-name">櫻井ルナ</h3><h4 id="char-head">極度の天然。世間知らずのナルコレプシー。</h4><p class="book-affiliation" id="char-affiliation">大学2年・心理学・スピ研</p></div><img alt="月齢回転盤" id="book-item-image" src="assets/luna-moon-dial-white.webp"/></div><div class="book-grid"><article><h4>人物像</h4><p id="char-desc">育ちの良さが言葉遣いや立ち居振る舞いに現れるお嬢様。入学初日のツトムを自己啓発サークルの勧誘から助け、スピ研へ誘う。世間知らずで、他の学生にとっては当たり前のことにも心から感動する。</p><p id="char-personality">ナルコレプシーのため、会話の途中で突然眠ってしまうことがある。目を覚ますと、何事もなかったかのように話の続きを始める。夢の中では結婚も離婚も経験しているが、現実の世界では恋愛経験がない。</p></article><article><h4>精神文化</h4><p id="char-culture">予知夢、夢分析、占星術、シンクロニシティ、運命論。心理学を学んでいるが、夢を単なる脳の活動として片づけることには抵抗がある。夢の中で抱いた感情も、現実で抱いた感情と同じように大切にしている。偶然の出来事には何らかの意味があると考えている。</p></article><article><h4>日常生活</h4><p id="char-background">菜食主義者。ゆったりとした時間を好み、部室ではお茶を飲みながら夢の話をする。毛先を指でくるくると巻く癖がある。時計の数字がゾロ目になると、誰かに教えずにはいられない。</p></article><article><h4>ちょっと変わったところ</h4><ul id="char-habits"><li>夢の中の恋愛について真顔で相談する。</li><li>偶然の再会に運命を感じる。</li><li>自分では普通の大学生だと思っている。</li></ul></article><article><h4>恋愛観</h4><p id="char-love">運命の人との出会いを信じている。夢の中では恋愛経験豊富な大人の女性。ところが、現実で好きな人が目の前にいると、どう振る舞っていいのか分からなくなる。夢で出会った運命の人と、現実で好きになった人が違っていたら、彼女はどちらを選ぶのだろうか。</p></article><article><h4>愛用のアイテム</h4><p id="char-item">月齢回転盤</p><p id="char-itemDetail">月の満ち欠けを確認するための回転式の盤。月の周期と自分が見る夢との関係に関心を持っている。</p></article></div><div class="book-banter"><span>TSUTOMU'S VIEW</span><h4>ツトムとの掛け合い</h4><div id="char-banter"><p><span class="banter-speaker">ルナ</span><span>「私、夢の中ではバツイチなんです」</span></p><p><span class="banter-speaker">ツトム</span><span>「現実では？」</span></p><p><span class="banter-speaker">ルナ</span><span>「男性と二人きりでお食事するのも初めてです」</span></p><p><span class="banter-speaker">ツトム</span><span>「おいおい、どういう順番で人生送ってんだ？」</span></p></div></div></div></div>
 </section>
 <section class="revision-paper supporting-characters" aria-labelledby="support-title"><div class="container"><h2 class="section-title" id="support-title">その他の登場人物</h2><h3>意識世界の住人</h3><dl class="revision-list"><div><dt>シズ<small>意識体</small></dt><dd>無邪気でよく笑い、ささいな体験にも素直に感動する。身体を持って生きることに憧れている。</dd></div><div><dt>綾瀬詩織<small>神崎研究室の研究者</small></dt><dd>実験事故で意識が向こう側へ移った。身体を離れたことで、ありふれた日常をいとおしく思うようになる。</dd></div></dl><h3>研究者・関係者</h3><dl class="revision-list"><div><dt>神崎修司<small>認知心理学教授・スピ研顧問／46歳</small></dt><dd>自己認識やクオリアを研究する。口ひげが目印。コーヒーの話ではツトムと気が合う。</dd></div><div><dt>白石玲奈<small>研究者・大学講師／30歳前後</small></dt><dd>神崎の助手。スピ研の創設メンバーで、意識世界からの信号を受信できる。</dd></div><div><dt>久世智彦<small>フリーランスの著述家／46歳</small></dt><dd>神崎の大学時代の同期。世界各地の宗教や神秘思想を取材し、希少な文献を集める。ボカロ好き。</dd></div></dl><h3>杉村家</h3><dl class="revision-list"><div><dt>杉村ツトム<small>大学1年・主人公</small></dt><dd>一浪して入学。量子力学を独学し、コーヒーを手で淹れる。スピ研では観測記録を集め、仮説を検証する。</dd></div><div><dt>杉村小春<small>ツトムの妹</small></dt><dd>17歳・高校2年生。口達者で詮索好き。筋金入りの都市伝説オタク。兄の恋愛事情をからかい、言動の変化をその場で指摘する。攻略対象外。</dd></div><div><dt>大野美月<small>杉村家の家政婦</small></dt><dd>38歳・独身。哲学を専攻し、会社員を経て自ら家政婦を選んだ。頭脳明晰で、穏やかな口調に四字熟語が混じる。頭のぬいぐるみの理由は尋ねるたびに違う。<details><summary>大野美月のルート（ネタバレあり）</summary><p>隠し恋愛ルートの相手。大学で出会うヒロインたちとは別に、杉村家で日常をともにする美月との関係を描く。</p></details></dd></div></dl><h3>その他の人物</h3><dl class="revision-list"><div><dt>杉村徹<small>父／50歳・建築家</small></dt><dd>古地図・建築史を好む合理的な凝り性。仕事を通じて御影宗一郎と知り合った。</dd></div><div><dt>杉村佳乃<small>母／48歳・翻訳家</small></dt><dd>文学と美術を好み、本人の意思を尊重する。徹の海外建築プロジェクトに同行している。</dd></div><div><dt>桃井雅人<small>52歳・現宮司</small></dt><dd>乃江の父。神社の営みを大切にし、継承を強制しない。</dd></div><div><dt>桃井紗江<small>乃江の母・故人</small></dt><dd>旧姓御影。父から結界管理を学んでいたが、乃江が10歳頃に病死した。</dd></div><div><dt>桃井清一郎・千代<small>乃江の父方祖父母</small></dt><dd>清一郎は78歳の前宮司。千代は75歳で乃江の精神的支え。</dd></div><div><dt>御影宗一郎<small>元大学施設技師・御影家当主／89歳</small></dt><dd>乃江の母方の祖父。緑山地区の結界の現管理者で、乃江に管理技術を教える。残された時間で、次の世代に何を託すかを考えている。</dd></div><div><dt>小夜子<small>雑貨店「アストロ」店主／年齢不詳</small></dt><dd>元ファッション業界。気分で衣装を選び、お気に入りの商品は売りたがらない。年齢を聞くたび答えが違う。</dd></div></dl><h3 id="relationships">人物相関図</h3>
 <figure class="revision-figure"><a class="diagram-open" href="assets/character-relationships.svg?v=setting-links" target="_blank" rel="noopener" aria-label="人物相関図を拡大（新しいタブ）"><img src="assets/character-relationships.svg?v=setting-links" width="960" height="835" alt="シズと詩織をめぐる情報の流れ、スピ研、慎重派、乃江とツトムの継承を示す人物相関図" loading="lazy"></a><a class="diagram-open-label" href="assets/character-relationships.svg?v=setting-links" target="_blank" rel="noopener">人物相関図を拡大（新しいタブ）</a></figure>
@@ -1429,88 +1442,239 @@ const characters={
     "name": "櫻井ルナ",
     "affiliation": "大学2年・心理学・スピ研",
     "head": "極度の天然。世間知らずのナルコレプシー。",
-    "desc": "入学初日のツトムを自己啓発サークルの勧誘から助け、スピ研へ誘う。",
-    "personality": "丁寧な物腰のお嬢様。世間知らずで、ふつうの大学生活にも心から感動する。部室ではふと眠ってしまう。",
-    "background": "夢や偶然の一致を大切にし、月齢回転盤をいつもそばに置いている。",
+    "desc": "育ちの良さが言葉遣いや立ち居振る舞いに現れるお嬢様。入学初日のツトムを自己啓発サークルの勧誘から助け、スピ研へ誘う。世間知らずで、他の学生にとっては当たり前のことにも心から感動する。",
+    "personality": "ナルコレプシーのため、会話の途中で突然眠ってしまうことがある。目を覚ますと、何事もなかったかのように話の続きを始める。夢の中では結婚も離婚も経験しているが、現実の世界では恋愛経験がない。",
+    "background": "菜食主義者。ゆったりとした時間を好み、部室ではお茶を飲みながら夢の話をする。毛先を指でくるくると巻く癖がある。時計の数字がゾロ目になると、誰かに教えずにはいられない。",
     "item": "月齢回転盤",
-    "culture": "夢・予感・偶然の一致",
+    "culture": "予知夢、夢分析、占星術、シンクロニシティ、運命論。心理学を学んでいるが、夢を単なる脳の活動として片づけることには抵抗がある。夢の中で抱いた感情も、現実で抱いた感情と同じように大切にしている。偶然の出来事には何らかの意味があると考えている。",
     "relationship": "ツトムに大学とスピ研を案内する先輩。最初に日常の外側へ連れ出す存在。",
-    "love": "DESTINY｜運命ではなく、あなた。——運命と自由意思。夢では恋愛上手でも、現実の恋はまだ手探り。",
+    "love": "運命の人との出会いを信じている。夢の中では恋愛経験豊富な大人の女性。ところが、現実で好きな人が目の前にいると、どう振る舞っていいのか分からなくなる。夢で出会った運命の人と、現実で好きになった人が違っていたら、彼女はどちらを選ぶのだろうか。",
     "mystery": "夢で見たことが、現実と重なる。",
-    "tag": "01 / DREAM"
+    "tag": "01 / DREAM",
+    "habits": [
+      "夢の中の恋愛について真顔で相談する。",
+      "偶然の再会に運命を感じる。",
+      "自分では普通の大学生だと思っている。"
+    ],
+    "itemDetail": "月の満ち欠けを確認するための回転式の盤。月の周期と自分が見る夢との関係に関心を持っている。",
+    "banter": [
+      [
+        "ルナ",
+        "私、夢の中ではバツイチなんです"
+      ],
+      [
+        "ツトム",
+        "現実では？"
+      ],
+      [
+        "ルナ",
+        "男性と二人きりでお食事するのも初めてです"
+      ],
+      [
+        "ツトム",
+        "おいおい、どういう順番で人生送ってんだ？"
+      ]
+    ]
   },
   "lilith": {
     "name": "黒木リリス",
     "affiliation": "大学1年・英文学・スピ研",
     "head": "知的な毒舌魔女。なのに泣き虫。",
-    "desc": "1018歳の魔女を自称する、頭の回転が速い毒舌家。",
-    "personality": "賢く尖っていて、容赦なく切り込む。でも泣き虫で、どこか憎めない。",
-    "background": "古書や魔導書を読み込み、儀式や魔術の知識に親しんでいる。",
+    "desc": "自称1018歳の魔女。頭の回転が速く、豊富な知識と鋭い観察力を持つ。相手の言葉の矛盾を見つけると、指摘せずにはいられない。",
+    "personality": "皮肉や毒舌で武装しているが、実は傷つきやすく、極度の泣き虫。自分が泣いているところを見られるのが嫌い。",
+    "background": "読書家。古書店や図書館を好み、気になる本を見つけると時間を忘れる。日常会話にも文学や神秘思想の知識が入り込む。一人でいる時間を好むが、仲間外れにされるのは嫌い。",
     "item": "古書",
-    "culture": "魔女・古書・儀式",
+    "culture": "西洋魔術、魔女文化、神秘思想、グリモワール、錬金術。魔術を長い歴史を持つ知識体系として捉え、古い文献を読み解くことが好き。魔女に関する歴史や伝承にも詳しい。安易なスピリチュアル言説には手厳しい。",
     "relationship": "ツトムと同じ大学1年。ツトムの軽口にも皮肉で返す。",
-    "love": "REASON｜恋愛は、理屈では説明できない。——知性と感情。誰よりも言葉を知る少女が、恋の一言を伝えられない。",
+    "love": "恋愛感情も人間の心理も、知識と理屈で説明できると思っている。しかし、自分が恋をすると、その理屈がまったく通用しなくなる。素直な言葉を口にできず、好きな相手にほど意地悪なことを言ってしまう。誰よりも言葉を知っているのに、たった一言が言えない。",
     "mystery": "古書に残る記述と、現実の出来事はどこで重なるのか。",
-    "tag": "02 / MAGIC"
+    "tag": "02 / MAGIC",
+    "habits": [
+      "自分の年齢を1018歳だと言い張る。",
+      "言い争いに勝ったのに泣いてしまう。",
+      "心配している相手ほど、毒舌になる。",
+      "魔女扱いされると、むしろ機嫌が良くなる。"
+    ],
+    "itemDetail": "魔術や神秘思想に関する古い書物。何が書かれているのか尋ねると、相手の知識量を確かめてから説明を始める。",
+    "banter": [
+      [
+        "リリス",
+        "私、1018歳の魔女よ。あなたとは知性の蓄積が違うの"
+      ],
+      [
+        "ツトム",
+        "その割には、ちょっと言い返すと泣くよな"
+      ],
+      [
+        "リリス",
+        "……泣いてない！"
+      ],
+      [
+        "ツトム",
+        "千年以上も生きてきて、何を学んだんだ？"
+      ]
+    ]
   },
   "shizuka": {
     "name": "一条しずか",
     "affiliation": "大学1年・心理学・スピ研非部員",
-    "head": "無口で無表情。決して笑わない。",
-    "desc": "無口で物静か。笑わず、怒りも表に出さない。白い有線イヤフォンをいつも着けている。",
-    "personality": "好意は、ささやかな仕草や短い言葉で伝える。",
-    "background": "両親を飛行機事故で亡くし、伯母が面倒を見ている。伯母の影響でクラシックが好き。ピアノやヴァイオリンの独奏、室内楽をよく聴き、美術にも親しむ。",
+    "head": "無口で無表情。決して笑わない。決して怒らない。",
+    "desc": "いつも白い有線イヤフォンを両耳に着けている少女。人との会話は必要最小限。何を考えているのか、表情から読み取ることは難しい。",
+    "personality": "感情がないわけではない。相手への好意や気遣いは、短い言葉やささやかな仕草に現れる。六人のヒロインの中で、唯一スピ研に所属していない。",
+    "background": "両親を飛行機事故で亡くし、伯母に育てられた。伯母の影響でクラシック音楽を好む。ピアノやヴァイオリンの独奏、室内楽をよく聴き、美術にも親しんでいる。学食のテラスなど、一人で静かに過ごせる場所を好む。",
     "item": "白い有線イヤフォン",
-    "culture": "交信・受容体質",
+    "culture": "意識、知覚、人間の認識、量子力学。スピリチュアルな思想に傾倒しているわけではない。むしろ、ツトムが語る量子力学に関心を示す。人間の意識とは何なのか。自分が感じている世界と、他人が感じている世界は同じなのか。時折、ツトムが答えに窮するような問いを投げかける。",
     "relationship": "ツトムは彼女を「一条」と呼ぶ。学食テラスで量子の話を交わす。",
-    "love": "IDENTITY｜私じゃなきゃ、だめ？——自己認識と愛。その恋心は、本当に彼女自身のものなのだろうか。",
+    "love": "自分の気持ちを言葉にすることが苦手。好きな人と何か特別なことをしたいというよりも、同じ場所で同じ時間を過ごすことに心地よさを感じる。彼女にとって、人を好きになるとはどういうことなのだろうか。",
     "mystery": "同じ人と話しているはずなのに、どこか違うと感じることがある。",
-    "tag": "03 / CONTACT"
+    "tag": "03 / CONTACT",
+    "habits": [
+      "長い沈黙にもまったく動じない。",
+      "会話を終えたと思った頃に、返事をすることがある。",
+      "興味のある話題になると、意外なほど質問が続く。",
+      "好意も不満も、表情にはほとんど現れない。"
+    ],
+    "itemDetail": "大学でも移動中でも、ほとんど外すことがない。イヤフォンの向こうで、彼女はどんな世界に耳を傾けているのだろう。",
+    "banter": [
+      [
+        "しずか",
+        "量子もつれって、離れていてもつながっているの？"
+      ],
+      [
+        "ツトム",
+        "まあ、そんなに単純な話じゃないけど"
+      ],
+      [
+        "しずか",
+        "恋愛と同じ？"
+      ],
+      [
+        "ツトム",
+        "量子もつれと恋愛のもつれを一緒にしないこと。物理学者だって、三角関係までは研究してないぞ"
+      ]
+    ]
   },
   "noe": {
     "name": "桃井乃江",
     "affiliation": "大学1年・文学部日本文学・スピ研",
-    "head": "神社の娘。祝詞もあげるが、甘えん坊。",
-    "desc": "オーラが見え、龍の気配を感じ取ることができる。",
-    "personality": "大食いも遅刻も大真面目に龍のせいにする。ツトムと二人きりだと子供のように甘える。",
-    "background": "神社の家系に育ち、幼い頃にツトムと神社で遊んだことがある。",
+    "head": "神秘的な雰囲気なのに、何でも龍のせいにする極度の甘えん坊。",
+    "desc": "神社の家系に生まれ育った少女。人のオーラが見え、龍の気配を感じ取ることができる。",
+    "personality": "祝詞をあげる姿には神秘的な雰囲気が漂うが、普段は食欲旺盛で、かなりの甘えん坊。遅刻も食べ過ぎも、自分にとって都合の悪いことは、たいてい龍のせいにする。",
+    "background": "神社の手伝いをしながら大学に通っている。食べることが大好き。神秘的な雰囲気に似合わず、食事となると急に目の色が変わる。人前では落ち着いているが、ツトムと二人きりになると、途端に子供のような一面を見せる。",
     "item": "龍の土鈴",
-    "culture": "オーラ視・龍視",
+    "culture": "神道、龍神信仰、祝詞、オーラ視、龍視。幼い頃から神社の祭事や日本の古い信仰に触れてきた。乃江にとって龍は、書物の中に登場する伝説上の存在ではなく、日常のすぐそばにいる身近な存在である。",
     "relationship": "ツトムとは幼なじみのような遠い記憶を共有している。",
-    "love": "HARMONY｜龍のせいにはできない。——継承と自分の意思。幼い頃に出会った二人は、再会を経て距離を縮めていく。",
+    "love": "好きな人には、できるだけそばにいてほしい。駆け引きをするよりも、素直に甘えることの方が得意。相手に構ってもらえないと、少し拗ねてしまう。運命も縁も信じているが、自分の恋心まで龍のせいにできるのだろうか。",
     "mystery": "乃江が見ているオーラと龍は、人の何を現しているのか。",
-    "tag": "04 / DRAGON"
+    "tag": "04 / DRAGON",
+    "habits": [
+      "大盛りを注文する理由も龍のせい。",
+      "相手の顔より先にオーラの話をする。",
+      "真面目な話の途中でも食べ物に反応する。",
+      "甘えるときには、神秘的な雰囲気が完全に消える。"
+    ],
+    "itemDetail": "緑色の龍をかたどった小さな土鈴。日本の信仰文化と、乃江自身の龍への親しみを象徴する品。",
+    "banter": [
+      [
+        "乃江",
+        "龍がね、ケーキも食べたいって"
+      ],
+      [
+        "ツトム",
+        "さっきパフェ食べたよな？"
+      ],
+      [
+        "乃江",
+        "龍、甘いものが好きなの"
+      ],
+      [
+        "ツトム",
+        "おい、龍。たまにはお前が払えよな！"
+      ]
+    ]
   },
   "nem": {
     "name": "森川ゆう",
     "affiliation": "大学2年・文化人類学・スピ研",
     "head": "セクシーで自由奔放。かと思えば極度のメンヘラ。",
-    "desc": "自由奔放で人との距離が近い。ヨガ、瞑想、菜食に熱心。",
-    "personality": "本気で好きになった相手には告白できない。好意を向けられると耳まで赤くなり、恋をすると嫉妬や独占欲が顔を出す。",
-    "background": "大きなタロットとオラクルカードを愛用し、恋愛や前世の話を軽やかに口にする。",
+    "desc": "自由奔放で人懐っこく、初対面の相手ともすぐに打ち解ける。人との物理的な距離も心理的な距離も近く、ツトムをからかって楽しむことが多い。",
+    "personality": "恋愛経験が豊富そうに見えるが、実際には、本気で好きになった相手に自分から告白することもできない。好意を向けられると耳まで赤くなる。",
+    "background": "菜食主義者。ヨガと瞑想が日課。部室にヨガマットを敷き、お香を焚いて過ごすこともある。瞑想に夢中になって時間を忘れてしまうことがある。ファッションはボヘミアンな雰囲気。真面目に褒められると、照れ隠しにキャップのつばを下げる。",
     "item": "タロット＆オラクルカード",
-    "culture": "カードリーディング・恋愛運・前世",
+    "culture": "前世、輪廻転生、ヨガ、瞑想、インド思想、タロット、オラクルカード。前世の記憶があると語り、自分はかつてインドに住んでいたのではないかと考えている。インドの聖者や異文化にも関心を持つ。タロットやオラクルカードを使った恋愛相談も得意。",
     "relationship": "ツトムを気軽にからかうが、自分の恋愛になると途端に不器用になる。",
-    "love": "FREEDOM｜自由でいたい。でも、私だけを見て。——自由と独占欲。束縛を嫌う彼女が、恋をすると独占欲に戸惑う。",
+    "love": "自由であることを何よりも大切にしている。束縛されることも、相手を束縛することも嫌い。ところが、本気で恋をすると嫉妬心や独占欲が顔を出す。自由でいたい自分と、自分だけを見てほしい自分。その矛盾に、本人が一番戸惑っている。",
     "mystery": "軽やかに見える彼女が、ほんとうは何を怖れているのか。",
-    "tag": "05 / ORACLE"
+    "tag": "05 / ORACLE",
+    "habits": [
+      "初対面でも、前世で会っている可能性を考える。",
+      "待ち合わせの時間を忘れて瞑想している。",
+      "人には恋愛のアドバイスをするが、自分の恋愛には臆病。",
+      "好きな相手からの連絡がないと、急に落ち着かなくなる。"
+    ],
+    "itemDetail": "人間関係や恋愛、人生の選択について考えるときに使う。カードを読みながら、相手が気づいていない気持ちを探っていく。",
+    "banter": [
+      [
+        "ゆう",
+        "恋愛に束縛は必要ないの。人間は自由であるべきなのよ"
+      ],
+      [
+        "ツトム",
+        "なるほど"
+      ],
+      [
+        "ゆう",
+        "ところで、昨日、誰と帰ったの？"
+      ],
+      [
+        "ツトム",
+        "おい！　昨日の壮大な哲学はどこ行ったんだよ！"
+      ]
+    ]
   },
   "ritsu": {
     "name": "霧島りつ",
     "affiliation": "大学3年・心理学・スピ研",
     "head": "科学を信奉する割に迷信深くて、極度の怖がり。",
-    "desc": "ペンデュラムを使い、超常現象を科学的に検証する。",
-    "personality": "何事にも科学的な根拠を求める一方、縁起を気にしては理屈をつける。怖いものを前にすると冷静さが崩れる。",
-    "background": "不思議を信じるより、まず測る。研究を続けられる場所として部室を守ろうとする。",
+    "desc": "冷静沈着な理論派。どんな不思議な現象にも、科学的な説明を求める。他の部員がスピリチュアルな体験を語り始めると、観測条件や再現性について質問する。",
+    "personality": "しかし、縁起の悪いことが起きると途端に落ち着かなくなる。自分の迷信深さについても、何とか科学的な説明をつけようとする。そして、何よりも怖いものが苦手。",
+    "background": "読書や資料整理、観測記録をつけることが好き。物事を体系的に整理し、曖昧な説明には納得しない。スピ研の部室でも、他の部員たちの自由すぎる行動に振り回されている。怖い話を聞いた夜は、一人で帰ることに抵抗がある。",
     "item": "ペンデュラム",
-    "culture": "ダウジング・科学検証",
+    "culture": "ダウジング、超心理学、認知心理学、超常現象の科学的検証。霊的な現象や直感を頭から否定するのではなく、観測と検証の対象として扱う。ペンデュラムの動きにも、無意識の筋肉の動きなど、複数の説明があり得ると考えている。不思議な現象に出会うと、怖がりながらも調べずにはいられない。",
     "relationship": "ツトムと部室で顔を合わせ、不思議な現象を一緒に観測していく。",
-    "love": "SCIENCE｜仮説には、なかった。——合理性と不確実性。観測と検証を重んじる彼女が、不確かな感情を受け入れていく。",
+    "love": "人間の感情にも、何らかの法則があると考えている。ところが、自分の恋心だけはうまく分析できない。好きな人が近くにいると、普段なら気にならないことまで気になってしまう。合理的に生きてきた彼女にとって、恋愛は最も予測困難な現象なのかもしれない。",
     "mystery": "観測された異常は、どこまで証拠になるのか。",
-    "tag": "06 / PENDULUM"
+    "tag": "06 / PENDULUM",
+    "habits": [
+      "迷信を否定した直後に、縁起を気にする。",
+      "怖い話ほど、科学的に検証したくなる。",
+      "恐怖心を心理学用語で説明しようとする。",
+      "自分の感情まで分析の対象にしてしまう。"
+    ],
+    "itemDetail": "ダウジングに使う振り子。振れ方や観測条件に関心を持ち、結果をそのまま信じるのではなく、なぜ動いたのかを考える。",
+    "banter": [
+      [
+        "りつ",
+        "幽霊の存在を科学的に検証したいんです"
+      ],
+      [
+        "ツトム",
+        "じゃあ、夜の墓地にでも行きますか？"
+      ],
+      [
+        "りつ",
+        "昼間にしましょう。それと、なるべく大勢で"
+      ],
+      [
+        "ツトム",
+        "そんなに怖がって、先輩、本当に幽霊に会う気あるんですか？"
+      ]
+    ]
   }
 };
-function showCharacter(card){document.querySelectorAll('.char').forEach(c=>{c.classList.toggle('active',c===card);c.setAttribute('aria-pressed',String(c===card))});const x=characters[card.dataset.char];document.getElementById('char-tag').textContent=x.tag;document.getElementById('char-head').textContent=x.head;document.getElementById('char-desc').textContent=x.desc;document.getElementById('char-name').textContent=x.name;document.getElementById('char-item').textContent=x.item;document.getElementById('char-culture').textContent=x.culture;document.getElementById('char-love').textContent=x.love;for(const key of ['affiliation','personality','background','relationship','mystery'])document.getElementById('char-'+key).textContent=x[key];
+function showCharacter(card){document.querySelectorAll('.char').forEach(c=>{c.classList.toggle('active',c===card);c.setAttribute('aria-pressed',String(c===card))});const x=characters[card.dataset.char];document.getElementById('char-tag').textContent=x.tag;document.getElementById('char-head').textContent=x.head;document.getElementById('char-desc').textContent=x.desc;document.getElementById('char-name').textContent=x.name;document.getElementById('char-item').textContent=x.item;document.getElementById('char-culture').textContent=x.culture;document.getElementById('char-love').textContent=x.love;for(const key of ['affiliation','personality','background','itemDetail'])document.getElementById('char-'+key).textContent=x[key];
+  document.getElementById('char-habits').replaceChildren(...x.habits.map(line=>{const li=document.createElement('li');li.textContent=line;return li;}));
+  document.getElementById('char-banter').replaceChildren(...x.banter.map(([speaker,line])=>{const p=document.createElement('p'),name=document.createElement('span'),speech=document.createElement('span');name.className='banter-speaker';name.textContent=speaker;speech.textContent='「'+line+'」';p.append(name,speech);return p;}));
   const artwork = card.querySelector('.item-art');
   const itemImage = document.getElementById('book-item-image');
   itemImage.hidden = !artwork;
