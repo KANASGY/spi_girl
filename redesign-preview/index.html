@@ -708,16 +708,8 @@
 }
 @media (max-width:650px) {
   #top.hero { padding-top:64px!important; }
-  #top.hero h1 {
-    display:flex;
-    align-items:flex-end;
-    justify-content:center;
-    aspect-ratio:4 / 5;
-    padding:0 1rem 3%;
-    background:linear-gradient(to top,#080a15 0%,transparent 42%),
-      url("assets/hero-mobile-silhouettes.webp") center center / cover no-repeat;
-  }
-  #top.hero h1 picture { display:block; width:min(82%, 25rem); }
+  #top.hero h1 { overflow:hidden; }
+  #top.hero h1 img { transform:scale(1.16); transform-origin:100% 50%; }
 }
 </style>
 <style>
@@ -1018,7 +1010,7 @@ main > #info > .container { padding-top:clamp(24px, 3vw, 52px); }
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メインメニュー" class="menu-btn">メニュー ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#info">ストーリー</a><a href="#world">世界の構造</a><a href="#characters">登場人物</a><a href="#game-design">シナリオ</a><a href="#dictionary">用語辞典</a><a href="#glossary" lang="en">Tips</a></nav></div></header>
 <main>
 <section class="hero" id="top">
-  <h1><picture><source media="(max-width:650px)" srcset="assets/hero-mobile-logo-white.webp" width="1000" height="403"><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></picture></h1>
+  <h1><img src="assets/hero-halo-logo-centered.webp" width="2048" height="1152" alt="スピ系彼女　彼女たちは、偶然を信じない。" fetchpriority="high"></h1>
 </section>
 <section class="specs" id="info" aria-label="作品紹介"><img class="game-overview-art" src="assets/catfish.webp" width="1672" height="941" alt="青と紫の意識が重なる人物の横顔" loading="lazy"><div class="container"><p class="game-overview-lead">杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
 <p class="game-overview-lead">そこで個性豊かなスピ系女子に囲まれ、大学生活をエンジョイする。</p>
