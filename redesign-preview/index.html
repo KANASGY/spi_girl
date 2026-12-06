@@ -1117,11 +1117,11 @@ main > #characters.cast { background: #fff; }
 <section class="world-archive" id="dictionary" aria-labelledby="dictionary-title">
   <div class="container">
     <header class="archive-header">
-      <p class="archive-kicker">SPIRITUAL RESEARCH CLUB / GLOSSARY</p>
+      <p class="archive-kicker">SPIRITUAL RESEARCH CLUB / ENCYCLOPEDIA</p>
       <h2 id="dictionary-title">用語辞典</h2>
       <p class="archive-deck">世界の謎を読み解く。</p>
-      <div class="archive-subtitle">スピリチュアル用語辞典<span>スピリチュアル文化研究会 編</span></div>
-      <a class="archive-index-link" href="#archive-index">用語を検索</a>
+      <div class="archive-subtitle">スピリチュアル用語辞典<span>スピリチュアル文化研究会 編纂</span></div>
+      <p class="archive-definition">宗教、神秘思想、魔術、心理学、哲学、物理学を横断し、専門的な概念の背景を解説する。実在の思想・学説と作品固有の設定は区別して収録する。</p><a class="archive-index-link" href="#archive-index">用語を検索</a>
     </header>
     <div class="archive-plates" aria-label="物語に登場する主要6用語">
       <figure class="archive-plate plate-physical">
@@ -1130,7 +1130,7 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-01 <span>WORLD</span></p>
           <h3>物質世界</h3>
           <p class="archive-english">PHYSICAL WORLD</p>
-          <p class="archive-definition">ツトムたちが大学に通い、同じ景色を見て暮らす「こちら側」。</p>
+          <p class="archive-definition">身体と物質が存在する「こちら側」。</p>
         </figcaption>
       </figure>
       <figure class="archive-plate plate-consciousness">
@@ -1139,7 +1139,7 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-02 <span>WORLD</span></p>
           <h3>意識世界</h3>
           <p class="archive-english">CONSCIOUSNESS WORLD</p>
-          <p class="archive-definition">交霊会でしずかが声の主を求めて呼びかけた「向こう側」。</p>
+          <p class="archive-definition">身体から独立した意識が存在する「向こう側」。</p>
         </figcaption>
       </figure>
       <figure class="archive-plate plate-entity">
@@ -1148,7 +1148,7 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-03 <span>CONSCIOUSNESS</span></p>
           <h3>意識体</h3>
           <p class="archive-english">CONSCIOUSNESS ENTITY</p>
-          <p class="archive-definition">身体を持たずに生きるシズは、こちら側で身体を持って暮らすことに憧れている。</p>
+          <p class="archive-definition">身体から独立して存在する意識。</p>
         </figcaption>
       </figure>
       <figure class="archive-plate plate-signal">
@@ -1157,7 +1157,7 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-04 <span>CONSCIOUSNESS</span></p>
           <h3>交信</h3>
           <p class="archive-english">COMMUNICATION</p>
-          <p class="archive-definition">交霊会でしずかの呼びかけに応答が返る。声が重なり、誰の返事か聞き取れなくなる。</p>
+          <p class="archive-definition">二つの世界の間で呼びかけや応答が届く現象。</p>
         </figcaption>
       </figure>
       <figure class="archive-plate plate-transfer">
@@ -1166,7 +1166,7 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-05 <span>CONSCIOUSNESS</span></p>
           <h3>意識転送</h3>
           <p class="archive-english">CONSCIOUSNESS TRANSFER</p>
-          <p class="archive-definition">実験事故で綾瀬詩織の意識は向こう側へ移った。身体はこちら側に残された。</p>
+          <p class="archive-definition">人間の意識が身体から分離し、意識世界へ移行する現象。</p>
         </figcaption>
       </figure>
       <figure class="archive-plate plate-barrier">
@@ -1175,142 +1175,92 @@ main > #characters.cast { background: #fff; }
           <p class="archive-record">WA-06 <span>WORLD</span></p>
           <h3>結界</h3>
           <p class="archive-english">BARRIER FIELD</p>
-          <p class="archive-definition">緑山地区に置かれた六つの基点が結界を支える。乃江は宗一郎からその管理を学ぶ。</p>
+          <p class="archive-definition">意識体が物質世界に及ぼす干渉を地域的に抑制する仕組み。</p>
         </figcaption>
       </figure>
     </div>
     <div class="archive-index" id="archive-index">
       <div class="archive-index-heading"><h3>用語索引</h3><span>ARCHIVE INDEX</span></div>
-<div class="dictionary-controls" hidden><label for="dictionary-search">用語を検索</label><input id="dictionary-search" type="search" placeholder="用語名・定義"><div class="dictionary-filters" role="group" aria-label="用語カテゴリー"><button type="button" data-category="すべて" aria-pressed="true">すべて</button><button type="button" data-category="WORLD" aria-pressed="false">WORLD</button><button type="button" data-category="CONSCIOUSNESS" aria-pressed="false">CONSCIOUSNESS</button><button type="button" data-category="SCIENCE" aria-pressed="false">SCIENCE</button><button type="button" data-category="SPIRITUAL" aria-pressed="false">SPIRITUAL</button><button type="button" data-category="PHILOSOPHY" aria-pressed="false">PHILOSOPHY</button></div><p id="dictionary-status" role="status"></p></div>
+<div class="dictionary-controls" hidden><label for="dictionary-search">用語を検索</label><input id="dictionary-search" type="search" placeholder="用語名・定義"><div class="dictionary-filters" role="group" aria-label="用語カテゴリー"><button type="button" data-category="すべて" aria-pressed="true">すべて</button><button type="button" data-category="MIND" aria-pressed="false">意識と心の哲学</button><button type="button" data-category="QUANTUM" aria-pressed="false">量子力学と物理学</button><button type="button" data-category="PSYCHOLOGY" aria-pressed="false">深層心理学</button><button type="button" data-category="ESOTERIC" aria-pressed="false">神秘思想と秘教</button><button type="button" data-category="MAGIC" aria-pressed="false">魔術と魔女文化</button><button type="button" data-category="DIVINATION" aria-pressed="false">占術と象徴体系</button><button type="button" data-category="SHINTO" aria-pressed="false">神道と日本の精神文化</button><button type="button" data-category="BUDDHISM" aria-pressed="false">仏教と東洋思想</button><button type="button" data-category="PARAPSYCHOLOGY" aria-pressed="false">超心理学と心霊研究</button><button type="button" data-category="NEWAGE" aria-pressed="false">ニューエイジ思想</button><button type="button" data-category="FICTION" aria-pressed="false">作品固有の世界観</button></div><p id="dictionary-status" role="status"></p></div>
       <div id="dictionary-entries">
-        <details class="archive-entry" data-entry="WORLD">
-          <summary><span class="archive-record">WA-01</span><span class="archive-entry-name">物質世界<small>PHYSICAL WORLD</small></span><span class="archive-entry-category">WORLD</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">こちら側</p><p>身体と物質が存在する世界。意識世界の中に含まれる。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="WORLD">
-          <summary><span class="archive-record">WA-02</span><span class="archive-entry-name">意識世界<small>CONSCIOUSNESS WORLD</small></span><span class="archive-entry-category">WORLD</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">向こう側</p><p>物質世界を内包する広大な世界。身体から独立した意識体が存在する。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="WORLD">
-          <summary><span class="archive-record">WA-07</span><span class="archive-entry-name">認識フィルター<small>PERCEPTION FILTER</small></span><span class="archive-entry-category">WORLD</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">認識</p><p>二つの世界の情報を互いに認識しにくくする自然な仕組み。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="WORLD">
-          <summary><span class="archive-record">WA-06</span><span class="archive-entry-name">結界<small>BARRIER FIELD</small></span><span class="archive-entry-category">WORLD</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">BARRIER</p><p>意識体による物質世界への直接的干渉を地域的に抑制する仕組み。御影家が和泉家の協力を得て1932年に設置した。</p><p>接近や交信を遮断しない。緑山地区では中央一基と外周五基が土地の未知の力を介して連動する。自然認識フィルターとは別の仕組みであり、復旧だけで既存の憑依は解消しない。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="WORLD">
-          <summary><span class="archive-record">WA-08</span><span class="archive-entry-name">基点<small>BARRIER NODE</small></span><span class="archive-entry-category">WORLD</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">結界</p><p>土地の未知の力を調整する石柱型の設備。緑山地区では中央一基と外周五基が連動する。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-03</span><span class="archive-entry-name">意識体<small>CONSCIOUSNESS ENTITY</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">ENTITY</p><p>身体から独立して存在し、記憶や自我、感情を持つ意識。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-04</span><span class="archive-entry-name">交信<small>COMMUNICATION</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>物質世界と意識世界の間で呼びかけや応答が届く現象。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-05</span><span class="archive-entry-name">意識転送<small>CONSCIOUSNESS TRANSFER</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">TRANSFER</p><p>意識が世界を越えて移る現象。身体は物質世界にとどまる。</p><p>綾瀬詩織は2023年の実験事故で、意識が向こう側へ移った。身体は物質世界に残っている。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-09</span><span class="archive-entry-name">意識接続<small>CONNECTION</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>外来意識が他者の身体との結合を形成する現象。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-10</span><span class="archive-entry-name">意識共存<small>COEXISTENCE</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>一つの身体に複数の意識が存在する状態。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-11</span><span class="archive-entry-name">意識交代<small>SWITCHING</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>一つの身体を制御する意識が一時的に交代する現象。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-12</span><span class="archive-entry-name">意識占有<small>OCCUPATION</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>外来意識が身体の制御権を保持している状態。身体を恒久的に獲得する意識置換とは区別する。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-13</span><span class="archive-entry-name">意識排離<small>DISPLACEMENT</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>本人の意識が身体から排出され、意識世界へ移る現象。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-14</span><span class="archive-entry-name">意識置換<small>REPLACEMENT</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>外来意識が本人に代わって身体を恒久的に獲得する現象。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-32</span><span class="archive-entry-name">キャットフィッシュ<small>CATFISH</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>他人の身体に憑依し、長く棲みつき、その人物として振る舞う意識体。本人性を確実に識別する方法は確立していない。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-15</span><span class="archive-entry-name">成りすまし<small>IMPERSONATION</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p>他人として振る舞う行為を指す一般語。意識置換が成立しているかどうかは、この語だけでは分からない。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-16</span><span class="archive-entry-name">受信体質<small>RECEPTIVE TRAIT</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">受信</p><p>意識世界から発せられた信号を受け取ることのできる体質。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="CONSCIOUSNESS">
-          <summary><span class="archive-record">WA-17</span><span class="archive-entry-name">受容体質<small>HOST COMPATIBILITY</small></span><span class="archive-entry-category">CONSCIOUSNESS</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">受容</p><p>外来意識を身体に受け入れうる体質。受信能力を含む。</p><small>作中設定</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SCIENCE">
-          <summary><span class="archive-record">WA-18</span><span class="archive-entry-name">位相<small>Phase</small></span><span class="archive-entry-category">SCIENCE</span></summary>
-          <div class="archive-entry-body"><p>周期的な変化が一周期のどの位置にあるかを示す量。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SCIENCE">
-          <summary><span class="archive-record">WA-19</span><span class="archive-entry-name">量子状態<small>Quantum state</small></span><span class="archive-entry-category">SCIENCE</span></summary>
-          <div class="archive-entry-body"><p>量子系について、各測定結果の確率を求めるための記述。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SCIENCE">
-          <summary><span class="archive-record">WA-20</span><span class="archive-entry-name">反証<small>FALSIFICATION</small></span><span class="archive-entry-category">SCIENCE</span></summary>
-          <div class="archive-entry-body"><p>仮説と両立しない証拠を示すこと。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SCIENCE">
-          <summary><span class="archive-record">WA-21</span><span class="archive-entry-name">ジャミング<small>Jamming</small></span><span class="archive-entry-category">SCIENCE</span></summary>
-          <div class="archive-entry-body"><p>妨害信号などによって通信を乱し、信号を受け取りにくくすること。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-22</span><span class="archive-entry-name">交霊会<small>Séance</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p>霊などと交信を試みるために集まって行う会。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-23</span><span class="archive-entry-name">タロット<small>Tarot</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p>占いや象徴の読み解きに使われる、体系を持つカード。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-24</span><span class="archive-entry-name">オラクルカード<small>Oracle cards</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p>絵柄や言葉を、自分への問いや助言を得る手がかりにするカード。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-25</span><span class="archive-entry-name">ダウジング<small>Dowsing</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p>振り子などの動きから、水脈や物の所在を探ろうとする実践。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-26</span><span class="archive-entry-name">明晰夢<small>Lucid dream</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p>夢を見ながら、自分が夢を見ていると気づく体験。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="SPIRITUAL">
-          <summary><span class="archive-record">WA-27</span><span class="archive-entry-name">龍神信仰<small>DRAGON DEITY WORSHIP</small></span><span class="archive-entry-category">SPIRITUAL</span></summary>
-          <div class="archive-entry-body"><p class="archive-alias">龍神</p><p>龍を神として祀る信仰。水や雨への祈りと結びつくことがある。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="PHILOSOPHY">
-          <summary><span class="archive-record">WA-28</span><span class="archive-entry-name">クオリア<small>Qualia</small></span><span class="archive-entry-category">PHILOSOPHY</span></summary>
-          <div class="archive-entry-body"><p>赤の見え方や痛みの感じ方など、経験の主観的な質。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="PHILOSOPHY">
-          <summary><span class="archive-record">WA-29</span><span class="archive-entry-name">自己同一性<small>Personal identity</small></span><span class="archive-entry-category">PHILOSOPHY</span></summary>
-          <div class="archive-entry-body"><p>時間が経っても同じ人物であると考える根拠をめぐる問い。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="PHILOSOPHY">
-          <summary><span class="archive-record">WA-30</span><span class="archive-entry-name">無我<small>Non-self</small></span><span class="archive-entry-category">PHILOSOPHY</span></summary>
-          <div class="archive-entry-body"><p>変わらず独立して存在する自己を想定しない、仏教の考え方。</p><small>一般知識</small></div>
-        </details>
-        <details class="archive-entry" data-entry="PHILOSOPHY">
-          <summary><span class="archive-record">WA-31</span><span class="archive-entry-name">無常<small>Impermanence</small></span><span class="archive-entry-category">PHILOSOPHY</span></summary>
-          <div class="archive-entry-body"><p>条件によって生じる物事は変化し続けるという考え方。</p><small>一般知識</small></div>
-        </details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-28</span><span class="archive-entry-name">クオリア<small>Qualia</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>意識経験の主観的な質。赤の見え方やコーヒーの苦味など、経験する当人にとっての感じを指す。</p><p>神経活動を客観的に記述することと、その活動がどのような経験として現れるかを説明することの関係が、心の哲学で論じられる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-33</span><span class="archive-entry-name">意識のハードプロブレム<small>Hard problem of consciousness</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>デイヴィッド・チャーマーズが1990年代に提起した問題。認知機能の仕組みを説明することと、なぜそれに主観的経験が伴うのかを説明することを区別する。</p><p>後者が独立した問題として成立するかについても哲学的な論争がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-34</span><span class="archive-entry-name">心身二元論<small>Mind–body dualism</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>精神と身体を根本的に異なるものとして捉える哲学的立場。デカルトの実体二元論では、思考する実体と空間的な広がりを持つ実体が区別される。</p><p>非物質的な精神が物質的な身体に作用し得るのかという相互作用の問題が生じる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-35</span><span class="archive-entry-name">哲学的ゾンビ<small>Philosophical zombie</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>物理的構造と行動が人間と同じでありながら、主観的経験を欠くと想定された存在。</p><p>この思考実験は意識を物理的事実に還元できるかを問うものであり、実在する生物の分類ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-29</span><span class="archive-entry-name">自己同一性<small>Personal identity</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>時間を隔てた二人の人物が数的に同一であるとは何を意味するかという問題。ジョン・ロックは人格の同一性を意識の連続性と関連づけた。</p><p>現代では心理的連続性、身体的連続性など異なる基準が議論されている。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-36</span><span class="archive-entry-name">汎心論<small>Panpsychism</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>心的性質または経験の基礎となる性質を世界の基本的構成要素に認める哲学的立場。石が人間と同じように思考するという主張とは限らない。</p><p>微視的な経験がどのように一つの統一された意識を構成するかという結合問題がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MIND"><summary><span class="archive-record">WA-37</span><span class="archive-entry-name">独我論<small>Solipsism</small></span><span class="archive-entry-category">意識と心の哲学</span></summary><div class="archive-entry-body"><p>自己の精神以外の存在や知識を根本的に疑う立場。認識論的な形態と、自己の精神のみが存在するとする形而上学的な形態が区別される。</p><p>他者の意識をいかに知り得るかという他我問題に接続する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-38</span><span class="archive-entry-name">量子もつれ<small>Quantum entanglement</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>複合量子系の状態が各部分系の独立した状態の積やその確率的混合として表せない性質。適切な測定では古典的な局所隠れ変数理論で説明できない相関を示し得る。</p><p>もつれだけで任意の情報を超光速伝達することはできず、テレパシーを実証するものでもない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-39</span><span class="archive-entry-name">量子重ね合わせ<small>Quantum superposition</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>量子状態を複数の状態ベクトルの線形結合で表す原理。各成分の相対位相が干渉に影響する。</p><p>どの状態にあるかを観測者が知らないだけの古典的な確率混合とは異なる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-40</span><span class="archive-entry-name">観測問題<small>Measurement problem</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>量子状態の線形な時間発展と、測定において特定の結果を経験することとの関係を問う問題。多世界解釈や客観的収縮理論など異なる説明がある。</p><p>人間の意識が状態を収縮させるという主張は確立された物理法則ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-41</span><span class="archive-entry-name">量子デコヒーレンス<small>Quantum decoherence</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>量子系と環境の相互作用によって、部分系の異なる状態間の干渉が観測されにくくなる現象。</p><p>巨視的な古典的振る舞いの説明に関わるが、単独で測定結果の一意性を説明するとは限らない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-42</span><span class="archive-entry-name">量子テレポーテーション<small>Quantum teleportation</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>共有した量子もつれと古典通信を利用して、未知の量子状態を別の量子系へ移す手続き。</p><p>物質そのものを瞬間移動させる技術ではない。古典通信を要するため光速を超えず、元の未知状態を複製するものでもない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-43</span><span class="archive-entry-name">シュレーディンガーの猫<small>Schrödinger’s cat</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>1935年にシュレーディンガーが提示した思考実験。微視的な量子過程と猫の生死を結びつけ、量子力学の状態記述を巨視的な対象に拡張する際の難点を示した。</p><p>猫の生死を人間の意識が決めると実証した実験ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-19</span><span class="archive-entry-name">量子状態<small>Quantum state</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>量子系に対する測定結果の確率を規定する数学的記述。純粋状態は状態ベクトル、一般の状態は密度演算子で表される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="QUANTUM"><summary><span class="archive-record">WA-18</span><span class="archive-entry-name">位相<small>Phase</small></span><span class="archive-entry-category">量子力学と物理学</span></summary><div class="archive-entry-body"><p>周期的現象の進行位置を示す量。量子力学では状態の成分間の相対位相が干渉に影響する。</p><p>絶対的な全体位相と観測に関わる相対位相は区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-44</span><span class="archive-entry-name">シンクロニシティ<small>Synchronicity</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>ユングが論じた、意味によって結びつく非因果的な偶然の一致。内的な経験と外界の出来事が当人にとって共通の意味を帯びることを扱う。</p><p>ユングは物理学者パウリとの交流を通じて心と物質の関係を考察したが、確立された物理法則ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-45</span><span class="archive-entry-name">集合的無意識<small>Collective unconscious</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>ユングの分析心理学で、個人的経験に由来する無意識とは区別される普遍的な心の層として想定された概念。神話や夢に繰り返し現れる象徴を元型と関連づける。</p><p>個人の記憶が超常的に共有されるという意味ではなく、その理論的地位には議論がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-46</span><span class="archive-entry-name">元型<small>Archetype</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>分析心理学における、経験や象徴形成の基礎にあるとされる普遍的なパターン。元型そのものと、文化や個人的経験によって具体化された元型的イメージは区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-47</span><span class="archive-entry-name">シャドウ<small>Shadow</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>分析心理学において、自我が認めにくい人格的側面を表す概念。否定的な傾向に限らず、抑え込まれた才能や可能性も含まれ得る。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-48</span><span class="archive-entry-name">個性化<small>Individuation</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>意識と無意識の諸側面との関係を形成し、人格の全体性へ向かう過程。ユング心理学の中心概念であり、個性の誇示や単なる自己主張とは異なる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PSYCHOLOGY"><summary><span class="archive-record">WA-26</span><span class="archive-entry-name">明晰夢<small>Lucid dream</small></span><span class="archive-entry-category">深層心理学</span></summary><div class="archive-entry-body"><p>夢を見ている最中に、それが夢であると自覚する体験。夢の展開を制御できる場合もあるが、制御能力は定義上必須ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-49</span><span class="archive-entry-name">ヘルメス主義<small>Hermeticism</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>ヘルメス・トリスメギストスの名に帰される文献群を中心とする思想伝統。古代末期の地中海世界の哲学的・宗教的文献には宇宙、人間、神的認識などが論じられる。</p><p>ルネサンス期の再受容は自然魔術や西洋秘教の展開に影響した。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-50</span><span class="archive-entry-name">グノーシス主義<small>Gnosticism</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>古代末期の多様な宗教思想を指す研究上の呼称。救済に関わる霊的認識を重視する体系が知られる。</p><p>物質世界や創造者に対する評価は一様ではなく、この総称自体の妥当性も研究上議論されている。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-51</span><span class="archive-entry-name">カバラ<small>Kabbalah</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>ユダヤ教の神秘思想の伝統。神の働き、創造、人間と神との関係を探究し、十のセフィロトを用いる体系が知られる。</p><p>キリスト教カバラや近代西洋魔術における受容は、ユダヤ教の伝統そのものと区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-52</span><span class="archive-entry-name">セフィロトの樹<small>Tree of life</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>十のセフィロトとその関係を図示する象徴的体系。図式には歴史的な多様性がある。近代西洋魔術ではタロットや占星術との対応関係が付加された。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-53</span><span class="archive-entry-name">神智学<small>Theosophy</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>広義には神的な知恵を探究する思想。近代では1875年設立の神智学協会とブラヴァツキーらの思想を指すことが多い。</p><p>輪廻、霊的進化、東西の宗教思想を独自に組み合わせ、後世の秘教運動に影響した。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-54</span><span class="archive-entry-name">アストラル体<small>Astral body</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>西洋秘教や近代神智学で物質的身体と区別される微細身の一種。夢や体外離脱、霊的領域への移行と関連づけられる。</p><p>思想体系によって定義が異なり、科学的に確認された人体の構成要素ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="ESOTERIC"><summary><span class="archive-record">WA-55</span><span class="archive-entry-name">アカシックレコード<small>Akashic records</small></span><span class="archive-entry-category">神秘思想と秘教</span></summary><div class="archive-entry-body"><p>宇宙の出来事や経験が非物質的な領域に記録されているとする近代秘教上の概念。名称はサンスクリット語のアーカーシャに由来する。</p><p>インド思想のアーカーシャそのものと近代神智学的な宇宙記録の概念は区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-56</span><span class="archive-entry-name">グリモワール<small>Grimoire</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>呪文、儀礼、護符、象徴図形などを記した魔術書。中世から近世のヨーロッパでは宗教、占星術、悪魔学などと交錯する文献が成立した。代表的な文献群に『ソロモンの鍵』がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-57</span><span class="archive-entry-name">ウィッカ<small>Wicca</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>20世紀の英国で公に広まった現代異教の宗教伝統。ジェラルド・ガードナーらの活動を契機として知られるようになった。</p><p>自然や季節、神々、儀礼を重視する流派があるが、歴史上の魔女信仰との単純な連続性は前提としない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-58</span><span class="archive-entry-name">儀式魔術<small>Ceremonial magic</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>言葉、身振り、象徴、祭具、儀礼空間などを体系的に組み合わせる魔術実践。西洋ではヘルメス主義、カバラ、占星術などと結びついて発展した。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-59</span><span class="archive-entry-name">シジル<small>Sigil</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>魔術的な存在や意図を表現する印章・図形。歴史的な魔術書では霊的存在を示す印が用いられ、近現代には個人的な意図を象徴化する方法も発展した。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-60</span><span class="archive-entry-name">ファミリア（使い魔）<small>Familiar spirit</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>ヨーロッパの魔女・魔術師伝承に現れる補助的な霊的存在。猫など動物の姿で語られることがある。</p><p>魔女裁判の記録に現れる観念と現代の宗教実践は区別する必要がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="MAGIC"><summary><span class="archive-record">WA-61</span><span class="archive-entry-name">カオスマジック<small>Chaos magic</small></span><span class="archive-entry-category">魔術と魔女文化</span></summary><div class="archive-entry-body"><p>1970年代後半以降の英国を中心に発展した現代魔術の潮流。信念や象徴体系を固定的な教義とせず、実践のための道具として扱う立場が特徴的である。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="DIVINATION"><summary><span class="archive-record">WA-23</span><span class="archive-entry-name">タロット<small>Tarot</small></span><span class="archive-entry-category">占術と象徴体系</span></summary><div class="archive-entry-body"><p>15世紀のヨーロッパで成立したカードゲームの伝統を起源とする。18世紀以降、占術や秘教との関連が発展した。</p><p>広く普及する78枚体系では大アルカナ22枚と小アルカナ56枚からなる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="DIVINATION"><summary><span class="archive-record">WA-24</span><span class="archive-entry-name">オラクルカード<small>Oracle cards</small></span><span class="archive-entry-category">占術と象徴体系</span></summary><div class="archive-entry-body"><p>神託、助言、内省などを目的とするカードの総称。タロットのような共通構造を必ずしも持たず、デッキごとに枚数や象徴体系が異なる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="DIVINATION"><summary><span class="archive-record">WA-25</span><span class="archive-entry-name">ダウジング<small>Dowsing</small></span><span class="archive-entry-category">占術と象徴体系</span></summary><div class="archive-entry-body"><p>棒や振り子を使い、水脈や物品の所在などを探すとされる実践。観念運動が道具の動きに関与し得る。</p><p>未知の対象を通常の感覚以上に正確に探知できるという能力は科学的に確立されていない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="DIVINATION"><summary><span class="archive-record">WA-62</span><span class="archive-entry-name">観念運動<small>Ideomotor effect</small></span><span class="archive-entry-category">占術と象徴体系</span></summary><div class="archive-entry-body"><p>動作についての予期や観念が、意識的に動かそうとする意図を伴わない身体運動に結びつく現象。振り子やウィジャボードの動きを説明する心理学的機序の一つ。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="DIVINATION"><summary><span class="archive-record">WA-63</span><span class="archive-entry-name">ウィジャボード<small>Ouija board</small></span><span class="archive-entry-category">占術と象徴体系</span></summary><div class="archive-entry-body"><p>文字や数字を配した盤と指示板によってメッセージを得るとされる道具。19世紀末の米国で商品化された。</p><p>指示板の動きには観念運動による説明があり、霊との通信を実証するものではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-64</span><span class="archive-entry-name">依代（よりしろ）<small>Yorishiro</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>祭祀において神霊を迎えるための物や場所。樹木、岩石、祭具など多様な形態があり、神の降臨や祭祀の媒介に関わる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-65</span><span class="archive-entry-name">神籬（ひもろぎ）<small>Himorogi</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>神を迎えて祭祀を行うために設ける場所・設備。榊などを中心とする仮設の祭場として構成されることがある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-66</span><span class="archive-entry-name">磐座（いわくら）<small>Iwakura</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>神の降臨や鎮座に関わるものとして崇敬される岩石。神社の祭祀や自然物に対する信仰との関連がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-27</span><span class="archive-entry-name">龍神信仰<small>Dragon deity worship</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>龍を神聖な存在として崇敬する信仰。日本では水や雨、河川、海に関わる祈願と結びついてきた。</p><p>仏教の龍王信仰、中国由来の龍の観念、地域の水神信仰などが重なる場合がある。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-67</span><span class="archive-entry-name">九星気学<small>Kyūsei kigaku</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>九星、陰陽五行、暦や方位を組み合わせて吉凶を判断する占術。東アジアの暦学や方位思想を背景として近代日本で体系化された。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="SHINTO"><summary><span class="archive-record">WA-68</span><span class="archive-entry-name">龍脈<small>Dragon veins</small></span><span class="archive-entry-category">神道と日本の精神文化</span></summary><div class="archive-entry-body"><p>風水において山並みや地形を通じて気が流れるとされる筋道。建築や墓地の立地判断に関わる思想的概念である。</p><p>物理学で測定可能なエネルギー経路として確立されたものではない。作中の土地の未知の力と同一視しない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-30</span><span class="archive-entry-name">無我<small>Anātman</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>永遠不変で独立した自己を認めない仏教の教説。日常的な人格や経験が存在しないという単純な否定ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-69</span><span class="archive-entry-name">空（くう）<small>Śūnyatā</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>事物が独立した固定的な自性を欠くという思想。大乗仏教、とりわけ中観思想では縁起と深く結びつけて論じられる。</p><p>何も存在しないとする虚無主義とは区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-70</span><span class="archive-entry-name">五蘊<small>Five aggregates</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>色・受・想・行・識によって経験的な存在を分析する仏教の枠組み。物質的形態、感受、表象、形成作用、識別的意識などに対応する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-71</span><span class="archive-entry-name">阿頼耶識<small>Ālaya-vijñāna</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>唯識思想における深層の識。行為や経験の潜在的な痕跡を種子として保持し、後の認識の成立に関与するとされる。</p><p>集合的無意識とは思想的背景も理論構造も異なる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-72</span><span class="archive-entry-name">末那識<small>Manas-vijñāna</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>八識説における第七識。阿頼耶識を対象とし、それを自己として執着する働きに関係する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-73</span><span class="archive-entry-name">輪廻<small>Saṃsāra</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>生と死を繰り返す存在のあり方を指すインド宗教思想の概念。仏教、ヒンドゥー教、ジャイナ教などで異なる理解が展開される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="BUDDHISM"><summary><span class="archive-record">WA-31</span><span class="archive-entry-name">無常<small>Impermanence</small></span><span class="archive-entry-category">仏教と東洋思想</span></summary><div class="archive-entry-body"><p>条件によって生じたものは変化し、永続しないという仏教の教説。無我や苦の理解と関係する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-74</span><span class="archive-entry-name">超感覚的知覚（ESP）<small>Extrasensory perception</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>通常の感覚を介さず情報を得るとされる現象の総称。テレパシー、透視、予知などを含む。</p><p>超心理学の研究対象だが、再現可能な能力として一般的な科学的合意は成立していない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-75</span><span class="archive-entry-name">サイコキネシス<small>Psychokinesis</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>精神的な作用によって物理的接触なしに物体や物理現象へ影響を与えるとされる能力。念動力とも呼ばれる。確立された物理現象ではない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-22</span><span class="archive-entry-name">交霊会<small>Séance</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>霊的存在との交信を目的とする集会。19世紀の欧米の心霊主義において広まった。霊媒の発話や自動書記、物理的現象などが歴史的記録に現れる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-76</span><span class="archive-entry-name">自動書記<small>Automatic writing</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>意識的な意思決定を伴わずに文字を書くとされる現象・実践。心霊主義では通信手段と解釈され、シュルレアリスムでは無意識的な表現の手法として用いられた。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-77</span><span class="archive-entry-name">電子音声現象（EVP）<small>Electronic voice phenomenon</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>録音に含まれる声に似た音を霊的通信と解釈する心霊研究上の概念。環境音、混信、機器の特性、曖昧な刺激に意味を見いだす知覚傾向などの説明が考えられる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="PARAPSYCHOLOGY"><summary><span class="archive-record">WA-78</span><span class="archive-entry-name">体外離脱体験<small>Out-of-body experience</small></span><span class="archive-entry-category">超心理学と心霊研究</span></summary><div class="archive-entry-body"><p>自己の視点や位置が身体の外に移ったように感じられる主観的体験。睡眠や神経学的状態などとの関連が研究されている。</p><p>体験の存在と意識が実際に身体から離れたという解釈は区別される。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-79</span><span class="archive-entry-name">ハイヤーセルフ<small>Higher self</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>日常的な自我を超えた高次の自己を想定する神秘思想上の概念。神智学や現代のスピリチュアル文化に現れるが、統一された定義はない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-80</span><span class="archive-entry-name">チャクラ<small>Chakra</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>インドのタントラやヨガの伝統における微細身の中心。サンスクリット語で車輪を意味する。現代に普及した七つの体系以外にも歴史的に多様な体系が存在する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-81</span><span class="archive-entry-name">クンダリニー<small>Kuṇḍalinī</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>タントラやヨガの伝統において身体の基部に潜在するとされる力。とぐろを巻いた蛇として象徴され、その覚醒・上昇は修行や意識変容と関連づけられる。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-82</span><span class="archive-entry-name">チャネリング<small>Channeling</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>霊的存在や人間以外の知性、高次の自己などから情報を受け取り伝えるとされる実践。近代心霊主義との連続性を持ち、ニューエイジ文化で多様化した。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-83</span><span class="archive-entry-name">ツインレイ<small>Twin ray</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>現代のスピリチュアル文化で、一つの魂が分かれた唯一の相手などを意味する呼称。統一的な教義や客観的な判定基準は存在しない。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="NEWAGE"><summary><span class="archive-record">WA-84</span><span class="archive-entry-name">引き寄せの法則<small>Law of attraction</small></span><span class="archive-entry-category">ニューエイジ思想</span></summary><div class="archive-entry-body"><p>思考や感情が対応する出来事を引き寄せるとする思想。ニューソートや自己啓発文化と関係する。</p><p>期待が行動に影響することと、思考が外界の出来事を直接発生させるという主張は区別する。</p><small>一般知識・思想／学説の解説</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-01</span><span class="archive-entry-name">物質世界<small>Physical world</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>身体と物質が存在する世界。人間は身体を通じて外界を認識する。物質世界は意識世界に内包され、日常的には「こちら側」と呼ばれる。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-02</span><span class="archive-entry-name">意識世界<small>Consciousness world</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>物質世界を内包する広大な世界。身体から独立して存在する意識体が記憶、自我、感情を保持する。日常的には「向こう側」と呼ばれる。死後の世界と同一視しない。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-03</span><span class="archive-entry-name">意識体<small>Consciousness entity</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>身体から独立して存在する意識。能力や目的は個体によって異なり、一部は物質世界の人間と交信し、身体に干渉することができる。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-07</span><span class="archive-entry-name">フィルター<small>Filter</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>物質世界と意識世界の間の情報を双方向に減衰させる自然の仕組み。人為的に設置された結界とは異なる。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-04</span><span class="archive-entry-name">交信<small>Communication</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>物質世界と意識世界の間で呼びかけや応答などの情報が伝達される現象。情報の容量や解像度などに制約がある。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-05</span><span class="archive-entry-name">意識転送<small>Consciousness transfer</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>人間の意識が身体から分離し、意識世界へ移行する現象。身体への帰還は別の条件に依存し、転送が帰還を保証するわけではない。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-85</span><span class="archive-entry-name">憑依<small>Possession</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>意識体が人間の意識に介入し、身体の主導権を奪う現象。一つの身体に複数の意識が存在する場合でも、同時に身体全体を制御できる意識は一つである。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-15</span><span class="archive-entry-name">成りすまし<small>Impersonation</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>身体の主導権を得た意識体が、その身体の本来の持ち主として振る舞う行為。外見や声の一致のみで本人性を確認することはできない。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-32</span><span class="archive-entry-name">キャットフィッシュ<small>Catfish</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>他人の身体に憑依し、その人物として成りすます意識体の呼称。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-06</span><span class="archive-entry-name">結界<small>Barrier field</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>意識体が物質世界へ及ぼす干渉を地域的に抑制する人為的な仕組み。世界を隔絶する壁ではなく、接近・認識・交信・同調は遮断しない。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-08</span><span class="archive-entry-name">基点<small>Barrier node</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>土地の未知の力を調整し、複数の設備が連動して結界の作用を支えるための設備。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-16</span><span class="archive-entry-name">受信体質<small>Receptive trait</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>意識世界から発せられる情報を受信することのできる体質。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-17</span><span class="archive-entry-name">受容体質<small>Host compatibility</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>外来意識を身体に受容し得る体質。受信能力を包含する。ただし体質のみで安定した憑依が成立するとは限らない。</p><small>作中設定</small></div></details>
+<details class="archive-entry" data-entry="FICTION"><summary><span class="archive-record">WA-86</span><span class="archive-entry-name">意識同調<small>Consciousness synchronization</small></span><span class="archive-entry-category">作品固有の世界観</span></summary><div class="archive-entry-body"><p>異なる意識が継続的な交流によって互いの特性を近づける現象。意識の独立性は維持される。</p><small>作中設定</small></div></details>
       </div>
     </div>
   </div>
