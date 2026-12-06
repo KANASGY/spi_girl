@@ -22,38 +22,38 @@
 <text x="75.0" y="60.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">共通ルート</text>
 <rect x="155" y="105" width="208" height="52" rx="3" fill="#e4e9f8" stroke="#7486a9" stroke-width="1"/>
 <text x="259.0" y="128.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">5人の個別恋愛ルート</text>
-<text x="259.0" y="144.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">ルナ・リリス・乃江・弥生・りつ</text>
+<text x="259.0" y="144.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">ルナ・リリス・乃江・ゆう・りつ</text>
 <rect x="438" y="110" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="135.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">GOOD / BAD END</text>
+<text x="521.0" y="135.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">グッド／バッドエンド</text>
 <rect x="155" y="209" width="208" height="52" rx="3" fill="#e4e9f8" stroke="#7486a9" stroke-width="1"/>
 <text x="259.0" y="232.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">しずかルート</text>
 <text x="259.0" y="248.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">個別恋愛</text>
 <rect x="438" y="214" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="239.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">入れ替わり END</text>
+<text x="521.0" y="239.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">入れ替わりエンド</text>
 <rect x="155" y="313" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="336.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">MAIN 1</text>
+<text x="259.0" y="336.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン1</text>
 <text x="259.0" y="352.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">観測</text>
 <rect x="438" y="318" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="343.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">MAIN 1 END</text>
+<text x="521.0" y="343.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン1の結末</text>
 <rect x="155" y="417" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="440.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">MAIN 2</text>
+<text x="259.0" y="440.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン2</text>
 <text x="259.0" y="456.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">反転</text>
 <rect x="438" y="422" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="447.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">MAIN 2 END</text>
+<text x="521.0" y="447.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン2の結末</text>
 <rect x="155" y="521" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="544.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">MAIN 3</text>
+<text x="259.0" y="544.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン3</text>
 <text x="259.0" y="560.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">帰結</text>
 <rect x="438" y="526" width="166" height="42" rx="3" fill="#e8e8ee" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="551.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">TRUE END</text>
+<text x="521.0" y="551.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">トゥルーエンド</text>
 <path d="M604 443H632V585H529M513 585H259V601" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
 <path d="M529 585 Q521 571 513 585" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4"/>
 <path d="M521 568V674" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
 <rect x="155" y="601" width="208" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="259.0" y="623.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">HIDDEN 恋愛ルート</text>
-<text x="259.0" y="639.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">個別隠しEND・大野美月</text>
+<text x="259.0" y="623.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">隠し恋愛ルート</text>
+<text x="259.0" y="639.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">個別の隠しエンド・大野美月</text>
 <rect x="438" y="674" width="166" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="521.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">HIDDEN シナリオ</text>
-<text x="521.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">TRUE END後</text>
+<text x="521.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">隠しシナリオ</text>
+<text x="521.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">トゥルーエンド後</text>
 <text x="17" y="22" font-size="10" font-weight="400" text-anchor="start" fill="#747782">GAME DESIGN / ROUTE MAP</text>
 <path d="M24 747H57" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#arrow)"/>
 <text x="65" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#1a2a48">シナリオ分岐・進行</text>
@@ -62,9 +62,9 @@
 <text x="24" y="773" font-size="10" font-weight="400" text-anchor="start" fill="#737780">各ルートの詳細条件は別途管理</text>
 
 <path d="M24 788H626" stroke="#c9cbd0" stroke-width=".8"/>
-<text x="24" y="807" font-size="10" text-anchor="start" fill="#535762">01　MAIN 2クリア後、入れ替わりENDには到達不可（達成履歴は保持）。</text>
-<text x="24" y="826" font-size="10" text-anchor="start" fill="#535762">02　MAIN 3：入れ替わりEND・MAIN 1 END・MAIN 2 ENDの全履歴が必要。</text>
-<text x="24" y="845" font-size="10" text-anchor="start" fill="#535762">03　MAIN 2 END確定後は同一RUNでMAIN 3へ継続。過去RUNの記憶は引き継がない。</text>
-<text x="24" y="864" font-size="10" text-anchor="start" fill="#535762">04　HIDDEN恋愛：MAIN 2クリアが前提。個別ENDの追加条件・実装は再精査中。</text>
+<text x="24" y="807" font-size="10" text-anchor="start" fill="#535762">01　メイン2クリア後、入れ替わりエンドには到達不可（達成履歴は保持）。</text>
+<text x="24" y="826" font-size="10" text-anchor="start" fill="#535762">02　メイン3：入れ替わりエンド・メイン1の結末・メイン2の結末の全履歴が必要。</text>
+<text x="24" y="845" font-size="10" text-anchor="start" fill="#535762">03　メイン3の初回はメイン2から同じ周回で継続。解放後は共通ルートから選択。</text>
+<text x="24" y="864" font-size="10" text-anchor="start" fill="#535762">04　隠し恋愛：メイン2クリアが前提。個別エンドの追加条件・実装は再精査中。</text>
 <text x="24" y="883" font-size="10" text-anchor="start" fill="#535762">05　個別恋愛ルートの詳細解放条件は別途管理。</text>
 </svg>
