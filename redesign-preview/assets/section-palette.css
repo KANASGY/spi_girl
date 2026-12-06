@@ -267,3 +267,13 @@ body > .footer :is(.wordmark, .footnav a) {
   font-size: 11px;
   line-height: 1.5;
 }
+
+#glossary .archive-sheet .archive-heading p,
+#glossary .archive-sheet .tips-topic > summary {
+  color: var(--opening-white);
+}
+
+#glossary .archive-sheet .tips-topic > summary :is(small, span),
+#glossary .archive-sheet .tips-topic > summary::after {
+  color: var(--opening-muted);
+}
