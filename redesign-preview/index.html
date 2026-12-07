@@ -708,8 +708,16 @@
 @media (max-width:650px) {
   #top.hero { padding-top:64px!important; }
   #top.hero .hero-artwork { aspect-ratio:7 / 10; }
-  #top.hero h1 { left:50%; top:73%; width:76%; }
-  #top.hero .hero-catchcopy { font-size:clamp(16px, 4.25vw, 26px); }
+  #top.hero h1 { left:50%; top:auto; bottom:16%; width:86%; transform:translateX(-50%); }
+  #top.hero .hero-catchcopy {
+    inset:auto 5% 9%;
+    writing-mode:horizontal-tb;
+    text-align:center;
+    font-size:clamp(18px, 5.8vw, 32px);
+    letter-spacing:.04em;
+    text-shadow:0 1px 5px #080a15, 0 2px 12px #080a15;
+  }
+  #top.hero .hero-catchcopy br { display:none; }
   #top.hero .hero-illustration { object-position:center; transform:scale(1.44); transform-origin:50% 74%; }
 }
 </style>
