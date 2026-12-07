@@ -350,8 +350,8 @@
 #game-design .arch-hidden{background:#f5f0f8;border-style:dashed}
 #game-design .arch-note{font-size:12px;line-height:1.9;color:#6c6277;margin:25px auto 0}
 @media(max-width:600px){#game-design .architect-map{padding:24px 12px;border-radius:11px}#game-design .arch-stage{padding:13px 9px 12px}#game-design .arch-branches{gap:8px}#game-design .arch-branches.arch-single{max-width:calc(50% - 4px)}#game-design .arch-hero{padding:12px 5px 8px}#game-design .arch-hero>b{font-size:18px}#game-design .arch-ends{gap:4px}#game-design .arch-ends span{font-size:10px;padding:6px 1px}#game-design .arch-gate span{font-size:12px}#game-design .arch-line{height:23px}#game-design .arch-note{font-size:11px}}
-#info .spec span{font-family:var(--serif);font-weight:600}
-#info .spec-subtitle{display:block;margin-top:5px;font:500 12px/1.7 var(--serif);letter-spacing:.02em;color:#6f6576}
+#story-content .spec span{font-family:var(--serif);font-weight:600}
+#story-content .spec-subtitle{display:block;margin-top:5px;font:500 12px/1.7 var(--serif);letter-spacing:.02em;color:#6f6576}
 #production-schedule .spec-wide{grid-column:1/-1;background:#f5f1f8;border:1px solid #e2dbe8;border-radius:8px;padding:24px 28px}
 #production-schedule .spec-wide,#production-schedule .spec-wide span{font-family:var(--serif)}
 #production-schedule .spec-wide>strong{font-size:12px}
@@ -391,7 +391,7 @@
 .true-body{max-width:720px;font:500 clamp(17px,2.2vw,23px)/2.15 var(--serif);letter-spacing:.035em}
 .true-body p{margin:0 0 17px;color:#efeaf2}
 .true-production-note{margin-top:42px;padding-top:20px;border-top:1px solid #ffffff2b;color:#bcb4c8;font-size:12px;line-height:1.9}
-#info .production-note{grid-column:1/-1;margin:8px 0 0;padding:17px 20px;background:#f5f1f8;border-left:3px solid #8d75a4;color:#61596d;font-size:13px;line-height:1.9}
+#story-content .production-note{grid-column:1/-1;margin:8px 0 0;padding:17px 20px;background:#f5f1f8;border-left:3px solid #8d75a4;color:#61596d;font-size:13px;line-height:1.9}
 @media(max-width:850px){#world .history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#game-design .arch-all{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){#world .history-grid{grid-template-columns:1fr}.true-reveal{padding:88px 0}#game-design .ending-principle{padding:20px 18px}#game-design .arch-all{grid-template-columns:1fr}#game-design .arch-all .arch-hero{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;text-align:left}}
 </style><style>
@@ -742,24 +742,24 @@ main h2.section-title, #prologue-title, #about #intro-story-title, #dictionary #
 }
 </style>
 <style>
-main > #info {
+main > #story-content {
   background: #0b1530;
   color: #f4f6ff;
   padding: clamp(2.75rem, 5vw, 5rem) 0;
 }
-main > #info .section-title {
+main > #story-content .section-title {
   color: inherit;
   font-size: clamp(2.125rem, 4.25vw, 3.5rem);
   margin: 0 0 1.5rem;
 }
-#info .game-overview-lead { max-width: 44em; margin: 0 auto 2rem; color: #e0e7f8; line-height: 1.9; }
-#info .spec > strong { font-size: clamp(1rem, 1.2vw, 1.125rem); }
-#info .spec > span {
+#story-content .game-overview-lead { max-width: 44em; margin: 0 auto 2rem; color: #e0e7f8; line-height: 1.9; }
+#story-content .spec > strong { font-size: clamp(1rem, 1.2vw, 1.125rem); }
+#story-content .spec > span {
   font-size: clamp(1.25rem, 1.65vw, 1.65rem);
   line-height: 1.55;
 }
-#info .spec .spec-subtitle { font-size: clamp(1.0625rem, 1.25vw, 1.25rem); }
-#info .spec-box {
+#story-content .spec .spec-subtitle { font-size: clamp(1.0625rem, 1.25vw, 1.25rem); }
+#story-content .spec-box {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem 1.5rem;
@@ -769,18 +769,18 @@ main > #info .section-title {
   border: 0;
   box-shadow: none;
 }
-#info .spec {
+#story-content .spec {
   padding: .75rem 0 0;
   border: 0;
   border-top: 1px solid #45546f;
 }
-#info .spec span { color: #f4f6ff; }
-#info .spec strong, #info .spec-subtitle { color: #c1cde7; }
+#story-content .spec span { color: #f4f6ff; }
+#story-content .spec strong, #story-content .spec-subtitle { color: #c1cde7; }
 @media (max-width: 760px) {
-  #info .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #story-content .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 480px) {
-  #info .spec-box { grid-template-columns: minmax(0, 1fr); }
+  #story-content .spec-box { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
 <style id="story-reading-layout">
@@ -851,10 +851,10 @@ main {
 #about .intro-narrative { max-width: min(100%, 36em); }
 #about .intro-narrative > p { line-height: inherit; margin-bottom: .9em; }
 #about .intro-narrative > p:first-child { font-size: 1.06em; }
-#info .spec-box { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-#info .spec-box .spec > span { font-size: clamp(1.0625rem, 1rem + .4vw, 1.375rem); line-height: 1.55; }
-#info .spec-box .spec > strong { font-size: .875rem; }
-#info .spec .spec-subtitle { font-size: clamp(.875rem, .85rem + .12vw, 1rem); }
+#story-content .spec-box { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#story-content .spec-box .spec > span { font-size: clamp(1.0625rem, 1rem + .4vw, 1.375rem); line-height: 1.55; }
+#story-content .spec-box .spec > strong { font-size: .875rem; }
+#story-content .spec .spec-subtitle { font-size: clamp(.875rem, .85rem + .12vw, 1rem); }
 #characters .char-detail :is(dd, p),
 .supporting-characters .revision-list dd,
 #barrier-system :is(p, li, dd),
@@ -872,10 +872,10 @@ main {
 .supporting-characters .revision-list dt small { font-size: .875rem; line-height: 1.5; }
 #story .incident-body .story-copy { font-size: var(--reading-size); line-height: 1.8; }
 @media (max-width: 760px) {
-  #info .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #story-content .spec-box { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 480px) {
-  #info .spec-box { grid-template-columns: minmax(0, 1fr); }
+  #story-content .spec-box { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
 <style id="world-light-animation">
@@ -913,14 +913,14 @@ main {
 <link rel="stylesheet" href="assets/section-palette.css?v=world-reading">
 <style>#characters #heroine-dialogue-lines > p { margin-block: .38rem; }</style>
 <style>
-main > #info { background: linear-gradient(90deg, rgba(8,16,36,.35), rgba(8,16,36,.22) 48%, rgba(8,16,36,.04) 100%), url("assets/catfish.webp") right center / cover no-repeat; }
-main > #info .game-overview-lead { text-align: left; margin: 0 0 .45rem; line-height: 1.55; }
-main > #info .game-overview-lead:last-child { margin-bottom: 0; }
+main > #story-content { background: linear-gradient(90deg, rgba(8,16,36,.35), rgba(8,16,36,.22) 48%, rgba(8,16,36,.04) 100%), url("assets/catfish.webp") right center / cover no-repeat; }
+main > #story-content .game-overview-lead { text-align: left; margin: 0 0 .45rem; line-height: 1.55; }
+main > #story-content .game-overview-lead:last-child { margin-bottom: 0; }
 @media (min-width: 900px) {
-  main > #info .game-overview-lead { font-size: clamp(14px, 1vw, 16px); max-width: min(45%, 38em); }
+  main > #story-content .game-overview-lead { font-size: clamp(14px, 1vw, 16px); max-width: min(45%, 38em); }
 }
 @media (max-width: 899px) {
-  main > #info .game-overview-lead { font-size: 14px; }
+  main > #story-content .game-overview-lead { font-size: 14px; }
 
 }
 </style>
@@ -976,8 +976,8 @@ main > #characters.cast { background: #fff; }
 </style>
 <style id="tips-subtitle-style">#glossary .tips-card .tips-subtitle{font-family:inherit;font-size:1rem;line-height:1.65;font-weight:500;margin:.85rem 0 .45rem;color:inherit;}#glossary .tips-card h5{margin-bottom:.2rem;}#glossary .tips-card small{display:block;}</style>
 <style id="tips-intro-left-align">#glossary .archive-heading p { text-align: left !important; }</style>
-<style id="info-portrait-height">main > #info { background-position: right top !important; padding-block: clamp(4rem, 8vw, 8rem); } @media (min-width: 900px) { main > #info { min-height: clamp(620px, 58vw, 960px); display: flex; align-items: center; box-sizing: border-box; } main > #info > .container { width: min(1130px, calc(100% - 96px)); max-width: 100%; min-width: 0; margin-inline: auto; box-sizing: border-box; } } @media (max-width: 899px) { main > #info { padding-block: clamp(4rem, 9vw, 6rem); } }</style>
-<style id="info-text-safe-area">main > #info { overflow: hidden; } main > #info .game-overview-lead { overflow-wrap: anywhere; min-width: 0; } @media(max-width:899px){main > #info > .container { width: calc(100% - 48px); max-width: 100%; box-sizing: border-box; margin-inline:auto; } main > #info .game-overview-lead { max-width: 100%; }}</style>
+<style id="info-portrait-height">main > #story-content { background-position: right top !important; padding-block: clamp(4rem, 8vw, 8rem); } @media (min-width: 900px) { main > #story-content { min-height: clamp(620px, 58vw, 960px); display: flex; align-items: center; box-sizing: border-box; } main > #story-content > .container { width: min(1130px, calc(100% - 96px)); max-width: 100%; min-width: 0; margin-inline: auto; box-sizing: border-box; } } @media (max-width: 899px) { main > #story-content { padding-block: clamp(4rem, 9vw, 6rem); } }</style>
+<style id="info-text-safe-area">main > #story-content { overflow: hidden; } main > #story-content .game-overview-lead { overflow-wrap: anywhere; min-width: 0; } @media(max-width:899px){main > #story-content > .container { width: calc(100% - 48px); max-width: 100%; box-sizing: border-box; margin-inline:auto; } main > #story-content .game-overview-lead { max-width: 100%; }}</style>
 <style id="supporting-white-bg">main > section.supporting-characters, section.revision-paper.supporting-characters { background: #fff !important; }</style>
 <style>
 @media (min-width:651px) {
@@ -993,16 +993,28 @@ main > #characters.cast { background: #fff; }
 </style>
 <style>#game-design .diagram-open {display:block; width:min(100%, 760px); margin-inline:auto;}</style>
 <style>
-main > #info .game-overview-art { display:none; }
+main > #story-content .game-overview-art { display:none; }
 @media (max-width:899px) {
-  main > #info { background:#0b142b; padding-top:0; }
-  main > #info .game-overview-art { display:block; width:100%; height:auto; margin:0 0 1.5rem; }
+  main > #story-content { background:#0b142b; padding-top:0; }
+  main > #story-content .game-overview-art { display:block; width:100%; height:auto; margin:0 0 1.5rem; }
 }
 </style>
 <style>@media (max-width:650px) { #world .world-theory-figure > figcaption { display:none; } }</style>
 <style>
-main > #info .game-overview-lead { color:#bbc0ca; }
-main > #info > .container { padding-top:clamp(24px, 3vw, 52px); }
+main > #story-content .game-overview-lead { color:#bbc0ca; }
+main > #story-content > .container { padding-top:clamp(24px, 3vw, 52px); }
+</style>
+<style>
+main > .story-heading-band {
+  background:#fff;
+  color:#162039;
+  padding:clamp(28px, 5vw, 60px) 20px;
+  text-align:center;
+}
+main > .story-heading-band h2 {
+  margin:0;
+  font:400 clamp(25px, 3.2vw, 42px)/1.4 var(--serif);
+}
 </style>
 </head>
 <body>
@@ -1015,7 +1027,8 @@ main > #info > .container { padding-top:clamp(24px, 3vw, 52px); }
     <p class="hero-catchcopy">彼女たちは、<br>偶然を信じない。</p>
   </div>
 </section>
-<section class="specs" id="info" aria-label="作品紹介"><img class="game-overview-art" src="assets/catfish.webp" width="1672" height="941" alt="青と紫の意識が重なる人物の横顔" loading="lazy"><div class="container"><p class="game-overview-lead">杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
+<header id="info" class="story-heading-band"><h2 id="story-heading">ストーリー</h2></header>
+<section class="specs" id="story-content" aria-labelledby="story-heading"><img class="game-overview-art" src="assets/catfish.webp" width="1672" height="941" alt="青と紫の意識が重なる人物の横顔" loading="lazy"><div class="container"><p class="game-overview-lead">杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
 <p class="game-overview-lead">そこで個性豊かなスピ系女子に囲まれ、大学生活をエンジョイする。</p>
 <p class="game-overview-lead">しかし、夏合宿の交霊会を皮切りに、不思議な事件が起こり始める。</p>
 <p class="game-overview-lead">「……私より先に、私が、返事した」</p>
