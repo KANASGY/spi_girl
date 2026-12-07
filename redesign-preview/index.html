@@ -1005,13 +1005,14 @@ main > #story-content .game-overview-lead { color:#bbc0ca; }
 main > #story-content > .container { padding-top:clamp(24px, 3vw, 52px); }
 </style>
 <style>
-main > .story-heading-band {
+main > #world.world-theory { padding-top:0!important; }
+:is(main, #world) > .story-heading-band {
   background:#fff;
   color:#162039;
   padding:clamp(80px, 9vw, 136px) 20px clamp(52px, 6vw, 88px);
   text-align:center;
 }
-main > .story-heading-band h2 {
+:is(main, #world) > .story-heading-band h2 {
   margin:0;
   font:400 clamp(25px, 3.2vw, 42px)/1.4 var(--serif);
 }
@@ -1039,12 +1040,8 @@ main > .story-heading-band h2 {
 <p class="game-overview-lead">物質世界と意識世界。二つの世界で謎が交錯するミステリーノベル・アドベンチャー。</p></div></section>
 
 <section class="world-theory" id="world" aria-labelledby="world-title">
+  <header class="story-heading-band"><h2 id="world-title">世界の構造</h2></header>
   <div class="container">
-    <header class="world-theory-header">
-      <div class="eyebrow">WORLD THEORY / 01</div>
-      <h2 class="section-title" id="world-title">世界の構造</h2>
-      <p class="world-theory-en" lang="en">WORLD STRUCTURE</p>
-    </header>
     <figure class="world-theory-figure">
       <a class="world-illuminated-diagram" href="assets/world-structure-final-4k.webp" target="_blank" rel="noopener" aria-label="世界構造図を原寸で開く（新しいタブ）"><img src="assets/world-structure-final-4k.webp" width="2048" height="1152" alt="意識世界に内包される物質世界、自然のフィルター、局所結界を示す世界構造図" loading="lazy"></a>
       <figcaption><a href="assets/world-structure-final-4k.webp" target="_blank" rel="noopener">原寸画像を開く ↗</a></figcaption>
