@@ -699,11 +699,12 @@
 @media(max-width:650px){.world-theory-text{columns:1}.world-theory-figure{margin-bottom:24px}.world-theory-figure figcaption{display:block}.world-theory-figure figcaption a{margin-top:4px}.world-theory-break{display:none}}
 </style>
 <style>
-#top.hero{display:block;height:auto!important;min-height:0!important;max-height:none!important;padding:72px 0 0!important;background:#080a15}
+#top.hero{position:relative;display:block;height:auto!important;min-height:0!important;max-height:none!important;padding:72px 0 0!important;background:#080a15}
 #top.hero::before { content:none; }
 #top.hero .hero-artwork { width:100%; max-width:none; margin:0; padding:0; }
 #top.hero .hero-illustration { display:block; width:100%; height:auto; }
-#top.hero .hero-catchcopy { margin:0; padding:12px 16px; text-align:center; color:#fff; font:400 clamp(15px, 2vw, 24px)/1.5 var(--serif); }
+#top.hero .hero-frame { position:relative; }
+#top.hero .hero-catchcopy { position:absolute; top:8%; right:3%; margin:0; writing-mode:vertical-rl; color:#fff; font:400 clamp(11px, 2.3vw, 40px)/1.2 var(--serif); letter-spacing:.06em; text-shadow:0 1px 4px #080a15, 0 0 10px #080a15; }
 @media (max-width:650px) {
   #top.hero { padding-top:64px!important; }
 }
@@ -1027,8 +1028,10 @@ main > .story-heading-band h2 {
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メインメニュー" class="menu-btn">メニュー ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#info">ストーリー</a><a href="#world">世界の構造</a><a href="#characters">登場人物</a><a href="#game-design">シナリオ</a><a href="#dictionary">用語辞典</a><a href="#glossary" lang="en">Tips</a></nav></div></header>
 <main>
 <section class="hero" id="top">
+  <div class="hero-frame">
   <h1 class="hero-artwork"><img class="hero-illustration" src="assets/hero-moonlit-boundary.webp" width="1671" height="941" alt="スピ系彼女　見えない世界の境界線が揺らぐ時" fetchpriority="high"></h1>
-  <p class="hero-catchcopy">彼女たちは、偶然を信じない。</p>
+  <p class="hero-catchcopy">彼女たちは、<br>偶然を信じない。</p>
+  </div>
 </section>
 <header id="info" class="story-heading-band"><div class="container"><h2 id="story-heading">ストーリー</h2></div></header>
 <section class="specs" id="story-content" aria-labelledby="story-heading"><img class="game-overview-art" src="assets/catfish.webp" width="1672" height="941" alt="青と紫の意識が重なる人物の横顔" loading="lazy"><div class="container"><p class="game-overview-lead">杉村ツトムは、一年浪人して私立緑山学院大学に入学。<br>ひょんなことから出入りするようになったスピリチュアル文化研究会。</p>
