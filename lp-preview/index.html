@@ -8689,9 +8689,9 @@ main > #story-content > .container { padding-top:clamp(24px, 3vw, 52px); }
     <figure class="revision-figure route-flow" id="flowchart" aria-labelledby="flowchart-title">
       <h3 id="flowchart-title">フローチャート</h3>
       <div class="flowchart-scroll" tabindex="0" role="group" aria-label="ゲーム全体フローチャート。画面幅が狭い場合は横にスクロールできます。">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 900" font-family="Noto Sans CJK JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" role="img" aria-label="ゲーム全体フローチャート">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 920" font-family="Noto Sans CJK JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" role="img" aria-label="ゲーム全体フローチャート">
 <defs><pattern id="flow-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#dfe7f6" stroke-width=".6"/></pattern><marker id="flow-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#455b87"/></marker></defs>
-<rect width="650" height="900" fill="#f8faff"/><rect width="650" height="900" fill="url(#flow-grid)"/>
+<rect width="650" height="920" fill="#f8faff"/><rect width="650" height="920" fill="url(#flow-grid)"/>
 <path d="M75 76V547" fill="none" stroke="#455b87" stroke-width="1.5"/>
 <path d="M75 131H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
 <path d="M363 131H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
@@ -8745,6 +8745,10 @@ main > #story-content > .container { padding-top:clamp(24px, 3vw, 52px); }
 <rect x="438" y="674" width="166" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="521.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">隠しシナリオ</text>
 <text x="521.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">トゥルーエンド後</text>
+<path d="M438 699H404" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
+<rect x="246" y="674" width="152" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="322.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">シズエンド</text>
+<text x="322.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">隠しシナリオ後・別周回</text>
 <text x="17" y="22" font-size="10" font-weight="400" text-anchor="start" fill="#747782">GAME DESIGN / ROUTE MAP</text>
 <path d="M24 747H57" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
 <text x="65" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#1a2a48">シナリオ分岐・進行</text>
@@ -8758,6 +8762,7 @@ main > #story-content > .container { padding-top:clamp(24px, 3vw, 52px); }
 <text x="24" y="845" font-size="10" text-anchor="start" fill="#535762">03　初めてメイン3に進むときは、メイン2の結末からそのまま続く。過去の周回の記憶は引き継がない。</text>
 <text x="24" y="864" font-size="10" text-anchor="start" fill="#535762">04　隠し恋愛：メイン2クリアが前提。個別エンドの追加条件・実装は再精査中。</text>
 <text x="24" y="883" font-size="10" text-anchor="start" fill="#535762">05　個別恋愛ルートの詳細解放条件は別途管理。</text>
+<text x="24" y="902" font-size="10" text-anchor="start" fill="#535762">06　シズエンド：隠しシナリオ後に解放。新しい周回でメイン3から分岐し、トゥルーエンドとは両立しない。</text>
 </svg>
       </div>
       <figcaption style="color:#fff">実線はシナリオ分岐・進行、破線はクリア履歴による解放。</figcaption>
