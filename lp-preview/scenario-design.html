@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>シナリオ設計｜スピ系彼女</title>
+<meta name="claude:search" content="ゲーム企画のルート構成とエンディング仕様を、カテゴリー別に切り替えて読める資料ページ。フローチャート、全20エンディング、分岐条件、解放条件、周回システムなどを、上部のリンクから一つずつ表示する。夜空の濃紺に淡い暁色を差した、仕様書風の落ち着いた見た目。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 静かな夜の仕様書。読み物ではなく、プロデューサーが引く資料。
+   IDEA: 夜明け前の部室に貼られたルートマップ。カテゴリーごとに一枚ずつめくる。
+   PICTURE: 各カテゴリーの図表そのもの。フローチャートが主役。
+   COLOUR and TYPE: 夜 #0b1020 と紙 #f4f1ea、暁の薔薇色 #c79aa8 を一点。見出しは Shippori Mincho、本文は Zen Kaku Gothic New。
+   LAYOUT: 上に題とカテゴリーのリンク列、下に選んだ一枚だけを表示。 */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0b1020);--card:light-dark(#fffdf8,#141a30);--ink:light-dark(#151a2c,#eceaf4);--sub:light-dark(#5d6273,#a3a7bd);--line:light-dark(#dcd6c8,#2a3150);--acc:light-dark(#9a5a6c,#e1b3bf);--good:light-dark(#e6f0ea,#1c3328);--goodi:light-dark(#3f7a58,#9fd3b2);--bad:light-dark(#f6e8e8,#3a2026);--badi:light-dark(#a3525a,#e9a7ae);--main:light-dark(#ebe8f6,#211f3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho",serif;line-height:1.25;text-wrap:balance;margin:0}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1080px;margin:0 auto}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#0b1020;color:#eceaf4;padding-bottom:0}
+header h1{font-size:clamp(28px,4.6vw,46px)}
+header .back{display:inline-block;color:#e1b3bf;text-decoration:none;font-size:14px;margin-bottom:14px;padding:6px 0}
+header p{color:#a3a7bd;margin:.5em 0 1.4em;max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:18px}
+nav a{color:#cfd2e3;text-decoration:none;font-size:14px;padding:9px 14px;border:1px solid #2a3150;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+nav a:hover{border-color:#c79aa8}
+nav a[aria-current=page]{background:#e1b3bf;color:#0b1020;border-color:#e1b3bf;font-weight:700}
+nav a:focus-visible{outline:2px solid #e1b3bf;outline-offset:2px}
+</style>
+<header class="band">
+ <div class="wrap">
+  <a class="back" href="./">← LPに戻る</a>
+  <h1>『スピ系彼女』シナリオ設計</h1>
+  <p>ゲームフローチャート最終確定案（2026年12月10日 最終確定候補）を、カテゴリーごとに分けた資料です。上のリンクから、見たい項目を一つずつ開けます。</p>
+  <nav id="nav" aria-label="カテゴリー"></nav>
+ </div>
+</header>
+
+<style>
+main{padding-top:clamp(24px,3.5vw,44px)}
+.view{display:none}.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.view h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:.4em}
+.view h3{font-size:20px;margin:1.8em 0 .6em}
+.view p{max-width:68ch;margin:.6em 0}
+.cut{color:var(--acc);font-size:13px;white-space:nowrap}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:.8em 0}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:700;background:color-mix(in srgb,var(--line) 30%,transparent)}
+tr:last-child td{border-bottom:0}
+td.id{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--sub)}
+ul.no{padding-left:1.2em}ul.no li{margin:.3em 0}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+.foot a{color:var(--acc);text-decoration:none;font-weight:700;padding:8px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(8em + 14px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<main class="band"><div class="wrap">
+
+<style>
+.fl{display:grid;gap:0;justify-items:stretch}
+.bx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-align:center}
+.bx b{display:block;font-size:18px}.bx .k{font-size:13px;color:var(--sub)}.bx .big{font-family:"Shippori Mincho",serif;font-size:24px;font-weight:700;display:block}
+.bx.common{background:color-mix(in srgb,var(--line) 45%,var(--card))}
+.bx.main2{background:var(--main);border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}
+.ar{text-align:center;color:var(--sub);font-size:18px;line-height:1;padding:10px 0}
+.cols{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols2{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cols .bx,.cols2 .bx{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.pill{border-radius:10px;padding:10px;font-weight:700;background:color-mix(in srgb,var(--line) 35%,var(--card))}
+.pill.g{background:var(--good);color:var(--goodi)}.pill.b{background:var(--bad);color:var(--badi)}
+.sep{border-top:1px solid var(--line);margin:8px 0}
+.date{text-align:center;color:var(--sub);font-size:14px;margin-top:12px}
+@media(max-width:700px){.cols,.cols2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-flow">
+ <h2>ゲームフローチャート最終確定案</h2>
+ <div class="fl">
+  <div class="bx"><b>START</b><span class="k">プロローグ</span></div>
+  <div class="ar">↓</div>
+  <div class="bx common"><span class="big">共通ルート</span><span>4月の出会いから夏合宿まで</span><br><span class="k">青春・恋愛・スピ研の活動・交霊会事件</span></div>
+  <div class="ar">↓　↓　↓</div>
+  <div class="cols">
+   <div class="bx"><b>個別恋愛ルート</b><span class="k">ルナ・リリス・乃江・弥生・りつ</span><span class="ar">↓</span><span class="pill g">GOOD × 5</span><span class="pill b">BAD × 5</span><span class="k">周回終了</span></div>
+   <div class="bx"><b>しずかルート</b><span class="k">IDENTITY</span><span class="ar">↓</span><span class="pill">入れ替わり END</span><span class="k">クリア記録 A</span></div>
+   <div class="bx"><b>MAIN 1</b><span class="big">観測</span><span class="k">個別恋愛に進まない</span><span class="ar">↓</span><span class="pill">MAIN 1 END</span><span class="k">クリア記録 B</span></div>
+  </div>
+  <div class="ar">↓（A と B が合流）</div>
+  <div class="bx"><span class="k">解放条件 01</span><b>A ＋ B　両方クリア</b><span class="k">順不同・別々の周回で達成</span></div>
+  <div class="ar">↓</div>
+  <div class="bx main2"><span class="k">MAIN 2</span><span class="big">反転</span><span>心理サスペンス</span><div class="ar">↓</div><b>真相解明 END</b></div>
+  <div class="ar">↓　↓</div>
+  <div class="cols2">
+   <div class="bx"><span class="k">解放条件 02</span><b>MAIN 2 クリア</b><span class="ar">↓</span><span class="k">MAIN 3</span><span class="big">帰結</span><span class="k">真相を知った後の選択</span><span class="ar">↓</span><span class="pill" style="font-size:20px">TRUE END</span></div>
+   <div class="bx"><span class="k">解放条件 03</span><b>MAIN 2 クリア</b><span class="ar">↓</span><span class="k">個別追加条件</span><span>各GOOD・BADクリア ＋ 手掛かり</span><span class="ar">↓</span><span class="pill" style="font-size:20px">HIDDEN × 5</span><div class="sep"></div><span>美月専用イベント</span><span class="pill">美月 SECRET END</span></div>
+  </div>
+  <p class="date">2026年12月10日　最終確定候補</p>
+ </div>
+</section>
+
+<style>
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));margin:1em 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.tile .k{font-size:13px;color:var(--sub)}.tile .n{font-size:clamp(30px,4vw,40px);font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.total{text-align:center;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.total .k{font-size:13px;color:var(--sub)}.total .n{font-size:clamp(36px,7vw,60px);font-weight:700;letter-spacing:.02em;line-height:1.15}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;font-size:14px;color:var(--sub)}
+.dots i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-endings">
+ <h2>全エンディング一覧</h2>
+ <div class="tiles">
+  <div class="tile"><div class="k">恋愛ルート</div><div class="n">10</div><div class="k">GOOD 5／BAD 5</div></div>
+  <div class="tile"><div class="k">本編関連</div><div class="n">4</div><div class="k">しずか＋MAIN 3本</div></div>
+  <div class="tile"><div class="k">隠しエンド</div><div class="n">6</div><div class="k">HIDDEN 5＋美月</div></div>
+ </div>
+ <div class="total"><div class="k">総エンディング数・提案仕様</div><div class="n">20 ENDINGS</div>
+  <div class="dots"><span><i style="background:#5f9a78"></i>GOOD 5</span><span><i style="background:#b0666e"></i>BAD 5</span><span><i style="background:#6f86c0"></i>本編4</span><span><i style="background:#a08ac8"></i>隠し6</span></div></div>
+ <p>管理用END IDも付与します。以下の結末名は仮称です。</p>
+ <h3>個別恋愛END（10本）</h3>
+ <table class="stack"><thead><tr><th>ID</th><th>人物</th><th>種別</th><th>結末の主題</th></tr></thead><tbody id="t-love"></tbody></table>
+ <h3>メイン関連END（4本）</h3>
+ <table class="stack"><thead><tr><th>ID</th><th>ルート</th><th>種別</th><th>結末</th></tr></thead><tbody id="t-main"></tbody></table>
+ <h3>HIDDEN・SECRET END（6本）</h3>
+ <table class="stack"><thead><tr><th>ID</th><th>人物</th><th>種別</th><th>主題候補</th></tr></thead><tbody id="t-hidden"></tbody></table>
+ <p>しずかには、通常のGOOD・BAD・HIDDENという分類を適用しません。</p>
+ <p>彼女はメインシナリオと個別恋愛ルートをつなぐ、特別なヒロインだからです。</p>
+ <p>また、ツトム自身の正体に関する最後の疑惑は、独立したENDとして数えず、TRUE ENDの最終演出に含め<span class="cut">［元画像で見切れ］</span></p>
+</section>
+
+<style>
+.vflow{display:grid;gap:0;max-width:720px}
+.vflow .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.vflow .bx{padding:13px}
+</style>
+<section class="view" id="v-branch">
+ <h2>個別恋愛ルートへの分岐条件</h2>
+ <p>単純な好感度システムだけで分岐させることには反対です。</p>
+ <p>本作の場合は、ヒロインとの関係の深まりと、ツトムの価値観に関する選択を組み合わせる方が<span class="cut">［元画像で見切れ］</span>す。</p>
+ <table class="stack"><thead><tr><th>ヒロイン</th><th>関係を深めるイベント</th><th>ルート分岐の主題</th></tr></thead><tbody id="t-branch"></tbody></table>
+ <h3>分岐の基本構造</h3>
+ <div class="vflow">
+  <div class="bx">日常イベント・会話の選択肢</div><div class="ar">↓</div>
+  <div class="row2"><div class="bx">親密度条件</div><div class="bx">重要イベントの発生</div></div><div class="ar">↓</div>
+  <div class="bx">個別ルートへの最終選択</div><div class="ar">↓</div>
+  <div class="bx common">個別ルート進入・対象ヒロイン確定</div><div class="ar">↓</div>
+  <div class="bx">恋愛観・価値観に関わる重要な選択</div><div class="ar">↓　↓</div>
+  <div class="row2"><div class="bx" style="background:var(--good)">GOOD END</div><div class="bx" style="background:var(--bad)">BAD END</div></div>
+ </div>
+ <p>好感度は、恋愛ルートに入るための条件として使用する。</p>
+ <p>しかし、GOODとBADを決めるのは、二人の関係における重要な選択とする。</p>
+ <p>これによって、好感度が高いにもかかわらずBAD ENDを迎えることもあり得ます。その方が恋愛ドラマとして自然です。</p>
+</section>
+
+<section class="view" id="v-goodbad">
+ <h2>GOOD／BADの具体的な分岐設計</h2>
+ <p>以下は選択肢の意図を示したもので、実際のゲームではもっと自然な会話に落とし込みます。</p>
+ <table class="stack"><thead><tr><th>人物</th><th>GOODに向かう行動</th><th>BADに向かう行動</th></tr></thead><tbody id="t-gb"></tbody></table>
+ <p>ただし、GOODへの選択肢を道徳的に正しいもの、BADへの選択肢を明らかに間違ったものとして提示してはいけません。</p>
+ <p>どちらにも説得力があり、どちらを選ぶか迷うことが重要です。</p>
+</section>
+
+<section class="view" id="v-unlock">
+ <h2>全解放条件一覧</h2>
+ <table class="stack"><thead><tr><th>ID</th><th>解放対象</th><th>解放条件</th></tr></thead><tbody id="t-unlock"></tbody></table>
+ <h3>解放条件として採用しないもの</h3>
+ <ul class="no">
+  <li>全ヒロインのGOOD END攻略をMAIN 2・3の必須条件とすること。</li>
+  <li>全ヒロインのBAD END攻略をTRUE ENDの必須条件とすること。</li>
+  <li>HIDDEN ENDの攻略をTRUE ENDの必須条件とすること。</li>
+  <li>全選択肢の網羅を本編のクリア条件とすること。</li>
+ </ul>
+ <p>プレイヤーに興味のない恋愛ルートの攻略を強制することは避けたいです。</p>
+</section>
+
+<section class="view" id="v-hidden">
+ <h2>HIDDEN ENDの位置づけ</h2>
+ <p>HIDDEN ENDは、単なる第三の恋愛エンディングではなく、メイン2で真相を知ったプレイ<span class="cut">［元画像で見切れ］</span>理解できる物語とします。</p>
+ <table class="stack"><thead><tr><th>人物</th><th>個別ルートでの体験</th><th>HIDDENでの再解釈</th></tr></thead><tbody id="t-hid"></tbody></table>
+ <p>ただし、HIDDEN ENDを見ないとTRUE ENDの意味が理解できない設計にはしません。</p>
+ <p>本編の謎は本編で解決する。HIDDENでは、その世界の奥行きを見せる。</p>
+ <p>この区別は必要です。</p>
+</section>
+
+<section class="view" id="v-shizuka">
+ <h2>しずかルートの特殊仕様</h2>
+ <p>ここはゲームデザイン上、特に重要です。</p>
+ <div class="cols2" style="max-width:760px">
+  <div class="bx"><span class="k">MAIN 2クリア前</span><b>しずかルート</b><span class="ar">↓</span><span class="pill g">入れ替わりEND<br><small>到達可能</small></span></div>
+  <div class="bx"><span class="k">MAIN 2クリア後</span><b>しずかルート</b><span class="ar">↓</span><span class="pill b">🔒 入れ替わりEND<br><small>新規到達不可</small></span></div>
+ </div>
+ <p>メイン2をクリアしたプレイヤーは、しずかの入れ替わりの真相を知っている。</p>
+ <p>そのため、同じ恋愛エンディングへ到達できなくなるという仕掛けです。</p>
+ <p>ただし、システム上は次の処理を必要とします。</p>
+ <table class="stack"><thead><tr><th>項目</th><th>処理案</th></tr></thead><tbody id="t-shz"></tbody></table>
+ <p>入れ替わりENDが閲覧できなくなるのではなく、物語上、もう同じ結末には進めなくなる。</p>
+ <p>この違いを明確にします。</p>
+</section>
+
+<section class="view" id="v-replay">
+ <h2>周回プレイを考慮したゲームシステム</h2>
+ <p>20本のエンディングを用意する場合、周回プレイに伴う負担を軽減する必要があります。</p>
+ <table class="stack"><thead><tr><th>機能</th><th>仕様案</th></tr></thead><tbody id="t-rep"></tbody></table>
+ <p>特に、MAIN 2、MAIN 3が解放されるたびに、4月の入学シーンからやり直す必要はないと考えます。</p>
+ <p>一方で、共通ルートを再プレイすることで、初回には意味が分からなかった会話に気づく楽しみは残します。</p>
+</section>
+
+<div class="foot" id="foot"></div>
+</div></main>
+
+<script>
+{
+const V=[["flow","フローチャート"],["endings","全エンディング"],["branch","分岐条件"],["goodbad","GOOD／BAD設計"],["unlock","解放条件"],["hidden","HIDDEN END"],["shizuka","しずかルート特殊仕様"],["replay","周回システム"]];
+const T={
+ "t-love":[["E01","櫻井ルナ","GOOD","運命ではなく、あなた"],["E02","櫻井ルナ","BAD","夢の中の恋人"],["E03","黒木リリス","GOOD","魔女の本当の涙"],["E04","黒木リリス","BAD","最後の泣き真似"],["E05","和泉乃江","GOOD","龍のせいにはできない"],["E06","和泉乃江","BAD","龍に託した願い"],["E07","森川弥生","GOOD","自由な二人"],["E08","森川弥生","BAD","私だけを見て"],["E09","霧島りつ","GOOD","仮説には、なかった"],["E10","霧島りつ","BAD","証明できなかった恋"]],
+ "t-main":[["E11","一条しずか","特殊","入れ替わりEND"],["E12","MAIN 1「観測」","MAIN END","結界の無効化"],["E13","MAIN 2「反転」","MAIN END","真相解明"],["E14","MAIN 3「帰結」","TRUE","結界の復旧と人間の選択"]],
+ "t-hidden":[["E15","櫻井ルナ","HIDDEN","夢と意識世界"],["E16","黒木リリス","HIDDEN","魔術書と帰還"],["E17","和泉乃江","HIDDEN","二つの家系と継承"],["E18","森川弥生","HIDDEN","タロットと偶然"],["E19","霧島りつ","HIDDEN","意識体の観測"],["E20","美月みゆき","SECRET","おかえりの、その先"]],
+ "t-branch":[["ルナ","夢・月齢・部室での会話","運命をどう受け止めるか"],["リリス","古書店・魔術の勉強会","言葉と本心をどう捉えるか"],["乃江","神社・幼少期の思い出","伝承と本人の意思"],["弥生","タロット・料理・ヨガ","自由と愛情"],["りつ","霊魂研究・観測・実験","証明できないものへの態度"],["しずか","学食テラス・量子力学・交信","彼女の内面への関心"],["美月","自宅・怪談会・日常生活","年齢や立場を越えた関係"]],
+ "t-gb":[["ルナ","現実の彼女と向き合う","運命や夢に判断を委ねる"],["リリス","言葉の裏にある感情に気づく","言葉だけで判断する"],["乃江","本人の意思を尊重する","龍や家の使命に判断を委ねる"],["弥生","寂しさを受け止めながら対等な関係を築く","独占欲に応えることで愛情を証明しようとする"],["りつ","不確かさを残したまま相手を信じる","確証を求め続ける"]],
+ "t-unlock":[["U01","共通ルート","初回起動"],["U02","5人の個別恋愛ルート","初回から攻略可能。各個別進入条件を満たす"],["U03","しずかルート","初回から攻略可能。個別進入条件を満たす"],["U04","MAIN 1","個別恋愛ルートに進まない"],["U05","MAIN 2","E11＋E12クリア"],["U06","MAIN 3","E13クリア"],["U07","ルナHIDDEN","E13＋E01＋E02＋専用手掛かり"],["U08","リリスHIDDEN","E13＋E03＋E04＋専用手掛かり"],["U09","乃江HIDDEN","E13＋E05＋E06＋専用手掛かり"],["U10","弥生HIDDEN","E13＋E07＋E08＋専用手掛かり"],["U11","りつHIDDEN","E13＋E09＋E10＋専用手掛かり"],["U12","美月SECRET","E13＋美月専用イベント条件"],["U13","全END達成","E01〜E20すべて取得"]],
+ "t-hid":[["ルナ","不思議な夢","夢に現れた情報の意味"],["リリス","魔術書の記述","過去の研究と帰還方法の断片"],["乃江","龍の存在","和泉家・御影家の伝承"],["弥生","タロットの偶然","解釈と現実の食い違い"],["りつ","科学的観測","説明できなかった観測結果"]],
+ "t-shz":[["過去のEND取得記録","消去しない"],["CGギャラリー","引き続き閲覧可能"],["回想モード","取得済みENDを再生可能"],["旧セーブデータ","読み込み可能。ただし新規のE11到達は制限"],["MAIN 2クリア後のしずか選択","共通ルートの最終分岐からMAIN 3への導線を設ける"]],
+ "t-rep":[["既読スキップ","必須"],["未読箇所での停止","必須"],["選択肢ジャンプ","一度クリアした区間で使用可能"],["ルートマップ","到達済み分岐を確認できる"],["シーン回想","取得済みの重要場面を再生"],["ENDギャラリー","全20枠。未取得の内容は非表示"],["TIPS","周回をまたいで蓄積"],["手掛かり管理","周回をまたいで蓄積"],["クリアフラグ","セーブデータとは独立して管理"],["ネタバレ制御","進行段階に応じて情報を解放"],["MAIN選択","解放後はタイトル画面から直接開始可能"]]
+};
+for(const id in T){const ids=/^t-(love|main|hidden|unlock)$/.test(id);document.getElementById(id).innerHTML=T[id].map(r=>"<tr>"+r.map((c,i)=>`<td${ids&&i===0?' class="id"':''}>${c}</td>`).join("")+"</tr>").join("")}
+const nav=document.getElementById("nav"),foot=document.getElementById("foot");
+nav.innerHTML=V.map(([k,n])=>`<a href="#${k}" data-k="${k}">${n}</a>`).join("");
+function show(){let k=(location.hash||"").slice(1);if(!V.some(v=>v[0]===k))k="flow";
+ for(const s of document.querySelectorAll(".view"))s.classList.toggle("on",s.id==="v-"+k);
+ for(const a of nav.querySelectorAll("a"))a.toggleAttribute("aria-current",a.dataset.k===k),a.dataset.k===k&&a.setAttribute("aria-current","page");
+ const i=V.findIndex(v=>v[0]===k),p=V[i-1],n=V[i+1];
+ foot.innerHTML=(p?`<a href="#${p[0]}">← ${p[1]}</a>`:"<span></span>")+(n?`<a href="#${n[0]}">${n[1]} →</a>`:"<span></span>");
+ document.title=V[i][1]+"｜スピ系彼女 シナリオ設計"}
+addEventListener("hashchange",()=>{show();scrollTo({top:0})});show();
+}
+</script>
+</body>
+</html>
