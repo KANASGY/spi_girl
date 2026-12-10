@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>シナリオ設計｜スピ系彼女</title>
+<title>シナリオ設計（作業中）｜スピ系彼女</title>
 <meta name="claude:search" content="ゲーム企画のルート構成とエンディング仕様を、カテゴリー別に切り替えて読める資料ページ。フローチャート、全20エンディング、分岐条件、解放条件、周回システムなどを、上部のリンクから一つずつ表示する。夜空の濃紺に淡い暁色を差した、仕様書風の落ち着いた見た目。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@ nav a:focus-visible{outline:2px solid #e1b3bf;outline-offset:2px}
 <header class="band">
  <div class="wrap">
   <a class="back" href="./">← LPに戻る</a>
-  <h1>『スピ系彼女』シナリオ設計</h1>
+  <h1>『スピ系彼女』シナリオ設計（作業中）</h1>
   <nav id="nav" aria-label="カテゴリー"></nav>
  </div>
 </header>
@@ -217,7 +217,7 @@ function show(){let k=(location.hash||"").slice(1);if(!V.some(v=>v[0]===k))k="fl
  for(const a of nav.querySelectorAll("a"))a.toggleAttribute("aria-current",a.dataset.k===k),a.dataset.k===k&&a.setAttribute("aria-current","page");
  const i=V.findIndex(v=>v[0]===k),p=V[i-1],n=V[i+1];
  foot.innerHTML=(p?`<a href="#${p[0]}">← ${p[1]}</a>`:"<span></span>")+(n?`<a href="#${n[0]}">${n[1]} →</a>`:"<span></span>");
- document.title=V[i][1]+"｜スピ系彼女 シナリオ設計"}
+ document.title=V[i][1]+"｜スピ系彼女 シナリオ設計（作業中）"}
 addEventListener("hashchange",()=>{show();scrollTo({top:0})});show();
 }
 </script>
