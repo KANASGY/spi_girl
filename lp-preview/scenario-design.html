@@ -172,6 +172,47 @@ ul.no{padding-left:1.2em}ul.no li{margin:.3em 0}
  </ul>
 </section>
 
+<style>
+.tree{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:.8em 0}
+.tree ul{list-style:none;margin:0;padding-left:1.1em;border-left:1px solid var(--line)}
+.tree>ul{border-left:0;padding-left:0}
+.tree li{margin:.45em 0;position:relative}
+.tree ul ul li::before{content:"";position:absolute;left:-1.1em;top:.85em;width:.8em;border-top:1px solid var(--line)}
+.tree b{font-weight:700}.tree .k{color:var(--sub);font-size:14px}
+</style>
+<section class="view" id="v-order">
+ <h2>解放の順番</h2>
+ <h3>最初から選べる（初回から攻略可能）</h3>
+ <ul class="no">
+  <li>個別恋愛ルート：E01〜E10（ルナ・リリス・乃江・弥生・りつのGOOD／BAD）</li>
+  <li>しずかルート「入れ替わりEND」：E11</li>
+  <li>メイン1「観測」：E12（個別恋愛ルートに進まない）</li>
+ </ul>
+ <p>E11とE12は順不同。別々の周回で達成する。</p>
+ <h3>E11とE12の両方を見ると開く</h3>
+ <ul class="no"><li>メイン2「反転」：E13</li></ul>
+ <h3>E13（メイン2）から、三つに枝分かれする</h3>
+ <div class="tree"><ul><li><b>メイン2「反転」E13</b>
+  <ul>
+   <li><b>メイン3「帰結」E14（TRUE）</b>
+    <ul><li><b>隠しシナリオ E21</b>
+     <ul><li><b>シズEND E22</b>　<span class="k">新しい周回で到達。トゥルーエンドとは両立しない</span></li></ul>
+    </li></ul>
+   </li>
+   <li><b>各ヒロインのHIDDEN E15〜E19</b>　<span class="k">そのヒロインのGOODとBADを両方クリア＋専用の手がかり</span>
+    <ul><li>E15 ルナ／E16 リリス／E17 乃江／E18 弥生／E19 りつ</li></ul>
+   </li>
+   <li><b>美月のSECRET E20</b>　<span class="k">美月専用イベントの条件を満たす</span></li>
+  </ul>
+ </li></ul></div>
+ <h3>全END達成</h3>
+ <ul class="no"><li>E01〜E22をすべて取得</li></ul>
+ <ul class="no">
+  <li>メイン2クリア後、しずかルートの入れ替わりEND（E11）には新しく到達できない。取得済みの記録と回想は残る。</li>
+  <li>HIDDENとSECRETは、TRUE END（E14）の必須条件ではない。メイン3と並行して、好きな順に攻略できる。</li>
+ </ul>
+</section>
+
 <section class="view" id="v-hidden">
  <h2>HIDDEN ENDの位置づけ</h2>
  <table class="stack"><thead><tr><th>人物</th><th>個別ルートでの体験</th><th>HIDDENでの再解釈</th></tr></thead><tbody id="t-hid"></tbody></table>
@@ -197,7 +238,7 @@ ul.no{padding-left:1.2em}ul.no li{margin:.3em 0}
 
 <script>
 {
-const V=[["flow","フローチャート"],["endings","全エンディング"],["branch","分岐条件"],["goodbad","GOOD／BAD設計"],["unlock","解放条件"],["hidden","HIDDEN END"],["shizuka","しずかルート特殊仕様"],["replay","周回システム"]];
+const V=[["flow","フローチャート"],["endings","全エンディング"],["branch","分岐条件"],["goodbad","GOOD／BAD設計"],["unlock","解放条件"],["order","解放の順番"],["hidden","HIDDEN END"],["shizuka","しずかルート特殊仕様"],["replay","周回システム"]];
 const T={
  "t-love":[["E01","櫻井ルナ","GOOD","運命ではなく、あなた"],["E02","櫻井ルナ","BAD","夢の中の恋人"],["E03","黒木リリス","GOOD","魔女の本当の涙"],["E04","黒木リリス","BAD","最後の泣き真似"],["E05","和泉乃江","GOOD","龍のせいにはできない"],["E06","和泉乃江","BAD","龍に託した願い"],["E07","森川弥生","GOOD","自由な二人"],["E08","森川弥生","BAD","私だけを見て"],["E09","霧島りつ","GOOD","仮説には、なかった"],["E10","霧島りつ","BAD","証明できなかった恋"]],
  "t-main":[["E11","一条しずか","特殊","入れ替わりEND"],["E12","メイン1「観測」","メインEND","結界の無効化"],["E13","メイン2「反転」","メインEND","真相解明"],["E14","メイン3「帰結」","TRUE","結界の復旧と人間の選択"],["E21","隠しシナリオ","隠しシナリオ","最初の声は、誰のものだったか"],["E22","シズEND","特殊","境界越しの恋"]],
