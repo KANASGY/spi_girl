@@ -8575,6 +8575,18 @@ section#after-incident.after-incident{background:linear-gradient(180deg,#0b1020 
 </style>
 <style id="wip-link">a.wip-link{cursor:default!important;pointer-events:none;opacity:.6}</style>
 <style id="scenario-link">#game-design .scenario-link{margin-top:2.6em}#game-design .scenario-link a{color:#f4dcc0!important;border-bottom:1px solid rgba(244,220,192,.55)!important}#game-design .scenario-link a:hover{border-bottom-color:#f4dcc0!important}</style>
+<style id="lp-flow">#game-design .lp-flow{margin:2.4em 0 3em;color:#eceaf4}
+#game-design .lp-flow h3{margin:0 0 1em}
+.lf{display:grid;max-width:880px;margin:0 auto}
+.lf-bx{display:flex;flex-direction:column;align-items:stretch;gap:5px;text-align:center;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px;line-height:1.6}
+.lf-bx b{font-size:17px}.lf-k{font-size:13px;color:#a8adc4}.lf-big{font-family:"Shippori Mincho",serif;font-size:22px;font-weight:700}
+.lf-common{background:rgba(255,255,255,.09)}.lf-main2{background:rgba(225,179,191,.1);border-color:rgba(225,179,191,.5)}
+.lf-ar{text-align:center;color:#a8adc4;line-height:1;padding:9px 0}
+.lf-cols{display:grid;gap:10px}.lf-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lf-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lf-pill{border-radius:10px;padding:9px;font-weight:700;background:rgba(255,255,255,.08)}
+.lf-g{background:rgba(95,154,120,.22);color:#a8dcbb}.lf-b{background:rgba(176,102,110,.24);color:#f0b2b8}.lf-l{font-size:19px}
+.lf-sep{border-top:1px solid rgba(255,255,255,.18);margin:6px 0}
+@media(max-width:700px){.lf-3,.lf-2{grid-template-columns:minmax(0,1fr)}}</style>
 <style id="incident-lead-memo2">.incident-night-lead{grid-column:1/-1;max-width:44em;margin-bottom:8px}.incident-night-lead p{text-shadow:0 1px 6px #080a15;margin:0 0 1.2em;font-size:clamp(15px,1.25vw,19px);line-height:2;color:#dfe3f2}#world .world-theory-text .world-memo-link{margin-top:2em;font-family:var(--sans)}#world .world-memo-link a{color:#14213d;text-decoration:none;border-bottom:1px solid rgba(20,33,61,.45);padding-bottom:2px;letter-spacing:.04em}#world .world-memo-link a:hover{border-bottom-color:#14213d}</style></head>
 <body>
 <header class="header"><div class="container headerin"><button aria-controls="mainnav" aria-expanded="false" aria-label="メインメニュー" class="menu-btn">メニュー ＋</button><nav aria-label="メインナビゲーション" class="nav" id="mainnav"><a href="#info">神崎メモ</a><a href="#story-intro">ストーリー</a><a href="#characters">登場人物</a><a href="#story-2">共通ルート</a><a href="#world">世界の構造</a><a href="#game-design">ルートと結末</a><a href="#flowchart">ルートマップ</a><a class="wip-link" aria-disabled="true">シナリオ設計（作業中）</a><a href="#dictionary">用語辞典</a><a href="#glossary">TIPS</a></nav></div></header>
@@ -8852,86 +8864,28 @@ section#after-incident.after-incident{background:linear-gradient(180deg,#0b1020 
       <ol class="doubt-list"><li class="doubt-step"><span class="doubt-label">共通ルート</span><strong class="doubt-q">青春と出会い</strong><span class="doubt-sub">夏合宿・交霊会事件</span></li><li class="doubt-arrow" aria-hidden="true">↓</li><li class="doubt-step"><span class="doubt-label">MAIN 1　観測</span><strong class="doubt-q">誰がキャットフィッシュなのか？</strong><span class="doubt-sub">他者への疑い</span></li><li class="doubt-arrow" aria-hidden="true">↓</li><li class="doubt-step"><span class="doubt-label">MAIN 2　反転</span><strong class="doubt-q">好きになった相手は、<wbr>本当にしずかなのか？</strong><span class="doubt-sub">愛情と本人性の揺らぎ</span></li><li class="doubt-arrow" aria-hidden="true">↓</li><li class="doubt-step"><span class="doubt-label">MAIN 3　帰結</span><strong class="doubt-q">好きな人が、<wbr>望まない答えを選んでも、<wbr>愛せるか？</strong><span class="doubt-sub">愛情と執着</span></li><li class="doubt-arrow" aria-hidden="true">↓</li><li class="doubt-step doubt-last"><span class="doubt-label">最後の反転　隠しシナリオ</span><strong class="doubt-q">そもそもオレは、<wbr>オレなのだろうか？</strong><span class="doubt-sub">自己への疑い</span></li></ol>
       <figcaption>他者への疑いから、<wbr>愛する人への疑い、<wbr>そして自己への疑いへ。</figcaption>
     </figure>
-    <figure class="revision-figure route-flow" id="flowchart" aria-labelledby="flowchart-title">
+    <figure class="lp-flow" id="flowchart" aria-labelledby="flowchart-title">
       <h3 id="flowchart-title">ルートマップ</h3>
-      <div class="flowchart-scroll" tabindex="0" role="group" aria-label="ゲーム全体ルートマップ。画面幅が狭い場合は横にスクロールできます。">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 920" font-family="Noto Sans CJK JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" role="img" aria-label="ゲーム全体ルートマップ">
-<defs><pattern id="flow-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#dfe7f6" stroke-width=".6"/></pattern><marker id="flow-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#455b87"/></marker></defs>
-<rect width="650" height="920" fill="#e9edf5"/><rect width="650" height="920" fill="url(#flow-grid)"/>
-<path d="M75 76V547" fill="none" stroke="#455b87" stroke-width="1.5"/>
-<path d="M75 131H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M363 131H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M75 235H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M363 235H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M75 339H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M363 339H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M75 443H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M363 443H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M75 547H155" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M363 547H438" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<path d="M521 256V287H259V313" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<text x="390" y="282" font-size="10" font-weight="400" text-anchor="middle" fill="#435474">解放</text>
-<path d="M521 360V391H259V417" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<text x="390" y="386" font-size="10" font-weight="400" text-anchor="middle" fill="#435474">解放</text>
-<path d="M521 464V495H259V521" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<text x="390" y="490" font-size="10" font-weight="400" text-anchor="middle" fill="#435474">解放</text>
-<rect x="17" y="36" width="116" height="40" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="75.0" y="60.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">共通ルート</text>
-<rect x="155" y="105" width="208" height="52" rx="3" fill="#e4e9f8" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="128.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">5人の個別恋愛ルート</text>
-<text x="259.0" y="144.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">ルナ・リリス・乃江・弥生・りつ</text>
-<rect x="438" y="110" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="135.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">グッド／バッドエンド</text>
-<rect x="155" y="209" width="208" height="52" rx="3" fill="#e4e9f8" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="232.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">しずかルート</text>
-<text x="259.0" y="248.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">個別恋愛</text>
-<rect x="438" y="214" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="239.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">入れ替わりエンド</text>
-<rect x="155" y="313" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="336.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン1</text>
-<text x="259.0" y="352.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">観測</text>
-<rect x="438" y="318" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="343.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン1の結末</text>
-<rect x="155" y="417" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="440.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン2</text>
-<text x="259.0" y="456.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">反転</text>
-<rect x="438" y="422" width="166" height="42" rx="3" fill="#f8faff" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="447.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン2の結末</text>
-<rect x="155" y="521" width="208" height="52" rx="3" fill="#e1eaf9" stroke="#7486a9" stroke-width="1"/>
-<text x="259.0" y="544.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">メイン3</text>
-<text x="259.0" y="560.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">帰結</text>
-<rect x="438" y="526" width="166" height="42" rx="3" fill="#e8e8ee" stroke="#7486a9" stroke-width="1"/>
-<text x="521.0" y="551.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">トゥルーエンド</text>
-<path d="M604 443H632V585H529M513 585H259V601" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<path d="M529 585 Q521 571 513 585" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4"/>
-<path d="M521 568V674" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<rect x="155" y="601" width="208" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="259.0" y="623.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">隠し恋愛ルート</text>
-<text x="259.0" y="639.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">個別の隠しエンド・美月みゆき</text>
-<rect x="438" y="674" width="166" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="521.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">隠しシナリオ</text>
-<text x="521.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">トゥルーエンド後</text>
-<path d="M438 699H404" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<rect x="246" y="674" width="152" height="50" rx="3" fill="#f5f4f7" stroke="#7486a9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="322.0" y="696.0" font-size="13" font-weight="600" text-anchor="middle" fill="#1a2a48">シズエンド</text>
-<text x="322.0" y="712.0" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1a2a48">隠しシナリオ後・別周回</text>
-<text x="17" y="22" font-size="10" font-weight="400" text-anchor="start" fill="#747782">GAME DESIGN / ROUTE MAP</text>
-<path d="M24 747H57" fill="none" stroke="#455b87" stroke-width="1.5" marker-end="url(#flow-arrow)"/>
-<text x="65" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#1a2a48">シナリオ分岐・進行</text>
-<path d="M255 747H288" fill="none" stroke="#455b87" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#flow-arrow)"/>
-<text x="296" y="751" font-size="11" font-weight="400" text-anchor="start" fill="#1a2a48">クリア履歴による解放</text>
-<text x="24" y="773" font-size="10" font-weight="400" text-anchor="start" fill="#737780">各ルートの詳細条件は別途管理</text>
-
-<path d="M24 788H626" stroke="#c9cbd0" stroke-width=".8"/>
-<text x="24" y="807" font-size="10" text-anchor="start" fill="#535762">01　メイン2クリア後、入れ替わりエンドには到達不可（達成履歴は保持）。</text>
-<text x="24" y="826" font-size="10" text-anchor="start" fill="#535762">02　メイン3：入れ替わりエンド・メイン1の結末・メイン2の結末の全履歴が必要。</text>
-<text x="24" y="845" font-size="10" text-anchor="start" fill="#535762">03　初めてメイン3に進むときは、メイン2の結末からそのまま続く。過去の周回の記憶は引き継がない。</text>
-<text x="24" y="864" font-size="10" text-anchor="start" fill="#535762">04　隠し恋愛：メイン2クリアが前提。個別エンドの追加条件・実装は再精査中。</text>
-<text x="24" y="883" font-size="10" text-anchor="start" fill="#535762">05　個別恋愛ルートの詳細解放条件は別途管理。</text>
-<text x="24" y="902" font-size="10" text-anchor="start" fill="#535762">06　シズエンド：隠しシナリオ後に解放。新しい周回でメイン3から分岐し、トゥルーエンドとは両立しない。</text>
-</svg>
+      <div class="lf">
+        <div class="lf-bx"><b>START</b><span class="lf-k">プロローグ</span></div>
+        <div class="lf-ar">↓</div>
+        <div class="lf-bx lf-common"><span class="lf-big">共通ルート</span><span>4月の出会いから夏合宿まで</span><span class="lf-k">青春・恋愛・スピ研の活動・交霊会事件</span></div>
+        <div class="lf-ar">↓　↓　↓</div>
+        <div class="lf-cols lf-3">
+          <div class="lf-bx"><b>個別恋愛ルート</b><span class="lf-k">ルナ・リリス・乃江・弥生・りつ</span><span class="lf-ar">↓</span><span class="lf-pill lf-g">GOOD × 5</span><span class="lf-pill lf-b">BAD × 5</span><span class="lf-k">周回終了</span></div>
+          <div class="lf-bx"><b>しずかルート</b><span class="lf-k">IDENTITY</span><span class="lf-ar">↓</span><span class="lf-pill">入れ替わり END</span><span class="lf-k">クリア記録 A</span></div>
+          <div class="lf-bx"><b>MAIN 1</b><span class="lf-big">観測</span><span class="lf-k">個別恋愛に進まない</span><span class="lf-ar">↓</span><span class="lf-pill">MAIN 1 END</span><span class="lf-k">クリア記録 B</span></div>
+        </div>
+        <div class="lf-ar">↓（A と B が合流）</div>
+        <div class="lf-bx"><span class="lf-k">解放条件 01</span><b>A ＋ B　両方クリア</b><span class="lf-k">順不同・別々の周回で達成</span></div>
+        <div class="lf-ar">↓</div>
+        <div class="lf-bx lf-main2"><span class="lf-k">MAIN 2</span><span class="lf-big">反転</span><span>心理サスペンス</span><span class="lf-ar">↓</span><b>真相解明 END</b></div>
+        <div class="lf-ar">↓　↓</div>
+        <div class="lf-cols lf-2">
+          <div class="lf-bx"><span class="lf-k">解放条件 02</span><b>MAIN 2 クリア</b><span class="lf-ar">↓</span><span class="lf-k">MAIN 3</span><span class="lf-big">帰結</span><span class="lf-k">真相を知った後の選択</span><span class="lf-ar">↓</span><span class="lf-pill lf-l">TRUE END</span></div>
+          <div class="lf-bx"><span class="lf-k">解放条件 03</span><b>MAIN 2 クリア</b><span class="lf-ar">↓</span><span class="lf-k">個別追加条件</span><span>各GOOD・BADクリア ＋ 手掛かり</span><span class="lf-ar">↓</span><span class="lf-pill lf-l">HIDDEN × 5</span><span class="lf-sep"></span><span>美月専用イベント</span><span class="lf-pill">美月 SECRET END</span></div>
+        </div>
       </div>
-      <figcaption style="color:#fff">実線はシナリオ分岐・進行、破線はクリア履歴による解放。</figcaption>
     </figure>
     <article>
       <h3>しずかルート｜入れ替わりエンド</h3>
